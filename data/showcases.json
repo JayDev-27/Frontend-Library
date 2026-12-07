@@ -119,8 +119,10 @@
       "license": "MIT (three.js MIT in lib/THREE-LICENSE). Reuse with attribution.",
       "demo": "https://threejs-scroll-showcases.vercel.app",
       "code": "https://github.com/JayDev-27/Threejs-scroll-showcases/tree/cfcfa2d76880cf3ee392a2b8b413be06c2b231b0",
-      "preview": "https://raw.githubusercontent.com/JayDev-27/Threejs-scroll-showcases/cfcfa2d76880cf3ee392a2b8b413be06c2b231b0/docs/media/sheet.jpg",
-      "previewSource": "repository-file",
+      "preview": "https://threejs-scroll-showcases.vercel.app/og.jpg",
+      "previewSource": "publisher-thumbnail",
+      "previewDiscovery": "https://threejs-scroll-showcases.vercel.app/",
+      "previewCollected": "2026-12-08",
       "gallery": [
         {
           "file": "https://raw.githubusercontent.com/JayDev-27/Threejs-scroll-showcases/cfcfa2d76880cf3ee392a2b8b413be06c2b231b0/docs/media/nature.jpg",
@@ -185,7 +187,7 @@
       ],
       "guide": "inspiration/showcases/threejs-scroll-showcases/README.md",
       "buildPrompt": "inspiration/showcases/threejs-scroll-showcases/BUILD-PROMPT.md",
-      "notes": "Media linked from the repository at the pinned commit."
+      "notes": "The cover links to the gallery's published social image. Scene media links point to the pinned source commit."
     },
     {
       "id": "abyssal-garden",
