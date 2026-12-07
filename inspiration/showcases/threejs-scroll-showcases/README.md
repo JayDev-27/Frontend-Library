@@ -4,7 +4,7 @@
 
 **Ten cinematic, scroll-driven three.js worlds you can drop into any website. Fully procedural, no build step.**
 
-<a href="https://threejs-scroll-showcases.vercel.app"><img src="https://raw.githubusercontent.com/JayDev-27/Threejs-scroll-showcases/cfcfa2d76880cf3ee392a2b8b413be06c2b231b0/docs/media/sheet.jpg" width="100%" alt="The ten worlds: Nature, Japanese, Cyberpunk, Gaming, Health, Space, Underwater, Mythology, Fantasy and Jaipur"></a>
+<a href="https://threejs-scroll-showcases.vercel.app"><img src="https://threejs-scroll-showcases.vercel.app/og.jpg" width="100%" alt="Threejs scroll showcases gallery cover"></a>
 
 <sub><a href="https://threejs-scroll-showcases.vercel.app">Open the gallery</a> · <a href="https://github.com/JayDev-27/Threejs-scroll-showcases">Repository</a> (MIT) · <a href="BUILD-PROMPT.md"><b>Build prompt for AI agents →</b></a></sub>
 

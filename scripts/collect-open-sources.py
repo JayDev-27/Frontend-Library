@@ -118,8 +118,9 @@ def threejs():
     commit, _ = get_json("https://api.github.com/repos/mrdoob/three.js/commits/dev", "application/vnd.github+json")
     sha = commit["sha"]
     src = f"https://github.com/mrdoob/three.js/blob/{sha}/examples/files.json"
-    files, _ = get_json(f"https://raw.githubusercontent.com/mrdoob/three.js/{sha}/examples/files.json")
-    tagmap, _ = get_json(f"https://raw.githubusercontent.com/mrdoob/three.js/{sha}/examples/tags.json")
+    raw_examples = f"https://raw.githubusercontent.com/mrdoob/three.js/{sha}/examples"
+    files, _ = get_json(f"{raw_examples}/files.json")
+    tagmap, _ = get_json(f"{raw_examples}/tags.json")
     items = []
     for group, names in files.items():
         for n in names:
@@ -132,7 +133,8 @@ def threejs():
                 "category": group,
                 "kind": "webgpu-example" if group.startswith("webgpu") else "webgl-example",
                 "tags": [group.split(" / ")[0]] + tagmap.get(n, [])[:6],
-                "preview": f"https://threejs.org/examples/screenshots/{n}.jpg",
+                "preview": f"{raw_examples}/screenshots/{n}.jpg",
+                "previewSource": "repository-file",
                 "code": f"https://github.com/mrdoob/three.js/blob/{sha}/examples/{n}.html",
                 "license": "MIT (three.js)",
                 "attribution": "three.js authors",

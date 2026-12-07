@@ -58,7 +58,7 @@
     {
       "url": "https://github.com/mrdoob/three.js",
       "result": "public-git-repository (MIT)",
-      "capture": "Example index from https://github.com/mrdoob/three.js/blob/5ec3113785ff183027f320335b1907a4be6bcd0a/examples/files.json; previews/demos link to threejs.org."
+      "capture": "Example index from https://github.com/mrdoob/three.js/blob/5ec3113785ff183027f320335b1907a4be6bcd0a/examples/files.json. Demos link to threejs.org. Five missing screenshots were replaced on 2026-12-08 with links to the matching files at the pinned commit."
     },
     {
       "url": "https://lucide.dev/",
@@ -126,7 +126,7 @@
       "url": "https://github.com/JayDev-27/Threejs-scroll-showcases",
       "result": "public-git-repository (MIT)",
       "checkedOn": "2026-11-16",
-      "capture": "Facts from README and file tree at commit cfcfa2d76880cf3ee392a2b8b413be06c2b231b0 via the GitHub API; media linked, not copied; nothing executed."
+      "capture": "Facts from README and file tree at commit cfcfa2d76880cf3ee392a2b8b413be06c2b231b0 via the GitHub API. The card cover links to the live gallery's published social image, checked on 2026-12-08. The gallery returned 404 for robots.txt."
     },
     {
       "url": "https://github.com/Noniv/abyssal-garden",
