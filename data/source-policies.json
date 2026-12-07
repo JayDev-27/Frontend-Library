@@ -133,6 +133,129 @@
       "result": "public-git-repository (MIT)",
       "checkedOn": "2026-11-16",
       "capture": "Facts from README, file tree and prompt.txt at commit a596354eff400d458bc2aeb9bdf5e0a9734b2bcf via the GitHub API; prompt.txt reproduced with attribution under MIT; screenshots linked, not copied; nothing executed."
+    },
+    {
+      "url": "https://www.w3.org/WAI/ARIA/apg/",
+      "robots": "https://www.w3.org/robots.txt",
+      "checkedOn": "2026-12-07",
+      "result": "public-index-paths-allowed",
+      "capture": "Pattern and example links from the public APG indexes."
+    },
+    {
+      "url": "https://design-system.service.gov.uk/",
+      "robots": "https://design-system.service.gov.uk/robots.txt",
+      "checkedOn": "2026-12-07",
+      "result": "robots-http-404",
+      "capture": "Metadata from the public components and patterns indexes."
+    },
+    {
+      "url": "https://designsystem.digital.gov/",
+      "robots": "https://designsystem.digital.gov/robots.txt",
+      "checkedOn": "2026-12-07",
+      "result": "robots-sitemap-only",
+      "capture": "Metadata from the public component overview."
+    },
+    {
+      "url": "https://primer.style/",
+      "robots": "https://primer.style/robots.txt",
+      "checkedOn": "2026-12-07",
+      "result": "public-index-paths-allowed",
+      "capture": "Component, UI pattern and scenario pattern links from Primer's public indexes."
+    },
+    {
+      "url": "https://www.radix-ui.com/",
+      "robots": "https://www.radix-ui.com/robots.txt",
+      "checkedOn": "2026-12-07",
+      "result": "robots-http-404",
+      "capture": "Component links from the Radix Primitives introduction."
+    },
+    {
+      "url": "https://base-ui.com/",
+      "robots": "https://base-ui.com/robots.txt",
+      "checkedOn": "2026-12-07",
+      "result": "public-index-paths-allowed",
+      "capture": "Component links from the Base UI quick start."
+    },
+    {
+      "url": "https://ui.shadcn.com/",
+      "robots": "https://ui.shadcn.com/robots.txt",
+      "checkedOn": "2026-12-07",
+      "result": "public-index-paths-allowed",
+      "capture": "Base UI component links from the shadcn/ui public documentation index."
+    },
+    {
+      "url": "https://github.com/mdn/css-examples",
+      "checkedOn": "2026-12-07",
+      "result": "public-git-repositories",
+      "capture": "Link metadata from pinned upstream indexes for MDN CSS examples, MDN DOM examples, OGL, WebGPU Samples, Next.js and Astro. The catalog preserves each exact index and source commit. Live demo checks were limited to sample URLs."
+    },
+    {
+      "url": "https://p5js.org/examples/",
+      "robots": "https://p5js.org/robots.txt",
+      "checkedOn": "2026-12-07",
+      "result": "robots-http-403-on-repeat",
+      "capture": "No bulk import or capture from the hosted gallery."
+    },
+    {
+      "url": "https://storybooks.fluentui.dev/react/",
+      "robots": "https://storybooks.fluentui.dev/robots.txt",
+      "checkedOn": "2026-12-07",
+      "result": "robots-http-404",
+      "capture": "Public index metadata and selected rendered story stills. Story bundles stay on the original site."
+    },
+    {
+      "url": "https://github.com/web-platform-dx/web-features",
+      "checkedOn": "2026-12-07",
+      "result": "public-npm-package (Apache-2.0)",
+      "capture": "Feature names, published labels and support versions from web-features 3.49.0."
+    },
+    {
+      "url": "https://github.com/mdn/browser-compat-data",
+      "checkedOn": "2026-12-07",
+      "result": "public-npm-package (CC0-1.0)",
+      "capture": "Linked documentation and browser support facts from Browser Compat Data 8.1.12."
+    },
+    {
+      "url": "https://images.refero.design/",
+      "robots": "https://images.refero.design/robots.txt",
+      "checkedOn": "2026-12-07",
+      "result": "gptbot-disallowed",
+      "capture": "The viewer links existing indexed thumbnail URLs. No image crawl or asset import."
+    },
+    {
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "robots": "https://pmndrs.github.io/robots.txt",
+      "checkedOn": "2026-12-08",
+      "result": "public-pinned-index; demo host robots HTTP 404",
+      "capture": "Demo and thumbnail links from the pinned official examples document. Images link to the publisher."
+    },
+    {
+      "url": "https://playcanvas.vercel.app/",
+      "robots": "https://playcanvas.vercel.app/robots.txt",
+      "checkedOn": "2026-12-08",
+      "result": "robots-http-404",
+      "capture": "Public gallery sidebar demo and large-thumbnail URLs. Images link to the publisher."
+    },
+    {
+      "url": "https://maplibre.org/maplibre-gl-js/docs/examples/",
+      "robots": "https://maplibre.org/robots.txt",
+      "checkedOn": "2026-12-08",
+      "result": "public-gallery-path-allowed",
+      "capture": "Example card URLs and thumbnail links from the public MapLibre gallery."
+    },
+    {
+      "url": "https://github.com/apache/echarts-examples",
+      "robots": "https://echarts.apache.org/robots.txt",
+      "checkedOn": "2026-12-08",
+      "result": "public-pinned-index; demo host robots HTTP 404",
+      "capture": "Names and demo identifiers from the pinned official example index. Images link to the publisher."
+    },
+    {
+      "url": "https://motion.dev/examples",
+      "robots": "https://motion.dev/robots.txt",
+      "checkedOn": "2026-12-08",
+      "result": "public-unfiltered-gallery-allowed; Motion UI gallery HTTP 403",
+      "capture": "Links to preview stills and clips found on the public examples index. Filtered gallery routes, gated pages, and media downloads were excluded."
     }
   ]
 }

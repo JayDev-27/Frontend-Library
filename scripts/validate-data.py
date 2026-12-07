@@ -13,7 +13,9 @@ gate.
 """
 import json
 import sys
+from datetime import date
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -33,9 +35,20 @@ FILES = [
     "threejs-examples.json",
     "open-icons.json",
     "showcases.json",
+    "ui-patterns.json",
+    "web-demos.json",
+    "framework-examples.json",
+    "fluent-ui.json",
+    "webdx-baseline.json",
+    "mdn-compat.json",
+    "visual-demos.json",
 ]
 
 REQUIRED_FIELDS = ("name", "url", "source")
+IMPLEMENTATION_CATALOGS = {
+    "ui-patterns.json", "web-demos.json", "framework-examples.json", "fluent-ui.json",
+    "webdx-baseline.json", "mdn-compat.json", "visual-demos.json",
+}
 
 
 def validate(name):
@@ -54,11 +67,53 @@ def validate(name):
     if not isinstance(items, list):
         return [f"{name}: 'items' must be a list"]
 
+    urls = set()
+    previews = set()
     for index, item in enumerate(items):
         label = item.get("name") or f"#{index}"
         for field in REQUIRED_FIELDS:
             if not item.get(field):
                 problems.append(f"{name}: '{label}' is missing '{field}'")
+        if name in IMPLEMENTATION_CATALOGS:
+            if not item.get("attribution"):
+                problems.append(f"{name}: '{label}' is missing attribution")
+            try:
+                date.fromisoformat(item.get("collected", ""))
+            except (TypeError, ValueError):
+                problems.append(f"{name}: '{label}' has an invalid collected date")
+            for field in ("url", "source"):
+                value = item.get(field)
+                try:
+                    link = urlsplit(value) if isinstance(value, str) else None
+                except ValueError:
+                    link = None
+                if not link or link.scheme != "https" or not link.netloc:
+                    problems.append(f"{name}: '{label}' needs a public HTTPS {field}")
+            url = item.get("url")
+            if isinstance(url, str) and url:
+                if url in urls:
+                    problems.append(f"{name}: '{label}' has a duplicate URL")
+                urls.add(url)
+        if name == "fluent-ui.json" and item.get("preview"):
+            preview = (ROOT / item["preview"]).resolve()
+            if (ROOT / "library/previews/fluent-ui") not in preview.parents or not preview.is_file() or not item.get("previewCaptured"):
+                problems.append(f"{name}: '{label}' has an invalid rendered story preview")
+        if name == "webdx-baseline.json" and item.get("baseline") not in ("limited", "newly", "widely"):
+            problems.append(f"{name}: '{label}' has an invalid Baseline status")
+        if name in ("webdx-baseline.json", "mdn-compat.json") and not isinstance(item.get("browserSupport"), dict):
+            problems.append(f"{name}: '{label}' is missing browser support metadata")
+        if name == "visual-demos.json":
+            preview = item.get("preview")
+            try:
+                link = urlsplit(preview) if isinstance(preview, str) else None
+            except ValueError:
+                link = None
+            if not link or link.scheme != "https" or not link.netloc or item.get("previewSource") != "publisher-thumbnail":
+                problems.append(f"{name}: '{label}' needs a publisher thumbnail URL")
+            elif preview in previews:
+                problems.append(f"{name}: '{label}' has a duplicate thumbnail URL")
+            else:
+                previews.add(preview)
 
     count = data.get("count")
     if count is not None and count != len(items):

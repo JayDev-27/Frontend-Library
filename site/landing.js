@@ -30,6 +30,13 @@ const META = {
   threejs: ['Three.js examples', 'threejs.org', 'text'],
   icons: ['Open icon sets', 'Lucide · Tabler', 'text'],
   showcases: ['Showcases & build prompts', 'Crimson Loong', 'text'],
+  'ui-patterns': ['UI patterns & components', 'W3C · design systems', 'text'],
+  'web-demos': ['Web platform & graphics demos', 'MDN · OGL · WebGPU', 'text'],
+  'framework-examples': ['Framework examples', 'Next.js · Astro', 'text'],
+  'fluent-ui': ['Fluent UI Storybook', 'Microsoft', 'text'],
+  'webdx-baseline': ['WebDX Baseline', 'W3C WebDX', 'text'],
+  'mdn-compat': ['Browser compatibility', 'MDN Web Docs', 'text'],
+  'visual-demos': ['Visual demos', 'pmndrs · PlayCanvas · MapLibre · Apache', 'text'],
 };
 
 /* ── 0. nav backdrop once the page scrolls ──────────────────── */
@@ -152,25 +159,28 @@ const previewInner = $('.index-preview-inner');
 let paletteHexes = [];
 let captureImages = [];
 
-function renderPreview(kind) {
+function renderPreview(kind, name) {
+  const fallback = () => el('div', 'preview-type serif', name);
+  const picture = (src) => {
+    const img = el('img'); img.alt = '';
+    img.addEventListener('error', () => img.replaceWith(fallback()), { once: true });
+    img.src = src;
+    return img;
+  };
   previewInner.replaceChildren();
   if (kind === 'swatch' && paletteHexes.length) {
     const g = el('div', 'preview-swatches');
     for (let i = 0; i < 16; i++) { const s = el('span'); s.style.background = paletteHexes[(i * 37) % paletteHexes.length]; g.append(s); }
     previewInner.append(g);
   } else if (kind === 'capture' && captureImages.length) {
-    const img = el('img'); img.alt = ''; img.src = captureImages[Math.floor(Math.random() * captureImages.length)];
-    previewInner.append(img);
+    previewInner.append(picture(captureImages[Math.floor(Math.random() * captureImages.length)]));
   } else if (kind?.startsWith('gif:')) {
-    const img = el('img'); img.alt = ''; img.src = `.github/assets/gifs/${kind.slice(4)}.gif`;
-    previewInner.append(img);
+    previewInner.append(picture(`.github/assets/gifs/${kind.slice(4)}.gif`));
   } else if (kind === 'type') {
     const t = el('div', 'preview-type serif', 'Aa Award'); previewInner.append(t);
   } else {
-    preview.classList.remove('is-on');
-    return false;
+    previewInner.append(fallback());
   }
-  return true;
 }
 
 async function initIndex() {
@@ -199,7 +209,11 @@ async function initIndex() {
   const follow = () => { x += (px - x) * 0.18; y += (py - y) * 0.18; preview.style.left = x + 24 + 150 + 'px'; preview.style.top = y + 'px'; raf = requestAnimationFrame(follow); };
   list.addEventListener('pointerover', (e) => {
     const a = e.target.closest('a'); if (!a) return;
-    if (renderPreview(a.dataset.preview)) { preview.classList.add('is-on'); if (!raf) { x = px; y = py; follow(); } }
+    if (a.contains(e.relatedTarget)) return;
+    renderPreview(a.dataset.preview, a.querySelector('.name').textContent);
+    px = e.clientX; py = e.clientY;
+    preview.classList.add('is-on');
+    if (!raf) { x = px; y = py; follow(); }
   });
   list.addEventListener('pointermove', (e) => { px = e.clientX; py = e.clientY; });
   list.addEventListener('pointerleave', () => { preview.classList.remove('is-on'); cancelAnimationFrame(raf); raf = 0; });

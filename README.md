@@ -6,11 +6,11 @@
 
 <h3>The reference shelf for people who build interfaces.</h3>
 
-<p>Design systems, captured landing pages, Three.js &amp; WebGL demos, motion, open-source fonts and icons — <b>14,518 entries</b>, each linked to the exact page it came from. Built for developers, designers and the AI agents working alongside them.</p>
+<p>Design systems, captured landing pages, UI patterns, browser compatibility, web demos, framework examples, motion, fonts and icons. Browse <b>29,044 entries</b> with links to their discovery sources.</p>
 
 <p>
   <a href="https://frontendlibrary.vercel.app"><img src="https://img.shields.io/badge/OPEN%20THE%20WEBSITE-%E2%86%97-eef0f7?style=for-the-badge&labelColor=07080c" alt="Open the website"></a>
-  <a href="https://frontendlibrary.vercel.app/library/"><img src="https://img.shields.io/badge/BROWSE%20THE%20LIBRARY-14%2C518-4d65ff?style=for-the-badge&labelColor=07080c" alt="Browse the library: 14,518 references"></a>
+  <a href="https://frontendlibrary.vercel.app/library/"><img src="https://img.shields.io/badge/BROWSE%20THE%20LIBRARY-reference%20catalog-4d65ff?style=for-the-badge&labelColor=07080c" alt="Browse the reference catalog"></a>
   <a href="https://github.com/JayDev-27/Frontend-Library/stargazers"><img src="https://img.shields.io/github/stars/JayDev-27/Frontend-Library?style=for-the-badge&label=STARS&color=4d65ff&labelColor=07080c" alt="GitHub stars"></a>
 </p>
 
@@ -27,7 +27,7 @@
   <a href="SOURCES.md">Source tracker</a>
 </p>
 
-<a href="https://frontendlibrary.vercel.app"><img src=".github/assets/readme/banner.jpg" width="100%" alt="FRONTEND LIBRARY — 14,518 source-linked references: design systems, captured landing pages, WebGL, motion, fonts and icons"></a>
+<a href="https://frontendlibrary.vercel.app"><img src=".github/assets/readme/banner.jpg" width="100%" alt="Frontend Library"></a>
 
 </div>
 
@@ -60,7 +60,7 @@ Complete WebGL pieces studied in depth, each with a breakdown and a **full build
 
 ## Landing-page references for people and AI agents
 
-**14,518 indexed references**, complemented by local capture packages (35 brand homepages discovered through the Refero index among them), 13 original animations and two reusable components. This is a growing reference library for studying composition, WebGL scenes, scroll animation, design constraints and the assets needed to implement them.
+**29,044 indexed references**, including local capture packages for 35 brand homepages discovered through the Refero index. The library also includes 13 original animations and two reusable components.
 
 <!-- capture-stats:start -->
 **94 evidence packages across 93 source routes · 93 browser recordings · 558 visual checkpoints · 5148 unique observed resource URLs.**
@@ -143,6 +143,13 @@ The [viewer](library/LICENSE) and [agent skill](.agents/skills/frontend-library/
 | Collection | Entries | Folder | Collected from |
 |:--|--:|:--|:--|
 | ✦ Showcases with build prompts | 3 | [inspiration/showcases](inspiration/showcases/) | [ChetasLua/crimson-loong](https://github.com/ChetasLua/crimson-loong) |
+| UI patterns and component guides | 429 | [UI patterns catalog](data/ui-patterns.json) | [W3C APG](https://www.w3.org/WAI/ARIA/apg/) and [design systems](docs/implementation-references.md) |
+| Web platform and graphics demos | 714 | [Web demos catalog](data/web-demos.json) | [MDN, OGL and WebGPU Samples](docs/implementation-references.md) |
+| Visual demos with published previews | 522 | [Visual demos catalog](data/visual-demos.json) | [React Three Fiber, PlayCanvas, MapLibre and ECharts](docs/implementation-references.md#visual-demos) |
+| Framework examples | 219 | [Framework examples catalog](data/framework-examples.json) | [Next.js and Astro](docs/implementation-references.md) |
+| Fluent UI Storybook examples | 766 | [Fluent UI catalog](data/fluent-ui.json) | [Fluent UI React](https://storybooks.fluentui.dev/react/) |
+| WebDX Baseline features | 1,239 | [Baseline catalog](data/webdx-baseline.json) | [W3C WebDX Community Group](https://github.com/web-platform-dx/web-features) |
+| MDN browser compatibility | 10,633 | [MDN compatibility catalog](data/mdn-compat.json) | [MDN Browser Compat Data](https://github.com/mdn/browser-compat-data) |
 | 🔤 Open-source font families | 1,961 | [fonts/google-fonts](fonts/google-fonts/) | [fonts.google.com](https://fonts.google.com/) |
 | ✳️ Open icons (Lucide + Tabler) | 7,285 | [icons/open-icons](icons/open-icons/) | [lucide.dev](https://lucide.dev/) · [tabler.io/icons](https://tabler.io/icons) |
 | 🧊 Three.js examples | 623 | [animations/threejs-examples](animations/threejs-examples/) | [threejs.org/examples](https://threejs.org/examples/) |

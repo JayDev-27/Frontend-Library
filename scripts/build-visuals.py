@@ -64,6 +64,14 @@ for filename, label, source, color in [
     ("google-fonts.json", "Open-source fonts", "Google Fonts", "#60a5fa"),
     ("threejs-examples.json", "Three.js examples", "threejs.org", "#2dd4bf"),
     ("landing-pages.json", "Captured pages", "Lusion · Refero brands", "#3ee08f"),
+    ("showcases.json", "Showcases", "Project authors", "#f43f5e"),
+    ("ui-patterns.json", "UI patterns", "Standards & design systems", "#8bafff"),
+    ("web-demos.json", "Web platform demos", "MDN · OGL · WebGPU", "#2dd4bf"),
+    ("framework-examples.json", "Framework examples", "Next.js · Astro", "#fbbf84"),
+    ("fluent-ui.json", "Storybook examples", "Microsoft Fluent UI", "#8ab4ff"),
+    ("webdx-baseline.json", "Baseline features", "W3C WebDX", "#4ade80"),
+    ("mdn-compat.json", "Browser compatibility", "MDN Web Docs", "#818cf8"),
+    ("visual-demos.json", "Visual demos", "Published galleries", "#22d3ee"),
 ]:
     if (ROOT / "data" / filename).exists():
         counts[label] = (load(filename)["count"], source, color)
@@ -84,7 +92,7 @@ def hero():
     body += f'<text x="62" y="196" fill="{TEXT}" font-family="{FONT}" font-size="74" font-weight="800" letter-spacing="-2">Frontend Library</text>'
     body += f'<text x="64" y="246" fill="{MUTED}" font-family="{FONT}" font-size="23">Landing-page references, design data &amp; motion — <tspan fill="url(#g)" font-weight="700">{TOTAL:,} indexed entries</tspan>, all source-linked.</text>'
     x = 64
-    featured = ["Design systems", "Design analyses", "WebGL references", "Motion examples", "Landing media & tools", "3D projects & labs"]
+    featured = ["Design systems", "Design analyses", "WebGL references", "Motion examples", "Visual demos", "3D projects & labs"]
     for label in [name for name in featured if name in counts]:
         n, src, col = counts[label]
         body += f'<g transform="translate({x},292)"><rect width="182" height="86" rx="14" fill="{PANEL}" stroke="{LINE}"/>'
@@ -101,7 +109,7 @@ def source_bars():
     h = 90 + row * len(counts)
     mx = max(v[0] for v in counts.values())
     body = f'<text x="32" y="48" fill="{TEXT}" font-family="{FONT}" font-size="22" font-weight="800">What&#8217;s inside</text>'
-    body += f'<text x="{w - 32}" y="48" text-anchor="end" fill="{MUTED}" font-family="{FONT}" font-size="14">{TOTAL:,} entries · 6 sources</text>'
+    body += f'<text x="{w - 32}" y="48" text-anchor="end" fill="{MUTED}" font-family="{FONT}" font-size="14">{TOTAL:,} entries · {len(counts)} collections</text>'
     for i, (label, (n, src, col)) in enumerate(sorted(counts.items(), key=lambda kv: -kv[1][0])):
         y = 78 + i * row
         bw = max(6, (w - 330) * n / mx)
@@ -110,7 +118,7 @@ def source_bars():
         body += f'<rect x="210" y="{y + 8}" width="{w - 330}" height="22" rx="11" fill="{PANEL}"/>'
         body += f'<rect x="210" y="{y + 8}" width="{bw:.0f}" height="22" rx="11" fill="{col}"/>'
         body += f'<text x="{w - 32}" y="{y + 25}" text-anchor="end" fill="{TEXT}" font-family="{MONO}" font-size="15" font-weight="700">{n:,}</text>'
-    (OUT / "sources-chart.svg").write_text(svg(w, h, body, "Entries per source"))
+    (OUT / "sources-chart.svg").write_text(svg(w, h, body, "Entries per collection"))
 
 
 # ---------------------------------------------------------------- palette wall

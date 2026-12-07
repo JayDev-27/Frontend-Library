@@ -26,6 +26,13 @@ python3 scripts/query-library.py Lusion --type captures --has-video --json
 python3 scripts/query-library.py scroll --type codrops --limit 6 --json
 python3 scripts/query-library.py Linear --type design-md --json
 python3 scripts/query-library.py --type media-resources --tag "Stock Videos" --limit 20 --json
+python3 scripts/query-library.py combobox --type ui-patterns --json
+python3 scripts/query-library.py "view transitions" --type web-demos --json
+python3 scripts/query-library.py blog --type framework-examples --json
+python3 scripts/query-library.py combobox --type fluent-ui --json
+python3 scripts/query-library.py "view transitions" --type webdx-baseline --json
+python3 scripts/query-library.py "color-mix" --type mdn-compat --json
+python3 scripts/query-library.py "camera" --type visual-demos --json
 python3 scripts/query-library.py --help
 ```
 

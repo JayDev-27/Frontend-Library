@@ -802,7 +802,8 @@
       "resourceCount": 29,
       "scrollCoverage": null,
       "group": "lusion",
-      "preview": "captures/lusion/live-exp-abduction/checkpoint-00.jpg",
+      "previewFrame": "checkpoint-05.jpg",
+      "preview": "captures/lusion/live-exp-abduction/checkpoint-05.jpg",
       "video": "captures/lusion/live-exp-abduction/traversal.mp4"
     },
     {
@@ -832,7 +833,8 @@
       "resourceCount": 21,
       "scrollCoverage": null,
       "group": "lusion",
-      "preview": "captures/lusion/live-exp-covid-spike/checkpoint-00.jpg",
+      "previewFrame": "checkpoint-05.jpg",
+      "preview": "captures/lusion/live-exp-covid-spike/checkpoint-05.jpg",
       "video": "captures/lusion/live-exp-covid-spike/traversal.mp4"
     },
     {
@@ -922,7 +924,8 @@
       "resourceCount": 24,
       "scrollCoverage": null,
       "group": "lusion",
-      "preview": "captures/lusion/live-exp-mind-flayer/checkpoint-00.jpg",
+      "previewFrame": "checkpoint-03.jpg",
+      "preview": "captures/lusion/live-exp-mind-flayer/checkpoint-03.jpg",
       "video": "captures/lusion/live-exp-mind-flayer/traversal.mp4"
     },
     {
@@ -2559,7 +2562,7 @@
       "resourceCount": 41,
       "scrollCoverage": null,
       "group": "lusion",
-      "preview": "captures/lusion/live-akari/checkpoint-00.jpg",
+      "previewStatus": "Capture needs review",
       "video": "captures/lusion/live-akari/traversal.mp4"
     },
     {
@@ -2619,7 +2622,7 @@
       "resourceCount": 33,
       "scrollCoverage": null,
       "group": "lusion",
-      "preview": "captures/lusion/live-exp-digital-city/checkpoint-00.jpg",
+      "previewStatus": "Capture needs review",
       "video": "captures/lusion/live-exp-digital-city/traversal.mp4"
     },
     {
@@ -2794,7 +2797,8 @@
       "checkpointCount": 0,
       "resourceCount": 0,
       "scrollCoverage": null,
-      "group": "refero"
+      "group": "refero",
+      "previewStatus": "Capture unavailable"
     }
   ]
 }
