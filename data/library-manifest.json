@@ -84,6 +84,48 @@
       "path": "data/showcases.json",
       "count": 3,
       "evidence": "linked-metadata"
+    },
+    {
+      "name": "ui-patterns",
+      "path": "data/ui-patterns.json",
+      "count": 429,
+      "evidence": "linked-metadata"
+    },
+    {
+      "name": "web-demos",
+      "path": "data/web-demos.json",
+      "count": 714,
+      "evidence": "linked-metadata"
+    },
+    {
+      "name": "framework-examples",
+      "path": "data/framework-examples.json",
+      "count": 219,
+      "evidence": "linked-metadata"
+    },
+    {
+      "name": "fluent-ui",
+      "path": "data/fluent-ui.json",
+      "count": 766,
+      "evidence": "linked-metadata-and-selected-story-previews"
+    },
+    {
+      "name": "webdx-baseline",
+      "path": "data/webdx-baseline.json",
+      "count": 1239,
+      "evidence": "versioned-browser-support-metadata"
+    },
+    {
+      "name": "mdn-compat",
+      "path": "data/mdn-compat.json",
+      "count": 10633,
+      "evidence": "versioned-browser-support-metadata"
+    },
+    {
+      "name": "visual-demos",
+      "path": "data/visual-demos.json",
+      "count": 522,
+      "evidence": "linked-demos-and-publisher-thumbnails"
     }
   ],
   "skill": ".agents/skills/frontend-library/SKILL.md",

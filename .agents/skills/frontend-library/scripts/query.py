@@ -22,6 +22,13 @@ COLLECTIONS = {
     "threejs": "threejs-examples.json",
     "icons": "open-icons.json",
     "showcases": "showcases.json",
+    "ui-patterns": "ui-patterns.json",
+    "web-demos": "web-demos.json",
+    "framework-examples": "framework-examples.json",
+    "fluent-ui": "fluent-ui.json",
+    "webdx-baseline": "webdx-baseline.json",
+    "mdn-compat": "mdn-compat.json",
+    "visual-demos": "visual-demos.json",
 }
 
 

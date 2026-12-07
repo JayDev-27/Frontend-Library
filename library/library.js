@@ -8,6 +8,13 @@ const COLLECTIONS = {
   captures:          { file: 'landing-pages.json',       label: 'Captured pages',   short: 'Capture',    dot: '#3ee08f' },
   styles:            { file: 'refero-styles.json',       label: 'Design systems',   short: 'Refero style', dot: '#a78bfa' },
   'design-md':       { file: 'design-md.json',           label: 'DESIGN.md',        short: 'DESIGN.md',  dot: '#f59e0b' },
+  'ui-patterns':     { file: 'ui-patterns.json',          label: 'UI patterns',       short: 'UI pattern', dot: '#8bafff' },
+  'web-demos':       { file: 'web-demos.json',            label: 'Web platform demos', short: 'Web demo',  dot: '#2dd4bf' },
+  'framework-examples': { file: 'framework-examples.json', label: 'Framework examples', short: 'Framework example', dot: '#fbbf84' },
+  'fluent-ui':       { file: 'fluent-ui.json',           label: 'Fluent UI Storybook', short: 'Fluent UI', dot: '#8ab4ff' },
+  'webdx-baseline':  { file: 'webdx-baseline.json',      label: 'WebDX Baseline',    short: 'Baseline',  dot: '#4ade80' },
+  'mdn-compat':      { file: 'mdn-compat.json',          label: 'MDN compatibility', short: 'MDN compat', dot: '#818cf8' },
+  'visual-demos':    { file: 'visual-demos.json',        label: 'Visual demos',      short: 'Demo',       dot: '#22d3ee' },
   codrops:           { file: 'codrops-webgl.json',       label: 'WebGL & demos',    short: 'Codrops',    dot: '#f472b6' },
   motion:            { file: 'motion-examples.json',     label: 'Motion',           short: 'Motion',     dot: '#38bdf8' },
   transitions:       { file: 'transitions.json',         label: 'Transitions',      short: 'Transition', dot: '#34d399' },
@@ -89,22 +96,68 @@ async function copy(text) { try { await navigator.clipboard.writeText(text); toa
 
 /* ── visuals per collection ──────────────────────────── */
 const isDark = () => document.documentElement.dataset.theme ? document.documentElement.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+const BROWSERS = {
+  chrome: 'Chrome', chrome_android: 'Chrome Android', edge: 'Edge', firefox: 'Firefox',
+  firefox_android: 'Firefox Android', safari: 'Safari', safari_ios: 'Safari iOS',
+};
+const BASELINE = { limited: 'Limited availability', newly: 'Newly available', widely: 'Widely available' };
+
+function thumbnail(v, candidates, { alt = '', className = '', onFailure } = {}) {
+  const urls = [...new Set(candidates.map(safeUrl).filter(Boolean))];
+  if (!urls.length) return;
+  const img = node('img', `preview-image ${className}`);
+  img.alt = alt;
+  img.loading = 'lazy';
+  img.decoding = 'async';
+  img.referrerPolicy = 'no-referrer';
+  img.addEventListener('load', () => img.classList.add('is-ready'));
+  img.addEventListener('error', () => {
+    if (urls.length) { img.src = urls.shift(); return; }
+    img.remove();
+    onFailure?.();
+  });
+  img.src = urls.shift();
+  v.append(img);
+}
+
+function imageVisual(v, item, candidates, { alt, className, badge, live } = {}) {
+  const placeholder = typeVisual(item, node('div', 'preview-placeholder'));
+  placeholder.setAttribute('aria-hidden', 'true');
+  v.append(placeholder);
+  const mark = badge ? node('span', live ? 'badge live' : 'badge', badge) : null;
+  thumbnail(v, candidates, { alt, className, onFailure: () => mark?.remove() });
+  if (mark) v.append(mark);
+}
+
+function supportVisual(item, v) {
+  v.classList.add('v-support');
+  const availability = BASELINE[item.baseline] || item.category;
+  v.append(node('span', 'k', availability), node('b', '', item.name));
+  const summary = node('div', 'support-summary');
+  for (const browser of ['chrome', 'firefox', 'safari']) {
+    const cell = node('div', 'support-browser');
+    const version = item.browserSupport?.[browser] || '—';
+    cell.append(node('span', '', BROWSERS[browser]), node('strong', '', version));
+    summary.append(cell);
+  }
+  v.append(summary);
+  return v;
+}
+
 function visual(item, { large = false } = {}) {
   const v = node('div', 'card-visual');
   const c = item.collection;
   if ((c === 'captures' || c === 'lusion') && safeUrl(item.preview)) {
-    const img = node('img'); img.src = safeUrl(item.preview); img.alt = `Captured viewport of ${item.name}`;
-    img.loading = 'lazy'; img.decoding = 'async';
-    if (item.viewport?.mobile) img.className = 'mobile';
-    img.addEventListener('error', () => imageFailed(img, v, item), { once: true });
-    v.append(img);
     const label = c === 'lusion' ? (item.type === 'labs' ? 'Labs experiment' : 'Case study') : item.viewport ? `${item.viewport.width}×${item.viewport.height}` : item.status;
-    const b = node('span', `badge${(item.status || item.captureStatus) === 'captured' ? ' live' : ''}`, label);
-    v.append(b);
+    imageVisual(v, item, [item.preview], { alt: `Captured viewport of ${item.name}`, className: item.viewport?.mobile ? 'mobile' : '',
+      badge: label, live: (item.status || item.captureStatus) === 'captured' });
     if (large && safeUrl(item.video)) {
-      const vid = node('video'); vid.src = safeUrl(item.video); vid.muted = true; vid.loop = true; vid.playsInline = true; vid.controls = true; vid.preload = 'metadata'; vid.poster = safeUrl(item.preview); vid.autoplay = !reduced;
+      const vid = node('video'); vid.muted = true; vid.loop = true; vid.playsInline = true; vid.controls = true; vid.preload = 'metadata'; vid.poster = safeUrl(item.preview); vid.autoplay = !reduced && !item.previewFrame;
       vid.setAttribute('aria-label', `Scroll recording of ${item.name}`);
-      v.append(vid); v.classList.add('is-playing');
+      vid.addEventListener('loadedmetadata', () => v.classList.add('is-playing'), { once: true });
+      vid.addEventListener('error', () => { vid.remove(); v.classList.remove('is-playing'); }, { once: true });
+      vid.src = safeUrl(item.video);
+      v.append(vid);
     }
     return v;
   }
@@ -113,46 +166,30 @@ function visual(item, { large = false } = {}) {
     v.classList.add('v-brand'); v.style.background = bg; v.style.color = fg; v.style.borderColor = 'transparent';
     const bar = node('div', 'bar'); cs.slice(0, 6).forEach((h) => { const i = node('i'); i.style.background = h; bar.append(i); });
     v.append(node('small', '', [item.theme, item.category].filter(Boolean).join(' · ')), node('b', '', item.name), bar);
+    thumbnail(v, [item.preview], { alt: `Reference image for ${item.name}` });
     return v;
   }
-  if (c === 'showcases' && safeUrl(item.preview)) {
-    const img = node('img'); img.src = safeUrl(item.preview); img.alt = `Still from ${item.name}`;
-    img.loading = 'lazy'; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
-    img.addEventListener('error', () => imageFailed(img, v, item), { once: true });
-    v.append(img, node('span', 'badge live', item.category || 'showcase'));
-    return v;
-  }
-  if (c === 'transitions' && safeUrl(item.preview)) {
-    const img = node('img');
-    img.src = safeUrl(isDark() && item.previewDark ? item.previewDark : item.preview);
-    img.alt = `Preview of the ${item.name} transition`; img.loading = 'lazy'; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
-    img.addEventListener('error', () => imageFailed(img, v, item), { once: true });
-    v.append(img, node('span', 'badge', 'transition'));
-    return v;
-  }
-  if (c === 'codrops' && safeUrl(item.preview)) {
-    const img = node('img'); img.src = safeUrl(item.preview); img.alt = `Preview of ${item.name}`;
-    // GitHub's generated repo card is a wide text layout: show it whole instead of cropping it
-    if (item.previewSource === 'github-social-card') img.className = 'contain';
-    img.loading = 'lazy'; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
-    img.addEventListener('error', () => imageFailed(img, v, item), { once: true });
-    v.append(img, node('span', 'badge', item.kind === 'article-reference' ? 'article' : 'demo repo'));
-    return v;
-  }
-  if (c === 'threejs' && safeUrl(item.preview)) {
-    const img = node('img'); img.src = safeUrl(item.preview); img.alt = `Screenshot of the three.js example ${item.name}`;
-    img.loading = 'lazy'; img.decoding = 'async';
-    img.addEventListener('error', () => imageFailed(img, v, item), { once: true });
-    v.append(img, node('span', 'badge', item.category));
+  if (safeUrl(item.preview) || safeUrl(item.previewSocialCard)) {
+    const candidates = [c === 'transitions' && isDark() ? item.previewDark : null, item.preview, item.previewSocialCard];
+    const badges = { showcases: item.category || 'Showcase', transitions: 'Transition',
+      codrops: item.kind === 'article-reference' ? 'Article' : 'Demo repo', threejs: item.category,
+      motion: item.platform || 'Motion',
+      'visual-demos': item.platform };
+    const className = item.previewSource === 'github-social-card' || c === 'fluent-ui' ? 'contain' :
+      c === 'motion' ? 'demo-preview' :
+        c === 'visual-demos' ? `demo-preview${item.platform === 'Apache ECharts' ? ' demo-preview--chart' : ''}` : '';
+    imageVisual(v, item, candidates, { alt: `Preview of ${item.name}`, className, badge: badges[c], live: c === 'showcases' });
     return v;
   }
   if (c === 'icons' && safeUrl(item.svg)) {
     v.classList.add('v-icon');
-    const img = node('img'); img.src = safeUrl(item.svg); img.alt = `${item.name} icon`; img.loading = 'lazy'; img.decoding = 'async';
-    img.width = 64; img.height = 64;
-    v.append(img, node('span', 'k', item.set));
+    thumbnail(v, [item.svg], { alt: `${item.name} icon`, onFailure: () => {
+      v.classList.remove('v-icon'); v.replaceChildren(); typeVisual(item, v);
+    } });
+    v.append(node('span', 'k', item.set));
     return v;
   }
+  if (c === 'mdn-compat' || c === 'webdx-baseline') return supportVisual(item, v);
   if (c === 'google-fonts') {
     loadGoogleFont(item.name);
     v.classList.add('v-font', 'gf');
@@ -169,13 +206,6 @@ function visual(item, { large = false } = {}) {
   }
   return typeVisual(item, v);
 }
-// a preview that fails to load (404, rate limit) turns its own frame into the typographic tile
-function imageFailed(img, v, item) {
-  img.remove();
-  v.querySelectorAll('.badge, video').forEach((n) => n.remove());
-  v.classList.remove('is-playing');
-  typeVisual(item, v);
-}
 function typeVisual(item, v = node('div', 'card-visual')) {
   const h = hash(item.name + item.collection);
   v.classList.add('v-type');
@@ -183,8 +213,9 @@ function typeVisual(item, v = node('div', 'card-visual')) {
   v.style.setProperty('--h', String(200 + (h % 140)));
   v.style.setProperty('--gx', `${30 + (h % 50)}%`);
   v.style.setProperty('--gy', `${20 + ((h >> 3) % 50)}%`);
-  const kind = item.platform || item.kind?.replace(/-/g, ' ') || item.section || COLLECTIONS[item.collection].short;
-  v.append(node('span', 'k', kind), node('b', '', item.name), node('span', 'dom', domain(item.url)));
+  const motionLink = item.collection === 'motion' && !item.preview ? 'Motion · Link reference' : '';
+  const kind = item.previewStatus || motionLink || item.component || item.set || item.platform || item.kind?.replace(/-/g, ' ') || item.section || COLLECTIONS[item.collection].short;
+  v.append(node('span', 'k', kind), node('b', '', item.story || item.name), node('span', 'dom', domain(item.url)));
   return v;
 }
 
@@ -220,13 +251,17 @@ function card(item, i) {
   const meta = node('div', 'card-meta');
   meta.append(node('h2', '', item.name), node('span', '', COLLECTIONS[item.collection].short));
   a.append(v, meta, node('p', 'card-sub', subtitle(item)), hit);
-  if ((item.collection === 'captures' || item.collection === 'lusion') && canHover && !reduced && safeUrl(item.video)) {
+  const hasCapture = item.collection === 'captures' || item.collection === 'lusion';
+  const previewVideo = hasCapture ? item.video : item.previewVideo;
+  if (canHover && !reduced && !item.previewFrame && safeUrl(item.preview) && safeUrl(previewVideo)) {
     let vid = null;
     a.addEventListener('pointerenter', () => {
-      vid = node('video'); vid.src = safeUrl(item.video); vid.muted = true; vid.loop = true; vid.playsInline = true; vid.preload = 'auto';
+      vid = node('video'); vid.src = safeUrl(previewVideo); vid.muted = true; vid.loop = true; vid.playsInline = true; vid.preload = 'auto';
+      if (item.collection === 'motion') vid.classList.add('motion-preview');
       vid.setAttribute('aria-hidden', 'true');
       v.append(vid);
-      vid.play().then(() => v.classList.add('is-playing')).catch(() => {});
+      const hoverVideo = vid;
+      vid.play().then(() => { if (vid === hoverVideo) v.classList.add('is-playing'); }).catch(() => {});
     });
     a.addEventListener('pointerleave', () => { v.classList.remove('is-playing'); if (vid) { vid.pause(); vid.remove(); vid = null; } });
   }
@@ -245,7 +280,8 @@ function row(dl, label, value) {
   dl.append(dd);
 }
 function openDrawer(item) {
-  $('#drawer-kind').textContent = `${COLLECTIONS[item.collection].label}${item.kind ? ' · ' + item.kind.replace(/-/g, ' ') : ''}`;
+  const kind = item.kind && item.collection !== 'visual-demos' ? ' · ' + item.kind.replace(/-/g, ' ') : '';
+  $('#drawer-kind').textContent = COLLECTIONS[item.collection].label + kind;
   $('#drawer-title').textContent = item.name;
   $('#drawer-desc').textContent = item.description || '';
   $('#drawer-visual').replaceChildren(visual(item, { large: true }));
@@ -282,6 +318,14 @@ function openDrawer(item) {
   row(dl, 'Icon set', item.set);
   row(dl, 'Theme', item.theme);
   row(dl, 'Category', item.category || item.section);
+  row(dl, 'Baseline', BASELINE[item.baseline]);
+  row(dl, 'Baseline since', item.baselineSince);
+  row(dl, 'Feature groups', item.groups);
+  row(dl, 'Compatibility key', item.compatKey);
+  row(dl, 'Browser support', Object.entries(item.browserSupport || {}).map(([browser, version]) => `${BROWSERS[browser] || browser} ${version}`));
+  row(dl, 'Thumbnail', item.previewStatus);
+  row(dl, 'Story preview captured', item.previewCaptured);
+  row(dl, 'Story preview action', item.previewAction);
   row(dl, 'Platform', item.platform);
   row(dl, 'Tags', (item.tags || []).slice(0, 8));
   if (item.viewport) row(dl, 'Viewport', `${item.viewport.width} × ${item.viewport.height}${item.viewport.mobile ? ' · mobile' : ''}`);
@@ -296,6 +340,10 @@ function openDrawer(item) {
   const open = link('Open original ↗', item.url, 'pill pill--solid'); links.append(open);
   if (item.remix) links.append(link('Remix ↗', item.remix));
   if (item.demo && item.demo !== item.url) links.append(link('Live demo ↗', item.demo));
+  if (safeUrl(item.previewVideo)) links.append(link('Play preview ↗', item.previewVideo));
+  if (item.video && item.previewStatus) links.append(link('Capture recording ↗', item.video));
+  if (Array.isArray(item.spec)) item.spec.filter(safeUrl).slice(0, 3).forEach((url, i) => links.append(link(i ? `Specification ${i + 1} ↗` : 'Specification ↗', url)));
+  if (Array.isArray(item.mdn)) item.mdn.filter(safeUrl).slice(0, 2).forEach((url, i) => links.append(link(i ? 'More MDN compatibility ↗' : 'MDN compatibility ↗', url)));
   if (item.code) links.append(link('Source code ↗', item.code));
   if (item.buildPrompt) links.append(link('Build prompt for agents', item.buildPrompt, 'pill pill--accent'));
   if (item.guide && item.collection === 'showcases') links.append(link('Breakdown', item.guide));
@@ -324,9 +372,9 @@ function records() {
 function compute() {
   const words = state.q.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const list = records().filter((it) => (!state.theme || it.theme === state.theme) && words.every((w) => it.searchText.includes(w)));
-  if (!words.length && state.type === 'codrops') {
-    // lead with entries that have a real preview image; link-only articles go last
-    list.sort((a, b) => Number(!!b.preview) - Number(!!a.preview));
+  if (!words.length && (state.type === 'codrops' || state.type === 'fluent-ui' || state.type === 'motion')) {
+    // Lead with captured interaction states and other available previews.
+    list.sort((a, b) => Number(!!b.previewAction) - Number(!!a.previewAction) || Number(!!b.preview) - Number(!!a.preview));
   }
   if (words.length) {
     const score = (it) => words.reduce((s, w) => s + (it.nameLower.startsWith(w) ? 3 : it.nameLower.includes(w) ? 2 : 0), 0);
@@ -386,8 +434,11 @@ function buildChips() {
     b.addEventListener('click', () => { state.type = key; if (key !== 'styles' && key !== 'all') state.theme = ''; sync(); ensure(key); });
     return b;
   };
-  const order = Object.keys(COLLECTIONS).sort((a, b) => (a === 'showcases' ? -1 : b === 'showcases' ? 1 : (counts[b] || 0) - (counts[a] || 0)));
-  chipsEl.replaceChildren(mk('all', 'Everything', total || null), ...order.map((k) => mk(k, COLLECTIONS[k].label, counts[k], COLLECTIONS[k].dot)));
+  const featured = ['visual-demos', 'showcases'];
+  const order = Object.keys(COLLECTIONS).filter((key) => !featured.includes(key))
+    .sort((a, b) => (counts[b] || 0) - (counts[a] || 0));
+  chipsEl.replaceChildren(mk('all', 'Everything', total || null),
+    ...[...featured, ...order].map((k) => mk(k, COLLECTIONS[k].label, counts[k], COLLECTIONS[k].dot)));
   $('#total-count').textContent = total.toLocaleString();
 }
 // When the results change while you're scrolled down, the page gets shorter and the browser

@@ -258,12 +258,15 @@ def build_sources(entries):
     out += "| [Lucide](https://lucide.dev/) · [Tabler Icons](https://tabler.io/icons) | Icon names, categories and tags at pinned npm versions | ISC / MIT; SVGs linked, not copied |\n"
     out += "| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Attributed, commit-pinned DESIGN.md analyses | Upstream MIT licence retained; website assets/brands are separate |\n"
     out += "| [Brad Traversy's design resources](https://github.com/bradtraversy/design-resources-for-developers#stock-videos) | Stock-video, media, motion and design-resource links | List MIT; check each provider and asset licence before reuse |\n"
+    out += "| [Implementation references](docs/implementation-references.md) | UI patterns, browser demos and framework examples from their maintainers | Links and metadata; see the upstream terms or example licence |\n"
+    out += "| [Fluent UI, WebDX and MDN](docs/implementation-references.md#storybook-and-browser-support) | Interactive examples and versioned browser-support metadata | Source terms apply to demos; WebDX data is Apache-2.0 and MDN compatibility data is CC0-1.0 |\n"
+    out += "| [Visual demos](docs/implementation-references.md#visual-demos) | Frontend demos with maintainer-published thumbnails | Thumbnails link to the publisher; example code and assets keep their upstream terms |\n"
     out += "\nCapture packages overlap the Lusion link catalog; tracked rows are not unique websites. [Source crawling policies](data/source-policies.json) distinguish public Lusion captures from Refero's existing metadata index.\n"
     out += "\n## 🔍 Find the source of any entry\n\n```bash\n# which page did \"Linear\" come from?\ngrep -i '\"Linear\"\\|,Linear,' data/sources.csv\n```\n\nColumns: `library_file, name, item_url, taken_from, collected`.\n\n"
     out += "## ♻️ Rebuild\n\n```bash\npython3 scripts/build-catalog.py\n```\n"
     write("SOURCES.md", out)
     with open(DATA / "sources.csv", "w", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["library_file", "name", "item_url", "taken_from", "collected"])
         w.writerows(TRACK)
 
@@ -276,7 +279,14 @@ if __name__ == "__main__":
                             ("google-fonts.json", "fonts/google-fonts/README.md"),
                             ("threejs-examples.json", "animations/threejs-examples/README.md"),
                             ("open-icons.json", "icons/open-icons/README.md"),
-                            ("showcases.json", "inspiration/showcases/README.md")]:
+                            ("showcases.json", "inspiration/showcases/README.md"),
+                            ("ui-patterns.json", "data/ui-patterns.json"),
+                            ("web-demos.json", "data/web-demos.json"),
+                            ("framework-examples.json", "data/framework-examples.json"),
+                            ("fluent-ui.json", "data/fluent-ui.json"),
+                            ("webdx-baseline.json", "data/webdx-baseline.json"),
+                            ("mdn-compat.json", "data/mdn-compat.json"),
+                            ("visual-demos.json", "data/visual-demos.json")]:
         path = DATA / filename
         if path.exists():
             dataset = json.loads(path.read_text())

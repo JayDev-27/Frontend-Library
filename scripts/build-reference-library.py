@@ -50,6 +50,7 @@ def link_lusion_index(captures):
 
 def build():
     items = []
+    thumbnails = json.loads((ROOT / "data/capture-thumbnails.json").read_text())
     for path in sorted((ROOT / "captures").glob("*/*/page.json")):
         record = json.loads(path.read_text())
         base = path.parent.relative_to(ROOT).as_posix()
@@ -66,8 +67,16 @@ def build():
                 "viewport": record["viewport"], "tags": tags, "record": f"{base}/page.json", "guide": guide,
                 "checkpointCount": len(record.get("checkpoints", [])), "resourceCount": len(record.get("resources", [])),
                 "scrollCoverage": record.get("scroll", {}).get("coverage"), "group": group}
-        if record.get("preview"):
-            item["preview"] = f"{base}/{record['preview']}"
+        preview = thumbnails.get(record["id"], record.get("preview"))
+        if preview:
+            if record["id"] in thumbnails:
+                if not any(frame["file"] == preview and frame["state"]["url"] == record["url"]
+                           for frame in record.get("checkpoints", [])):
+                    raise ValueError(f"{record['id']}: thumbnail must be a checkpoint of the recorded route")
+                item["previewFrame"] = preview
+            item["preview"] = f"{base}/{preview}"
+        elif record["id"] in thumbnails or record["status"] == "failed":
+            item["previewStatus"] = "Capture unavailable" if record["status"] == "failed" else "Capture needs review"
         if record.get("video"):
             item["video"] = f"{base}/{record['video']['file']}"
         items.append(item)
@@ -129,12 +138,23 @@ def build():
                            ("transitions", "transitions.json"), ("godly", "godly.json"), ("fonts", "envato-award-fonts.json"),
                            ("captures", "landing-pages.json"), ("codrops", "codrops-webgl.json"),
                            ("design-md", "design-md.json"), ("media-resources", "video-resources.json"),
-                           ("google-fonts", "google-fonts.json"), ("threejs", "threejs-examples.json"), ("icons", "open-icons.json"), ("showcases", "showcases.json")]:
+                           ("google-fonts", "google-fonts.json"), ("threejs", "threejs-examples.json"), ("icons", "open-icons.json"), ("showcases", "showcases.json"),
+                           ("ui-patterns", "ui-patterns.json"), ("web-demos", "web-demos.json"), ("framework-examples", "framework-examples.json"),
+                           ("fluent-ui", "fluent-ui.json"), ("webdx-baseline", "webdx-baseline.json"), ("mdn-compat", "mdn-compat.json"),
+                           ("visual-demos", "visual-demos.json")]:
         if not (ROOT / "data" / filename).exists():
             continue
         data = json.loads((ROOT / "data" / filename).read_text())
+        evidence = {
+            "captures": "local-recordings-and-dom-facts",
+            "design-md": "licensed-design-analysis",
+            "fluent-ui": "linked-metadata-and-selected-story-previews",
+            "webdx-baseline": "versioned-browser-support-metadata",
+            "mdn-compat": "versioned-browser-support-metadata",
+            "visual-demos": "linked-demos-and-publisher-thumbnails",
+        }
         collections.append({"name": name, "path": f"data/{filename}", "count": len(data["items"]),
-                            "evidence": "local-recordings-and-dom-facts" if name == "captures" else "licensed-design-analysis" if name == "design-md" else "linked-metadata"})
+                            "evidence": evidence.get(name, "linked-metadata")})
     write("data/library-manifest.json", json.dumps({"version": 1, "collections": collections,
           "skill": ".agents/skills/frontend-library/SKILL.md", "query": "scripts/query-library.py",
           "viewer": "library/index.html", "sourcePolicies": "data/source-policies.json",

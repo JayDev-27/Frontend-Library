@@ -1,0 +1,114 @@
+{
+  "collected": "2026-12-07",
+  "viewport": {
+    "width": 576,
+    "height": 340
+  },
+  "items": {
+    "fluent-components-avatar--default": {
+      "file": "library/previews/fluent-ui/fluent-components-avatar--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-avatar--default&viewMode=story"
+    },
+    "fluent-components-breadcrumb--default": {
+      "file": "library/previews/fluent-ui/fluent-components-breadcrumb--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-breadcrumb--default&viewMode=story"
+    },
+    "fluent-components-checkbox--default": {
+      "file": "library/previews/fluent-ui/fluent-components-checkbox--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-checkbox--default&viewMode=story"
+    },
+    "fluent-components-combobox--default": {
+      "file": "library/previews/fluent-ui/fluent-components-combobox--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-combobox--default&viewMode=story",
+      "action": "Open the list of options"
+    },
+    "fluent-components-dialog--default": {
+      "file": "library/previews/fluent-ui/fluent-components-dialog--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-dialog--default&viewMode=story",
+      "action": "Open the dialog"
+    },
+    "fluent-components-drawer--default": {
+      "file": "library/previews/fluent-ui/fluent-components-drawer--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-drawer--default&viewMode=story",
+      "action": "Open the drawer"
+    },
+    "fluent-components-field--default": {
+      "file": "library/previews/fluent-ui/fluent-components-field--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-field--default&viewMode=story"
+    },
+    "fluent-components-input--default": {
+      "file": "library/previews/fluent-ui/fluent-components-input--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-input--default&viewMode=story"
+    },
+    "fluent-components-messagebar--default": {
+      "file": "library/previews/fluent-ui/fluent-components-messagebar--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-messagebar--default&viewMode=story"
+    },
+    "fluent-components-popover--default": {
+      "file": "library/previews/fluent-ui/fluent-components-popover--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-popover--default&viewMode=story",
+      "action": "Open the popover"
+    },
+    "fluent-components-progressbar--default": {
+      "file": "library/previews/fluent-ui/fluent-components-progressbar--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-progressbar--default&viewMode=story"
+    },
+    "fluent-components-radiogroup--default": {
+      "file": "library/previews/fluent-ui/fluent-components-radiogroup--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-radiogroup--default&viewMode=story"
+    },
+    "fluent-components-rating--default": {
+      "file": "library/previews/fluent-ui/fluent-components-rating--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-rating--default&viewMode=story"
+    },
+    "fluent-components-searchbox--default": {
+      "file": "library/previews/fluent-ui/fluent-components-searchbox--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-searchbox--default&viewMode=story"
+    },
+    "fluent-components-select--default": {
+      "file": "library/previews/fluent-ui/fluent-components-select--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-select--default&viewMode=story"
+    },
+    "fluent-components-skeleton--default": {
+      "file": "library/previews/fluent-ui/fluent-components-skeleton--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-skeleton--default&viewMode=story"
+    },
+    "fluent-components-slider--default": {
+      "file": "library/previews/fluent-ui/fluent-components-slider--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-slider--default&viewMode=story"
+    },
+    "fluent-components-spinbutton--default": {
+      "file": "library/previews/fluent-ui/fluent-components-spinbutton--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-spinbutton--default&viewMode=story"
+    },
+    "fluent-components-switch--default": {
+      "file": "library/previews/fluent-ui/fluent-components-switch--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-switch--default&viewMode=story"
+    },
+    "fluent-components-table--default": {
+      "file": "library/previews/fluent-ui/fluent-components-table--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-table--default&viewMode=story"
+    },
+    "fluent-components-tablist--default": {
+      "file": "library/previews/fluent-ui/fluent-components-tablist--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-tablist--default&viewMode=story"
+    },
+    "fluent-components-toast--default": {
+      "file": "library/previews/fluent-ui/fluent-components-toast--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-toast--default&viewMode=story",
+      "action": "Show a toast"
+    },
+    "fluent-components-toolbar--default": {
+      "file": "library/previews/fluent-ui/fluent-components-toolbar--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-toolbar--default&viewMode=story"
+    },
+    "fluent-components-tooltip--default": {
+      "file": "library/previews/fluent-ui/fluent-components-tooltip--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-tooltip--default&viewMode=story"
+    },
+    "fluent-components-tree--default": {
+      "file": "library/previews/fluent-ui/fluent-components-tree--default.jpg",
+      "url": "https://storybooks.fluentui.dev/react/iframe.html?id=components-tree--default&viewMode=story"
+    }
+  }
+}
