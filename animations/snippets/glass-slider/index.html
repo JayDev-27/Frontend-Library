@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glass slider</title>
+<!-- Original MIT-licensed snippet for Frontend Library. Inspired by the look of Liquid Glass UI
+     (https://liquidglass.onemorethink.dev/, MIT); no code from it is used. -->
+<style>
+:root { color-scheme: dark; --ink: #f4f6ff; --muted: rgba(244, 246, 255, .62); }
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { display: grid; place-items: center; overflow: hidden; background: #07080d; color: var(--ink);
+  font: 500 15px/1.4 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, sans-serif; -webkit-font-smoothing: antialiased; }
+/* ── glass ───────────────────────────────────────────── */
+.glass { position: relative; isolation: isolate; background: rgba(255, 255, 255, .06);
+  -webkit-backdrop-filter: blur(14px) saturate(1.8); backdrop-filter: blur(14px) saturate(1.8);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .55), inset 0 -1px 1px rgba(255, 255, 255, .18), inset 0 0 0 1px rgba(255, 255, 255, .16),
+    0 14px 34px -12px rgba(0, 0, 0, .55), 0 2px 6px rgba(0, 0, 0, .18); }
+.glass::after { /* specular sheen along the top-left rim */
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255, 255, 255, .38), rgba(255, 255, 255, 0) 38%, rgba(255, 255, 255, 0) 70%, rgba(255, 255, 255, .14));
+  mix-blend-mode: screen; }
+html.embed .caption { display: none; }
+.caption { position: fixed; left: 0; right: 0; bottom: 18px; text-align: center; color: var(--muted); font: 600 11px/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .16em; text-transform: uppercase; }
+
+/* ── snippet ─────────────────────────────────────────── */
+.card { width: min(420px, 88vw); padding: 26px 26px 30px; border-radius: 28px; background: linear-gradient(160deg, #141826, #0c0e16); box-shadow: inset 0 0 0 1px rgba(255,255,255,.08), 0 30px 60px -30px rgba(0,0,0,.8); }
+.head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 22px; }
+.head b { font-weight: 600; } .head output { font: 600 28px/1 ui-sans-serif, system-ui; font-variant-numeric: tabular-nums; letter-spacing: -.03em; }
+.track { position: relative; height: 40px; touch-action: none; cursor: pointer; }
+.rail { position: absolute; left: 0; right: 0; top: 14px; height: 12px; border-radius: 999px; overflow: hidden; background: repeating-linear-gradient(90deg, rgba(255,255,255,.12) 0 2px, transparent 2px 9px), rgba(255,255,255,.08); }
+.fill { position: absolute; inset: 0 auto 0 0; border-radius: inherit; background: linear-gradient(90deg, #ff2d55, #ff9500, #ffcc00); }
+.fill::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, rgba(255,255,255,.35) 0 2px, transparent 2px 9px); }
+.thumb { position: absolute; top: 2px; left: 0; width: 58px; height: 36px; border-radius: 999px; will-change: transform; outline: none; }
+.thumb:focus-visible { box-shadow: 0 0 0 2px #fff; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="head"><b>Exposure</b><output id="out">62</output></div>
+  <div class="track"><div class="rail"><div class="fill"></div></div><div class="thumb glass" role="slider" tabindex="0" aria-label="Exposure" aria-valuemin="0" aria-valuemax="100" aria-valuenow="62"></div></div>
+</div>
+<div class="caption">glass slider</div>
+<script>
+if (new URLSearchParams(location.search).has('embed')) document.documentElement.classList.add('embed');
+// ── liquid glass (no dependencies) ─────────────────────────
+// A refraction map is drawn into a canvas once per size: red/green encode how far each
+// pixel of the backdrop is pulled inward, strongest along the rim, like a thick glass edge.
+// Chromium renders it through backdrop-filter: url(#filter); other browsers get frosted glass.
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const refracts = !!(navigator.userAgentData && navigator.userAgentData.brands.some((b) => /Chromium/.test(b.brand)));
+let glassId = 0;
+const glassCache = new Map();
+function liquidGlass(el, { radius = 999, bezel = 16, scale = 48, magnify = 0 } = {}) {
+  if (!refracts) return;
+  const w = Math.round(el.offsetWidth), h = Math.round(el.offsetHeight), r = Math.min(radius, w / 2, h / 2);
+  const key = [w, h, r, bezel, scale, magnify].join();
+  if (glassCache.has(key)) { el.style.backdropFilter = glassCache.get(key); return; }
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  const ctx = c.getContext('2d'), img = ctx.createImageData(w, h), d = img.data;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const px = x + 0.5 - w / 2, py = y + 0.5 - h / 2;
+    const qx = Math.abs(px) - (w / 2 - r), qy = Math.abs(py) - (h / 2 - r);
+    const ox = Math.max(qx, 0), oy = Math.max(qy, 0), ol = Math.hypot(ox, oy);
+    const inside = -(ol + Math.min(Math.max(qx, qy), 0) - r); // distance from the rim, > 0 inside
+    let dx = magnify * px / (w / 2), dy = magnify * py / (h / 2); // a gentle whole-lens magnification
+    if (inside > 0 && inside < bezel) {
+      const t = 1 - inside / bezel, m = t * t; // convex rim: bends hardest at the edge
+      let nx = 0, ny = 0;
+      if (ol > 0) { nx = (ox / ol) * Math.sign(px); ny = (oy / ol) * Math.sign(py); } else if (qx > qy) nx = Math.sign(px); else ny = Math.sign(py);
+      dx += nx * m; dy += ny * m;
+    }
+    const i = (y * w + x) * 4;
+    d[i] = 128 - Math.max(-1, Math.min(1, dx)) * 127; d[i + 1] = 128 - Math.max(-1, Math.min(1, dy)) * 127; d[i + 2] = 128; d[i + 3] = 255;
+  }
+  ctx.putImageData(img, 0, 0);
+  const id = `glass-${++glassId}`, NS = 'http://www.w3.org/2000/svg';
+  let defs = document.getElementById('glass-defs');
+  if (!defs) { defs = document.createElementNS(NS, 'svg'); defs.id = 'glass-defs'; defs.setAttribute('aria-hidden', 'true'); defs.style.cssText = 'position:absolute;width:0;height:0'; document.body.append(defs); }
+  // red and green bend a little further than blue: a hint of chromatic dispersion at the rim
+  defs.insertAdjacentHTML('beforeend', `<filter id="${id}" x="0" y="0" width="${w}" height="${h}" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+    <feImage href="${c.toDataURL()}" x="0" y="0" width="${w}" height="${h}" preserveAspectRatio="none" result="map"/>
+    <feDisplacementMap in="SourceGraphic" in2="map" scale="${scale}" xChannelSelector="R" yChannelSelector="G" result="warm"/>
+    <feDisplacementMap in="SourceGraphic" in2="map" scale="${scale * 0.86}" xChannelSelector="R" yChannelSelector="G" result="cool"/>
+    <feColorMatrix in="warm" values="1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0" result="rg"/>
+    <feColorMatrix in="cool" values="0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0" result="b"/>
+    <feComposite in="rg" in2="b" operator="arithmetic" k2="1" k3="1"/>
+  </filter>`);
+  const value = `url(#${id}) saturate(1.5) brightness(1.05)`;
+  glassCache.set(key, value); el.style.backdropFilter = value;
+}
+// critically-damped-ish spring for positions; jumps straight to the target under reduced motion
+function spring(onFrame, { stiffness = 420, damping = 30 } = {}) {
+  let x = 0, v = 0, to = 0, raf = 0, last = 0;
+  const step = (t) => {
+    const dt = Math.min(0.032, (t - last) / 1000 || 0.016); last = t;
+    v += (-stiffness * (x - to) - damping * v) * dt; x += v * dt;
+    if (Math.abs(v) < 0.02 && Math.abs(x - to) < 0.02) { x = to; v = 0; raf = 0; onFrame(x, 0); return; }
+    onFrame(x, v); raf = requestAnimationFrame(step);
+  };
+  return {
+    get value() { return x; },
+    to(target, jump) {
+      to = target;
+      if (jump || reduce) { cancelAnimationFrame(raf); raf = 0; x = to; v = 0; onFrame(x, 0); return; }
+      if (!raf) { last = performance.now(); raf = requestAnimationFrame(step); }
+    },
+  };
+}
+
+// ── snippet ───────────────────────────────────────────
+const track = document.querySelector('.track'), thumb = document.querySelector('.thumb'), fill = document.querySelector('.fill'), out = document.getElementById('out');
+liquidGlass(thumb, { bezel: 12, scale: 40, magnify: 0.3 });
+let value = 62, dragging = false;
+const s = spring((v, vel) => {
+  const max = track.offsetWidth - thumb.offsetWidth, x = (v / 100) * max;
+  const grow = dragging ? 1.18 : 1, stretch = Math.min(0.3, Math.abs(vel) / 900);
+  thumb.style.transform = `translateX(${x}px) scale(${grow + stretch}, ${grow - stretch * 0.4})`;
+  fill.style.width = `${x + thumb.offsetWidth / 2}px`;
+}, { stiffness: 360, damping: 26 });
+function set(v, jump) { value = Math.round(Math.max(0, Math.min(100, v))); out.textContent = value; thumb.setAttribute('aria-valuenow', value); s.to(value, jump); }
+const fromX = (cx) => { const r = track.getBoundingClientRect(); return ((cx - r.left - thumb.offsetWidth / 2) / (r.width - thumb.offsetWidth)) * 100; };
+track.addEventListener('pointerdown', (e) => { dragging = true; track.setPointerCapture(e.pointerId); set(fromX(e.clientX)); });
+track.addEventListener('pointermove', (e) => { if (dragging) set(fromX(e.clientX)); });
+track.addEventListener('pointerup', () => { dragging = false; s.to(value + 0.001); });
+thumb.addEventListener('keydown', (e) => { const d = { ArrowRight: 5, ArrowUp: 5, ArrowLeft: -5, ArrowDown: -5 }[e.key]; if (d) { e.preventDefault(); set(value + d); } });
+set(value, true);
+</script>
+</body>
+</html>

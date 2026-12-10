@@ -199,20 +199,17 @@ img { max-width: 100%; display: block; }
 }
 .star-btn:hover { border-color: var(--ink); box-shadow: 0 10px 30px -14px color-mix(in srgb, var(--blue) 70%, transparent); transform: translateY(-1px); }
 .star-btn:hover::before { background-position: 120% 0; }
-.star-btn .gh { width: 16px; height: 16px; margin: auto 0 auto 14px; fill: currentColor; flex: none; }
-.star-label { display: inline-flex; align-items: center; gap: 7px; padding: 0 12px 0 9px; }
-.star-label .star { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linejoin: round; transition: transform .5s var(--ease-spring), fill .25s, stroke .25s; }
-.star-btn:hover .star { fill: #f5c542; stroke: #f5c542; transform: rotate(72deg) scale(1.15); }
-.star-count { display: inline-flex; align-items: center; padding: 0 14px; border-left: 1px solid var(--line); font-variant-numeric: tabular-nums; min-width: 44px; justify-content: center; background: color-mix(in srgb, var(--ink) 4%, transparent); }
+.star-btn .gh { width: 16px; height: 16px; margin: auto 9px auto 14px; fill: currentColor; flex: none; transition: transform .5s var(--ease-spring); }
+.star-btn:hover .gh { transform: rotate(-8deg) scale(1.08); }
+.star-count { display: inline-flex; align-items: center; padding: 0 15px 0 0; font-variant-numeric: tabular-nums; min-width: 18px; justify-content: center; }
+.star-btn:hover .star-count { color: var(--blue); }
 .star-btn.is-loading .star-count { color: var(--muted); }
 .star-btn.is-bump .star-count { animation: star-bump .6s var(--ease-spring); }
 @keyframes star-bump { 40% { transform: translateY(-3px); color: var(--blue); } }
-@media (max-width: 720px) { .star-label { display: none; } .star-btn .gh { margin-right: 10px; } }
-@media (prefers-reduced-motion: reduce) { .star-btn, .star-btn::before, .star-label .star { transition: none; } .star-btn.is-bump .star-count { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .star-btn, .star-btn::before, .star-btn .gh { transition: none; } .star-btn.is-bump .star-count { animation: none; } }
 
 /* ── responsive nav: secondary links go first, then the wordmark stacks ── */
 @media (max-width: 760px) { .nav .hide-sm { display: none; } }
-@media (max-width: 640px) { .star-label { display: none; } .star-btn .gh { margin-right: 10px; } }
 @media (max-width: 560px) {
   .nav { padding-left: 16px; padding-right: 16px; gap: 10px; }
   .nav-links { gap: 6px; }
@@ -221,7 +218,7 @@ img { max-width: 100%; display: block; }
   .brand-logo { height: 26px; }
   .pill { padding: 0 12px; letter-spacing: .03em; }
   .pill .dot { display: none; }
-  .star-btn .gh { margin-left: 11px; margin-right: 8px; }
-  .star-count { min-width: 30px; padding: 0 10px; }
+  .star-btn .gh { margin-left: 12px; margin-right: 7px; }
+  .star-count { padding-right: 12px; }
   #theme-toggle { display: none; }
 }

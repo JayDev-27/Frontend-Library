@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Build site/index-previews.json: a small per-collection sample for the landing
+index hover card, so the landing never has to load the full catalogs.
+
+Image collections get up to 9 preview images spread across the catalog (local
+renders with the most detail first). Collections without images get the data
+their designed tile needs: icons, browser support, font families, palettes or
+example paths.
+
+Run after catalog or preview changes:  python3 scripts/build-index-previews.py
+"""
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "site/index-previews.json"
+MANIFEST = json.loads((ROOT / "data/library-manifest.json").read_text())
+
+
+def items(path):
+    data = json.loads((ROOT / path).read_text())
+    return data["items"] if isinstance(data, dict) else data
+
+
+def spread(seq, n):
+    if len(seq) <= n:
+        return list(seq)
+    step = len(seq) / n
+    return [seq[int(i * step)] for i in range(n)]
+
+
+def image_sample(rows, n=9):
+    seen, local, remote = set(), [], []
+    for r in rows:
+        p = r.get("preview")
+        if not isinstance(p, str) or p in seen or p.endswith((".gif", ".svg")):
+            continue
+        if r.get("viewport", {}).get("mobile"):
+            continue
+        seen.add(p)
+        if p.startswith("http"):
+            if p.startswith("https://"):
+                remote.append(p)
+        elif (ROOT / p).is_file():
+            local.append(p)
+    # richer frames compress worse: prefer the largest local renders, keep catalog spread
+    if local:
+        rich = sorted(local, key=lambda p: (ROOT / p).stat().st_size, reverse=True)[: max(n * 4, 1)]
+        order = {p: i for i, p in enumerate(local)}
+        local = sorted(rich, key=order.get)
+    pool = local or remote
+    return spread(pool, n)
+
+
+def support(rows, n=6):
+    out = []
+    for r in rows:
+        bs = r.get("browserSupport") or {}
+        nm = r["name"]
+        # readable feature names only: no vendor prefixes, custom-property syntax or long sentences
+        if not re.match(r"^[A-Za-z][\w .()<>:-]{2,30}$", nm) or re.search(r"(^|\W)-?(moz|webkit|ms)-|webkit", nm, re.I):
+            continue
+        if not all(bs.get(b) for b in ("chrome", "firefox", "safari", "edge")):
+            continue
+        ok = lambda v: v not in ("No", "Removed", None) and not str(v).startswith("preview")
+        out.append({"name": nm, "b": [1 if ok(bs[b]) else 0 for b in ("chrome", "edge", "firefox", "safari")],
+                    "base": r.get("baseline")})
+    picked = [x for x in out if x.get("base") == "high"] or out
+    mixed = [x for x in out if 0 in x["b"]]
+    return spread(picked, n - 2) + spread(mixed, 2)
+
+
+result = {}
+for c in MANIFEST["collections"]:
+    name, rows = c["name"], items(c["path"])
+    entry = {"count": c["count"]}
+    imgs = image_sample(rows)
+    if len(imgs) >= 3:
+        entry |= {"kind": "images", "images": imgs}
+    elif name == "icons":
+        sets = {}
+        for r in rows:
+            sets.setdefault(r.get("set"), []).append(r["svg"])
+        pool = [u for s in sets.values() for u in spread(s, 8)]
+        entry |= {"kind": "icons", "icons": spread(pool, 16), "sets": [s for s in sets if s]}
+    elif name in ("mdn-compat", "webdx-baseline"):
+        entry |= {"kind": "support", "rows": support(rows)}
+    elif name == "google-fonts":
+        top = sorted(rows, key=lambda r: r.get("popularity") or 9e9)
+        cats = {}
+        for r in top:
+            cats.setdefault(r.get("category"), r["name"])
+        entry |= {"kind": "gfonts", "families": [{"name": f, "cat": k} for k, f in list(cats.items())[:4]]}
+    elif name == "fonts":
+        clean = [re.split(r"\s+[|\-–—]\s+|\s+(?:font|typeface)\b", r["name"].strip(), flags=re.I)[0].strip() for r in rows]
+        clean = [n for n in clean if 3 <= len(n) <= 16]
+        entry |= {"kind": "fontnames", "names": spread(clean, 5)}
+    elif name == "design-md":
+        pals = [{"name": r["name"], "colors": [x["hex"] for x in r.get("colors", [])][:6]} for r in rows if len(r.get("colors", [])) >= 4]
+        entry |= {"kind": "palettes", "palettes": spread(pals, 4)}
+    elif name == "framework-examples":
+        entry |= {"kind": "code", "paths": [r["url"].split("/examples/")[-1].strip("/") for r in spread(rows, 7)]}
+    else:
+        entry |= {"kind": "text"}
+    result[name] = entry
+
+OUT.write_text(json.dumps(result, separators=(",", ":"), ensure_ascii=False) + "\n")
+
+# site/palette-seed.js: the hero's tile colours, in the order landing.js applies them, so the
+# 3D shelf is drawn in its real palette from the first frame instead of placeholder colours
+HEX = re.compile(r"^#[0-9a-f]{3}([0-9a-f]{3})?$", re.I)
+refero = items("data/refero-styles.json")
+hexes = [c["hex"] for s in refero if len(s.get("colors") or []) >= 2 for c in s["colors"][:2] if HEX.match(c.get("hex", ""))][:1342]
+SEED = ROOT / "site/palette-seed.js"
+SEED.write_text("// Generated by scripts/build-index-previews.py: first 1,342 tile colours of the hero shelf.\nexport default " + json.dumps(hexes, separators=(",", ":")) + ";\n")
+print(f"wrote {SEED.relative_to(ROOT)}: {len(hexes)} colours, {SEED.stat().st_size // 1024} KB")
+print(f"wrote {OUT.relative_to(ROOT)}: {len(result)} collections, {OUT.stat().st_size // 1024} KB")
+for k, v in result.items():
+    print(f"  {k:20} {v['kind']:9} {len(v.get('images', v.get('icons', v.get('rows', v.get('families', v.get('names', v.get('palettes', v.get('paths', []))))))))}")

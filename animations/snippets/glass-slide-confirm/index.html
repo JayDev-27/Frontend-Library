@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slide to confirm</title>
+<!-- Original MIT-licensed snippet for Frontend Library. Inspired by the look of Liquid Glass UI
+     (https://liquidglass.onemorethink.dev/, MIT); no code from it is used. -->
+<style>
+:root { color-scheme: dark; --ink: #f4f6ff; --muted: rgba(244, 246, 255, .62); }
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { display: grid; place-items: center; overflow: hidden; background: #07080d; color: var(--ink);
+  font: 500 15px/1.4 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, sans-serif; -webkit-font-smoothing: antialiased; }
+/* ── glass ───────────────────────────────────────────── */
+.glass { position: relative; isolation: isolate; background: rgba(255, 255, 255, .06);
+  -webkit-backdrop-filter: blur(14px) saturate(1.8); backdrop-filter: blur(14px) saturate(1.8);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .55), inset 0 -1px 1px rgba(255, 255, 255, .18), inset 0 0 0 1px rgba(255, 255, 255, .16),
+    0 14px 34px -12px rgba(0, 0, 0, .55), 0 2px 6px rgba(0, 0, 0, .18); }
+.glass::after { /* specular sheen along the top-left rim */
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255, 255, 255, .38), rgba(255, 255, 255, 0) 38%, rgba(255, 255, 255, 0) 70%, rgba(255, 255, 255, .14));
+  mix-blend-mode: screen; }
+html.embed .caption { display: none; }
+.caption { position: fixed; left: 0; right: 0; bottom: 18px; text-align: center; color: var(--muted); font: 600 11px/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .16em; text-transform: uppercase; }
+
+/* ── snippet ─────────────────────────────────────────── */
+.bg { position: fixed; inset: 0; background: conic-gradient(from 210deg at 50% 60%, #0f2027, #2c5364, #3a1c71, #d76d77, #ffaf7b, #0f2027); filter: saturate(1.2); }
+.bg::after { content: ""; position: absolute; inset: 0; background: radial-gradient(70% 60% at 50% 50%, transparent, rgba(5,6,10,.65)); }
+.confirm { position: relative; width: min(360px, 86vw); height: 72px; border-radius: 999px; background: rgba(8, 9, 16, .45); box-shadow: inset 0 0 0 1px rgba(255,255,255,.14), 0 24px 50px -20px rgba(0,0,0,.7); -webkit-backdrop-filter: blur(24px) saturate(1.6); backdrop-filter: blur(24px) saturate(1.6); overflow: hidden; }
+.label { position: absolute; inset: 0; display: grid; place-items: center; padding-left: 64px; font-weight: 600; letter-spacing: -.01em;
+  background: linear-gradient(90deg, rgba(255,255,255,.35) 0%, #fff 45%, rgba(255,255,255,.35) 60%) 0 0 / 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: sheen 2.6s linear infinite; }
+@keyframes sheen { to { background-position: -250% 0; } }
+.progress { position: absolute; inset: 0 auto 0 0; width: 72px; border-radius: inherit; background: linear-gradient(90deg, rgba(52,199,89,.0), rgba(52,199,89,.55)); }
+.knob { position: absolute; left: 6px; top: 6px; width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center; touch-action: none; cursor: grab; will-change: transform; }
+.knob svg { width: 22px; height: 22px; stroke: #fff; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 1px 2px rgba(0,0,0,.4)); transition: transform .4s; }
+.confirm.done .label { animation: none; color: #fff; background: none; }
+.confirm.done .knob svg { transform: rotate(-90deg); }
+.reset { position: fixed; top: 18px; right: 18px; padding: 8px 14px; border-radius: 999px; border: 0; color: #fff; background: rgba(255,255,255,.12); font: 600 12px/1 inherit; font-family: inherit; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<div class="confirm"><div class="progress"></div><div class="label">Slide to pay $48.00</div>
+  <div class="knob glass" role="slider" tabindex="0" aria-label="Slide to confirm payment" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+</div>
+<button class="reset" type="button">Reset</button>
+<div class="caption">slide to confirm</div>
+<script>
+if (new URLSearchParams(location.search).has('embed')) document.documentElement.classList.add('embed');
+// ── liquid glass (no dependencies) ─────────────────────────
+// A refraction map is drawn into a canvas once per size: red/green encode how far each
+// pixel of the backdrop is pulled inward, strongest along the rim, like a thick glass edge.
+// Chromium renders it through backdrop-filter: url(#filter); other browsers get frosted glass.
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const refracts = !!(navigator.userAgentData && navigator.userAgentData.brands.some((b) => /Chromium/.test(b.brand)));
+let glassId = 0;
+const glassCache = new Map();
+function liquidGlass(el, { radius = 999, bezel = 16, scale = 48, magnify = 0 } = {}) {
+  if (!refracts) return;
+  const w = Math.round(el.offsetWidth), h = Math.round(el.offsetHeight), r = Math.min(radius, w / 2, h / 2);
+  const key = [w, h, r, bezel, scale, magnify].join();
+  if (glassCache.has(key)) { el.style.backdropFilter = glassCache.get(key); return; }
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  const ctx = c.getContext('2d'), img = ctx.createImageData(w, h), d = img.data;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const px = x + 0.5 - w / 2, py = y + 0.5 - h / 2;
+    const qx = Math.abs(px) - (w / 2 - r), qy = Math.abs(py) - (h / 2 - r);
+    const ox = Math.max(qx, 0), oy = Math.max(qy, 0), ol = Math.hypot(ox, oy);
+    const inside = -(ol + Math.min(Math.max(qx, qy), 0) - r); // distance from the rim, > 0 inside
+    let dx = magnify * px / (w / 2), dy = magnify * py / (h / 2); // a gentle whole-lens magnification
+    if (inside > 0 && inside < bezel) {
+      const t = 1 - inside / bezel, m = t * t; // convex rim: bends hardest at the edge
+      let nx = 0, ny = 0;
+      if (ol > 0) { nx = (ox / ol) * Math.sign(px); ny = (oy / ol) * Math.sign(py); } else if (qx > qy) nx = Math.sign(px); else ny = Math.sign(py);
+      dx += nx * m; dy += ny * m;
+    }
+    const i = (y * w + x) * 4;
+    d[i] = 128 - Math.max(-1, Math.min(1, dx)) * 127; d[i + 1] = 128 - Math.max(-1, Math.min(1, dy)) * 127; d[i + 2] = 128; d[i + 3] = 255;
+  }
+  ctx.putImageData(img, 0, 0);
+  const id = `glass-${++glassId}`, NS = 'http://www.w3.org/2000/svg';
+  let defs = document.getElementById('glass-defs');
+  if (!defs) { defs = document.createElementNS(NS, 'svg'); defs.id = 'glass-defs'; defs.setAttribute('aria-hidden', 'true'); defs.style.cssText = 'position:absolute;width:0;height:0'; document.body.append(defs); }
+  // red and green bend a little further than blue: a hint of chromatic dispersion at the rim
+  defs.insertAdjacentHTML('beforeend', `<filter id="${id}" x="0" y="0" width="${w}" height="${h}" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+    <feImage href="${c.toDataURL()}" x="0" y="0" width="${w}" height="${h}" preserveAspectRatio="none" result="map"/>
+    <feDisplacementMap in="SourceGraphic" in2="map" scale="${scale}" xChannelSelector="R" yChannelSelector="G" result="warm"/>
+    <feDisplacementMap in="SourceGraphic" in2="map" scale="${scale * 0.86}" xChannelSelector="R" yChannelSelector="G" result="cool"/>
+    <feColorMatrix in="warm" values="1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0" result="rg"/>
+    <feColorMatrix in="cool" values="0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0" result="b"/>
+    <feComposite in="rg" in2="b" operator="arithmetic" k2="1" k3="1"/>
+  </filter>`);
+  const value = `url(#${id}) saturate(1.5) brightness(1.05)`;
+  glassCache.set(key, value); el.style.backdropFilter = value;
+}
+// critically-damped-ish spring for positions; jumps straight to the target under reduced motion
+function spring(onFrame, { stiffness = 420, damping = 30 } = {}) {
+  let x = 0, v = 0, to = 0, raf = 0, last = 0;
+  const step = (t) => {
+    const dt = Math.min(0.032, (t - last) / 1000 || 0.016); last = t;
+    v += (-stiffness * (x - to) - damping * v) * dt; x += v * dt;
+    if (Math.abs(v) < 0.02 && Math.abs(x - to) < 0.02) { x = to; v = 0; raf = 0; onFrame(x, 0); return; }
+    onFrame(x, v); raf = requestAnimationFrame(step);
+  };
+  return {
+    get value() { return x; },
+    to(target, jump) {
+      to = target;
+      if (jump || reduce) { cancelAnimationFrame(raf); raf = 0; x = to; v = 0; onFrame(x, 0); return; }
+      if (!raf) { last = performance.now(); raf = requestAnimationFrame(step); }
+    },
+  };
+}
+
+// ── snippet ───────────────────────────────────────────
+const box = document.querySelector('.confirm'), knob = box.querySelector('.knob'), prog = box.querySelector('.progress'), label = box.querySelector('.label');
+liquidGlass(knob, { bezel: 16, scale: 30, magnify: 0.2 });
+const max = () => box.offsetWidth - knob.offsetWidth - 12;
+let start = 0, base = 0, dragging = false, done = false;
+const s = spring((x, v) => { const sq = Math.min(0.25, Math.abs(v) / 1800); knob.style.transform = `translateX(${x}px) scale(${1 + sq}, ${1 - sq * 0.5})`; prog.style.width = `${x + 72}px`; if (!done) label.style.opacity = Math.max(0, 1 - x / (max() * 0.55)); knob.setAttribute('aria-valuenow', Math.round((x / max()) * 100)); }, { stiffness: 320, damping: 24 });
+s.to(0, true);
+knob.addEventListener('pointerdown', (e) => { if (done) return; dragging = true; start = e.clientX; base = s.value; knob.setPointerCapture(e.pointerId); });
+knob.addEventListener('pointermove', (e) => { if (dragging) s.to(Math.max(0, Math.min(max(), base + e.clientX - start)), true); });
+const release = () => { if (!dragging) return; dragging = false; s.value > max() * 0.8 ? confirm() : s.to(0); };
+knob.addEventListener('pointerup', release); knob.addEventListener('pointercancel', release);
+knob.addEventListener('keydown', (e) => { if (!done && (e.key === 'Enter' || e.key === 'ArrowRight')) confirm(); });
+function confirm() { done = true; s.to(max()); box.classList.add('done'); label.textContent = 'Paid · thank you'; label.style.opacity = 1; label.style.paddingLeft = '0'; label.style.paddingRight = '64px'; }
+document.querySelector('.reset').addEventListener('click', () => { done = false; box.classList.remove('done'); label.textContent = 'Slide to pay $48.00'; label.style.paddingLeft = ''; label.style.paddingRight = ''; s.to(0); });
+</script>
+</body>
+</html>

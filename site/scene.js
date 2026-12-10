@@ -5,6 +5,7 @@
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import SEED from './palette-seed.js';
 
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const smooth = (t) => t * t * (3 - 2 * t);
@@ -63,10 +64,11 @@ export function createShelf(canvas, { count = 1342, reduced = false } = {}) {
   const delay = Float32Array.from({ length: count }, (_, i) => hash(i + 7));
   const wallDelay = Float32Array.from({ length: count }, (_, i) => clamp(C[i].length() / 30 + hash(i + 3) * 0.15));
 
-  // ── colors: placeholder ramp until real brand palettes arrive ──
+  // ── colors: the real brand palette from the first frame (baked in palette-seed.js,
+  //    same order landing.js applies later, so nothing changes colour once data arrives) ──
   const color = new THREE.Color();
   for (let i = 0; i < count; i++) {
-    color.setHSL(0.63 + hash(i) * 0.06, 0.15 + hash(i + 1) * 0.6, 0.18 + hash(i + 2) * 0.62);
+    if (SEED.length) color.set(SEED[i % SEED.length]); else color.setHSL(0, 0, 0.18 + hash(i + 2) * 0.62);
     mesh.setColorAt(i, color);
   }
   function setPalette(hexes) {

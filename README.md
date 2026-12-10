@@ -33,7 +33,7 @@
 
 ## 🌐 The website
 
-**[frontendlibrary.vercel.app](https://frontendlibrary.vercel.app)** — a Three.js scroll story where every tile is a real brand palette from the library (nebula → shelf → wall), plus a searchable viewer for all 13 collections.
+**[frontendlibrary.vercel.app](https://frontendlibrary.vercel.app)** — a Three.js scroll story where every tile is a real brand palette from the library (nebula → shelf → wall), an index where every collection previews itself on hover, six live liquid-glass demos, and a searchable viewer for all 21 collections.
 
 <a href="https://frontendlibrary.vercel.app"><img src=".github/assets/readme/hero-scroll.gif" width="100%" alt="Scrolling the Frontend Library homepage: thousands of colored tiles gather from a cloud into a spiral shelf, then settle into a flat wall while the headline dissolves word by word"></a>
 
@@ -41,6 +41,10 @@
   <tr>
     <td width="50%"><a href="https://frontendlibrary.vercel.app/library/?type=styles"><img src=".github/assets/readme/library-styles.jpg" width="100%" alt="Library viewer showing brand design-system tiles drawn in each brand's own colors"></a><br><sub><b>Design systems</b> · every brand drawn in its own palette, click to copy colors</sub></td>
     <td width="50%"><a href="https://frontendlibrary.vercel.app/library/?type=threejs"><img src=".github/assets/readme/library-threejs.jpg" width="100%" alt="Library viewer showing official three.js example screenshots"></a><br><sub><b>Three.js examples</b> · live demo and pinned source for each one</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://frontendlibrary.vercel.app/#index"><img src=".github/assets/readme/index-hover.jpg" width="100%" alt="The homepage index with a hover card showing real brand screenshots for the design systems collection"></a><br><sub><b>Index hover previews</b> · each row shows its collection: thumbnails, icons, support tables, type specimens</sub></td>
+    <td width="50%"><a href="https://frontendlibrary.vercel.app/#snippets"><img src=".github/assets/readme/glass-snippets.jpg" width="100%" alt="Six live liquid glass demos: a refracting lens, switch, tabs, slider, slide to confirm and dock"></a><br><sub><b>Liquid glass</b> · six live demos with real refraction, no dependencies</sub></td>
   </tr>
 </table>
 
@@ -60,7 +64,7 @@ Complete WebGL pieces studied in depth, each with a breakdown and a **full build
 
 ## Landing-page references for people and AI agents
 
-**29,044 indexed references**, including local capture packages for 35 brand homepages discovered through the Refero index. The library also includes 13 original animations and two reusable components.
+**29,044 indexed references**, including local capture packages for 35 brand homepages discovered through the Refero index. The library also includes 19 original animations (six of them liquid glass) and two reusable components.
 
 <!-- capture-stats:start -->
 **94 evidence packages across 93 source routes · 93 browser recordings · 558 visual checkpoints · 5148 unique observed resource URLs.**
@@ -133,7 +137,7 @@ The [viewer](library/LICENSE) and [agent skill](.agents/skills/frontend-library/
 - 🧭 **One place to look.** Design-and-motion sources, local page evidence and licensed design analyses, indexed into searchable Markdown tables and JSON.
 - 🧾 **Every entry is traceable.** Each row links to the original, and [SOURCES.md](SOURCES.md) plus [data/sources.csv](data/sources.csv) record the exact page it was collected from.
 - 🎨 **Real design data.** Brand palettes and typefaces for 1,342 websites, plus a ready-to-import [`palettes.css`](styles/refero-design-systems/palettes.css).
-- 🎬 **Code you can paste today.** Thirteen original, dependency-free animations and two components with live demos. All of them respect `prefers-reduced-motion`.
+- 🎬 **Code you can paste today.** Nineteen original, dependency-free animations, six of them real liquid glass, and two components with live demos. All of them respect `prefers-reduced-motion`.
 - ♻️ **Rebuildable.** The catalogs and the charts on this page are generated from [`data/`](data/) by two small Python scripts.
 
 ## 📦 What's inside
@@ -160,12 +164,31 @@ The [viewer](library/LICENSE) and [agent skill](.agents/skills/frontend-library/
 | 🧩 Website templates | 163 | [templates/godly-templates](templates/godly-templates/) | [godly.design/templates](https://godly.design/templates) |
 | ✨ UI micro-transitions | 44 | [animations/transitions-dev](animations/transitions-dev/) | [transitions.dev](https://transitions.dev/) |
 | 🪐 3D case studies & labs | 36 | [inspiration/lusion](inspiration/lusion/) | [lusion.co](https://lusion.co/projects) |
-| 🎬 Original animation snippets | 13 | [animations/snippets](animations/snippets/) | Our own code |
+| 🎬 Original animation snippets | 19 | [animations/snippets](animations/snippets/) | Our own code |
 | 🧩 Original UI components | 2 | [components](components/) | Our own code |
 
 ## 🎬 Animation snippets
 
-Original, copy-paste animations. Each one is a single `index.html` you can open in a browser. [Browse all 13 →](animations/snippets/)
+Original, copy-paste animations. Each one is a single `index.html` you can open in a browser. [Browse all 19 →](animations/snippets/)
+
+### Liquid glass
+
+Real refraction with zero libraries: an SVG displacement filter bends whatever sits behind each control, and positions move on a small spring. Full effect in Chrome, Edge and Arc; Safari and Firefox get frosted glass. Look inspired by [Liquid Glass UI](https://liquidglass.onemorethink.dev/) (MIT), no code from it used.
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="animations/snippets/glass-lens/"><img src=".github/assets/glass/glass-lens.webp" width="100%" alt="A glass lens magnifying and bending the word Liquid"></a><br><sub><b>Liquid lens</b></sub></td>
+    <td align="center" width="33%"><a href="animations/snippets/glass-switch/"><img src=".github/assets/glass/glass-switch.webp" width="100%" alt="Switches whose knob turns into clear glass while moving"></a><br><sub><b>Glass switch</b></sub></td>
+    <td align="center" width="33%"><a href="animations/snippets/glass-tabs/"><img src=".github/assets/glass/glass-tabs.webp" width="100%" alt="A glass pill sliding between tab labels"></a><br><sub><b>Glass tabs</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="animations/snippets/glass-slider/"><img src=".github/assets/glass/glass-slider.webp" width="100%" alt="A slider thumb magnifying a gradient fill"></a><br><sub><b>Glass slider</b></sub></td>
+    <td align="center"><a href="animations/snippets/glass-slide-confirm/"><img src=".github/assets/glass/glass-slide-confirm.webp" width="100%" alt="A glass knob dragged along a slide-to-pay track"></a><br><sub><b>Slide to confirm</b></sub></td>
+    <td align="center"><a href="animations/snippets/glass-dock/"><img src=".github/assets/glass/glass-dock.webp" width="100%" alt="App icons swelling under a glass dock"></a><br><sub><b>Glass dock</b></sub></td>
+  </tr>
+</table>
+
+### Motion
 
 <table>
   <tr>

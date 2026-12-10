@@ -150,7 +150,7 @@ initScene();
 /* ── 2. reveals ────────────────────────────────────────────── */
 if (!reduced) {
   inView('[data-reveal]', (info) => { animate(info.target || info, { opacity: 1, y: 0 }, { duration: 0.9, ease: [0.16, 1, 0.3, 1] }); }, { amount: 0.3 });
-  inView('.snippet-grid', (info) => { animate((info.target || info).children, { opacity: [0, 1], y: [40, 0] }, { duration: 0.8, delay: stagger(0.06), ease: [0.16, 1, 0.3, 1] }); }, { amount: 0.15 });
+  inView('.glass-grid', (info) => { animate((info.target || info).children, { opacity: [0, 1], y: [40, 0] }, { duration: 0.8, delay: stagger(0.06), ease: [0.16, 1, 0.3, 1] }); }, { amount: 0.15 });
 }
 
 /* ── 3. counts + index rows (from the manifest) ────────────── */
@@ -159,28 +159,65 @@ const previewInner = $('.index-preview-inner');
 let paletteHexes = [];
 let captureImages = [];
 
-function renderPreview(kind, name) {
-  const fallback = () => el('div', 'preview-type serif', name);
-  const picture = (src) => {
-    const img = el('img'); img.alt = '';
-    img.addEventListener('error', () => img.replaceWith(fallback()), { once: true });
-    img.src = src;
-    return img;
-  };
-  previewInner.replaceChildren();
-  if (kind === 'swatch' && paletteHexes.length) {
-    const g = el('div', 'preview-swatches');
-    for (let i = 0; i < 16; i++) { const s = el('span'); s.style.background = paletteHexes[(i * 37) % paletteHexes.length]; g.append(s); }
-    previewInner.append(g);
-  } else if (kind === 'capture' && captureImages.length) {
-    previewInner.append(picture(captureImages[Math.floor(Math.random() * captureImages.length)]));
-  } else if (kind?.startsWith('gif:')) {
-    previewInner.append(picture(`.github/assets/gifs/${kind.slice(4)}.gif`));
-  } else if (kind === 'type') {
-    const t = el('div', 'preview-type serif', 'Aa Award'); previewInner.append(t);
+let samples = {};
+let cycle = 0;
+const BROWSERS = ['Chrome', 'Edge', 'Firefox', 'Safari'];
+const fontLinks = new Set();
+function loadFamily(family) {
+  if (fontLinks.has(family)) return; fontLinks.add(family);
+  const l = document.createElement('link'); l.rel = 'stylesheet';
+  l.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(family).replace(/%20/g, '+')}&text=${encodeURIComponent(family)}&display=swap`;
+  document.head.append(l);
+}
+
+/* one designed card per collection: real thumbnails where they exist, the data itself where they don't */
+function renderPreview(col, name, count) {
+  clearInterval(cycle); cycle = 0;
+  const s = samples[col] || { kind: 'text' };
+  const stage = el('div', `pv-stage pv-${s.kind}`);
+  preview.dataset.kind = s.kind;
+  if (s.kind === 'images') {
+    const imgs = s.images, cells = [];
+    const n = Math.min(3, imgs.length);
+    for (let i = 0; i < n; i++) {
+      const cell = el('div', 'pv-cell'); const img = el('img'); img.alt = ''; img.decoding = 'async'; img.src = imgs[i];
+      img.addEventListener('error', () => img.remove(), { once: true });
+      cell.append(img); cells.push(cell); stage.append(cell);
+    }
+    if (!reduced && imgs.length > n) {
+      let next = n, tick = 0;
+      cycle = setInterval(() => {
+        const cell = cells[tick++ % n]; const img = el('img', 'is-new'); img.alt = ''; img.decoding = 'async';
+        img.addEventListener('load', () => { cell.append(img); requestAnimationFrame(() => img.classList.remove('is-new')); setTimeout(() => { while (cell.children.length > 1) cell.firstChild.remove(); }, 700); }, { once: true });
+        img.src = imgs[next++ % imgs.length];
+      }, 1100);
+    }
+  } else if (s.kind === 'icons') {
+    s.icons.forEach((u, i) => { const img = el('img'); img.alt = ''; img.src = u; img.style.setProperty('--i', i); stage.append(img); });
+  } else if (s.kind === 'support') {
+    const head = el('div', 'pv-row pv-head'); head.append(el('span', '', 'Feature'), ...BROWSERS.map((b) => el('i', '', b.slice(0, 2))));
+    stage.append(head);
+    s.rows.forEach((r, i) => { const row = el('div', 'pv-row'); row.style.setProperty('--i', i); row.append(el('span', '', r.name), ...r.b.map((v) => el('i', v ? 'ok' : 'no'))); stage.append(row); });
+  } else if (s.kind === 'gfonts') {
+    s.families.forEach((f, i) => { loadFamily(f.name); const r = el('div', 'pv-font'); r.style.setProperty('--i', i); const b = el('b', '', f.name); b.style.fontFamily = `'${f.name}', ${/serif/i.test(f.cat) && !/sans/i.test(f.cat) ? 'serif' : 'sans-serif'}`; r.append(b, el('small', '', f.cat)); stage.append(r); });
+  } else if (s.kind === 'fontnames') {
+    s.names.forEach((f, i) => { const b = el('b', i % 2 ? 'serif' : '', f); b.style.setProperty('--i', i); stage.append(b); });
+  } else if (s.kind === 'palettes') {
+    s.palettes.forEach((p, i) => { const r = el('div', 'pv-pal'); r.style.setProperty('--i', i); const bar = el('div', 'bar'); p.colors.forEach((h) => { const c = el('i'); c.style.background = h; bar.append(c); }); r.append(el('small', '', p.name), bar); stage.append(r); });
+  } else if (s.kind === 'code') {
+    const bar = el('div', 'pv-bar'); bar.append(el('i'), el('i'), el('i'), el('span', '', 'examples/'));
+    const pre = el('div', 'pv-code'); s.paths.forEach((p, i) => { const l = el('div', '', ''); l.style.setProperty('--i', i); l.append(el('span', 'c', '$ create --example '), document.createTextNode(p)); pre.append(l); });
+    stage.append(bar, pre);
   } else {
-    previewInner.append(fallback());
+    stage.append(el('div', 'preview-type serif', name));
   }
+  const cap = el('div', 'pv-cap'); cap.append(el('b', '', name), el('span', '', `${fmt(count)} →`));
+  previewInner.replaceChildren(stage, cap);
+}
+let warmed = false;
+function warm() { // fetch the first frames before the first hover lands
+  if (warmed) return; warmed = true;
+  Object.values(samples).forEach((s) => (s.images || []).slice(0, 3).forEach((u) => { const i = new Image(); i.decoding = 'async'; i.src = u; }));
 }
 
 async function initIndex() {
@@ -199,9 +236,9 @@ async function initIndex() {
   });
   const list = $('#index-list');
   const rows = [...cols].sort((a, b) => b.count - a.count).map((c, i) => {
-    const [name, src, kind] = META[c.name] || [c.name, '', 'text'];
+    const [name, src] = META[c.name] || [c.name, ''];
     const li = el('li');
-    const a = el('a'); a.href = `library/?type=${encodeURIComponent(c.name)}`; a.dataset.preview = kind;
+    const a = el('a'); a.href = `library/?type=${encodeURIComponent(c.name)}`; a.dataset.col = c.name; a.dataset.count = c.count;
     a.append(el('span', 'idx', String(i + 1).padStart(2, '0')), el('span', 'name', name), el('span', 'src', src), el('span', 'num', fmt(c.count)));
     li.append(a);
     return li;
@@ -210,17 +247,26 @@ async function initIndex() {
   if (!reduced) inView(list, () => { animate(list.children, { opacity: [0, 1], y: [24, 0] }, { duration: 0.7, delay: stagger(0.05), ease: [0.16, 1, 0.3, 1] }); });
 
   let px = 0, py = 0, x = 0, y = 0, raf = 0;
-  const follow = () => { x += (px - x) * 0.18; y += (py - y) * 0.18; preview.style.left = x + 24 + 150 + 'px'; preview.style.top = y + 'px'; raf = requestAnimationFrame(follow); };
+  const follow = () => {
+    x += (px - x) * 0.16; y += (py - y) * 0.16;
+    const w = preview.offsetWidth, h = preview.offsetHeight;
+    const left = x + 28 + w / 2 + w / 2 > innerWidth - 16 ? x - 28 - w / 2 : x + 28 + w / 2; // flip left near the edge
+    preview.style.left = left + 'px'; preview.style.top = Math.min(Math.max(y, h / 2 + 12), innerHeight - h / 2 - 12) + 'px';
+    preview.style.setProperty('--tilt', `${Math.max(-6, Math.min(6, (px - x) * 0.08))}deg`);
+    raf = requestAnimationFrame(follow);
+  };
+  json('site/index-previews.json').then((d) => { samples = d; }).catch(() => {});
+  list.addEventListener('pointerenter', warm, { once: true });
   list.addEventListener('pointerover', (e) => {
     const a = e.target.closest('a'); if (!a) return;
     if (a.contains(e.relatedTarget)) return;
-    renderPreview(a.dataset.preview, a.querySelector('.name').textContent);
+    renderPreview(a.dataset.col, a.querySelector('.name').textContent, +a.dataset.count);
     px = e.clientX; py = e.clientY;
     preview.classList.add('is-on');
     if (!raf) { x = px; y = py; follow(); }
   });
   list.addEventListener('pointermove', (e) => { px = e.clientX; py = e.clientY; });
-  list.addEventListener('pointerleave', () => { preview.classList.remove('is-on'); cancelAnimationFrame(raf); raf = 0; });
+  list.addEventListener('pointerleave', () => { preview.classList.remove('is-on'); cancelAnimationFrame(raf); raf = 0; clearInterval(cycle); cycle = 0; });
 }
 initIndex().catch((e) => console.warn('Index counts unavailable', e));
 

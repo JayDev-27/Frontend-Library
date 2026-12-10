@@ -2,12 +2,33 @@
 
 # 🎬 Animation snippets
 
-Thirteen small, dependency-free UI animations you can copy straight into a project.<br>
+Nineteen small, dependency-free UI animations you can copy straight into a project.<br>
 Original MIT-licensed code written for Frontend Library. Each one is our own take on a pattern from the catalogs.
 
 <sub>Open any <code>index.html</code> in a browser to see the demo · all respect <code>prefers-reduced-motion</code> · <a href="../../README.md">← Back to library</a></sub>
 
 </div>
+
+## Liquid glass
+
+Real refraction with no libraries: each control draws a small refraction map into a canvas, and an SVG `feDisplacementMap` bends whatever sits behind it through `backdrop-filter`. Positions move on a tiny spring. Chromium shows the full refraction; Safari and Firefox get frosted glass. Inspired by the look of [Liquid Glass UI](https://liquidglass.onemorethink.dev/) (MIT); no code from it is used.
+
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="glass-lens/"><img src="../../.github/assets/glass/glass-lens.webp" width="100%" alt="Liquid lens demo"></a><br><b>Liquid lens</b></td>
+    <td align="center" width="50%"><a href="glass-switch/"><img src="../../.github/assets/glass/glass-switch.webp" width="100%" alt="Glass switch demo"></a><br><b>Glass switch</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="glass-tabs/"><img src="../../.github/assets/glass/glass-tabs.webp" width="100%" alt="Glass tabs demo"></a><br><b>Glass tabs</b></td>
+    <td align="center" width="50%"><a href="glass-slider/"><img src="../../.github/assets/glass/glass-slider.webp" width="100%" alt="Glass slider demo"></a><br><b>Glass slider</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="glass-slide-confirm/"><img src="../../.github/assets/glass/glass-slide-confirm.webp" width="100%" alt="Slide to confirm demo"></a><br><b>Slide to confirm</b></td>
+    <td align="center" width="50%"><a href="glass-dock/"><img src="../../.github/assets/glass/glass-dock.webp" width="100%" alt="Glass dock demo"></a><br><b>Glass dock</b></td>
+  </tr>
+</table>
+
+## Motion
 
 <table>
   <tr>
