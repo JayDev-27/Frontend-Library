@@ -9,7 +9,11 @@
       "category": "",
       "description": "Cofounder is an AI company operating system for founders, coordinating engineering, sales, marketing, design, finance, and operations…",
       "url": "https://godly.design/website/cofounder",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/cofounder.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/cofounder"
     },
     {
       "name": "Agentwork",
@@ -17,7 +21,11 @@
       "category": "",
       "description": "One shared knowledge layer across Slack, Notion, Drive, and more. Ask in plain language, get answers with sources, and run workflows on…",
       "url": "https://godly.design/website/agentwork",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/agentwork.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/agentwork"
     },
     {
       "name": "LocalCan",
@@ -25,7 +33,11 @@
       "category": "",
       "description": "Put localhost on a stable public URL to test webhooks, OAuth, and payment callbacks, or share a live preview. Flat per-seat pricing, no…",
       "url": "https://godly.design/website/localcan",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/localcan.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/localcan"
     },
     {
       "name": "Gumloop",
@@ -33,7 +45,11 @@
       "category": "",
       "description": "Gumloop is the multiplayer AI agent builder. Let anyone at your company build agents with any AI model, any integration while IT controls…",
       "url": "https://godly.design/website/gumloop",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/gumloop.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/gumloop"
     },
     {
       "name": "Griffin",
@@ -41,7 +57,11 @@
       "category": "",
       "description": "Welcome to the platform for your next financial product or service. The bank you can build on.",
       "url": "https://godly.design/website/griffin",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/griffin.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/griffin"
     },
     {
       "name": "Auxia",
@@ -49,7 +69,11 @@
       "category": "",
       "description": "Auxia agents work with your teams across your existing marketing stack, while its decisioning engine personalizes each customer experience…",
       "url": "https://godly.design/website/auxia",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/auxia.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/auxia"
     },
     {
       "name": "Serro AI",
@@ -57,7 +81,11 @@
       "category": "",
       "description": "Serro is an Agentic TPM platform for AI-native engineering organizations: the collaborative program oversight layer for technical…",
       "url": "https://godly.design/website/serro",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/serro-ai.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/serro"
     },
     {
       "name": "AI Code Reviews",
@@ -65,7 +93,11 @@
       "category": "",
       "description": "AI-first pull request reviewer with context-aware feedback, line-by-line code suggestions, and real-time chat.",
       "url": "https://godly.design/website/coderabbit",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/ai-code-reviews.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/coderabbit"
     },
     {
       "name": "Arrakis",
@@ -73,7 +105,11 @@
       "category": "",
       "description": "Arrakis partners with ambitious companies to deploy secure AI in production, taking them from experimentation to real-world impact at warp…",
       "url": "https://godly.design/website/arrakis",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/arrakis.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/arrakis"
     },
     {
       "name": "Weav",
@@ -81,7 +117,11 @@
       "category": "",
       "description": "Deliver fast, personal support with Weav’s AI customer service solutions built on your docs. Resolve tickets instantly. Don’t just deflect…",
       "url": "https://godly.design/website/weav",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/weav.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/weav"
     },
     {
       "name": "Vessa",
@@ -89,7 +129,11 @@
       "category": "",
       "description": "Nobody opens the PDF. Vessa puts your brand guidelines at a link where colors copy when you click them and the motion plays in the page.",
       "url": "https://godly.design/website/vessa",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/vessa.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/vessa"
     },
     {
       "name": "Lightspark",
@@ -97,7 +141,11 @@
       "category": "",
       "description": "Lightspark is the open infrastructure for moving money worldwide. One integration to send, receive, hold, spend, and convert money in any…",
       "url": "https://godly.design/website/lightspark",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/lightspark.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/lightspark"
     },
     {
       "name": "Pryzm",
@@ -105,7 +153,11 @@
       "category": "",
       "description": "Pryzm is a visual studio for designers. Create original backgrounds and textures for your websites, templates, and designs in seconds,…",
       "url": "https://godly.design/website/pryzm",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/pryzm.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/pryzm"
     },
     {
       "name": "Set Space",
@@ -113,7 +165,11 @@
       "category": "",
       "description": "All your locations, together at last",
       "url": "https://godly.design/website/set",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/set-space.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/set"
     },
     {
       "name": "Clears",
@@ -121,7 +177,11 @@
       "category": "",
       "description": "Clears turns stories into reviewed pull requests across your repos, freeing your engineers for the work they actually want to do.",
       "url": "https://godly.design/website/clears",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/clears.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/clears"
     },
     {
       "name": "Spade",
@@ -129,7 +189,11 @@
       "category": "",
       "description": "Spade takes messy transaction data and turns it into structured, verified records — with AI agents that help you use it everywhere it…",
       "url": "https://godly.design/website/spade",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/spade.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/spade"
     },
     {
       "name": "Round",
@@ -137,7 +201,11 @@
       "category": "",
       "description": "Always-on AI agents that help your team deliver the attention every customer deserves — driving retention, trust, and long-term growth.",
       "url": "https://godly.design/website/round",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/round.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/round"
     },
     {
       "name": "Solidroad",
@@ -145,7 +213,11 @@
       "category": "",
       "description": "Your definition of quality is the only one that matters. Review 100% of interactions, generate custom agent trainings, and lift CSAT with…",
       "url": "https://godly.design/website/solidroad",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/solidroad.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/solidroad"
     },
     {
       "name": "Deck",
@@ -153,7 +225,11 @@
       "category": "",
       "description": "Deck is developer infrastructure for computer use agents. Design and deploy AI agents that authenticate, navigate, and return…",
       "url": "https://godly.design/website/deck",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/deck.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/deck"
     },
     {
       "name": "Rerun",
@@ -161,7 +237,11 @@
       "category": "",
       "description": "The data primitives to build, understand, and improve your data loop. Designed for multi-rate, multimodal data, from the first recording…",
       "url": "https://godly.design/website/rerun",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/rerun.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/rerun"
     },
     {
       "name": "Rulebase",
@@ -169,7 +249,11 @@
       "category": "",
       "description": "Rulebase reviews every conversation across your human and AI agents, then puts specialist agents on what it finds: chasing issues to…",
       "url": "https://godly.design/website/rulebase",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/rulebase.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/rulebase"
     },
     {
       "name": "Teak",
@@ -177,7 +261,11 @@
       "category": "",
       "description": "Teak is a CRM platform focused on retention strategies for free-to-play mobile games. Learn how top grossing F2P games use Teak’s powerful…",
       "url": "https://godly.design/website/teak",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/teak.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/teak"
     },
     {
       "name": "Melius",
@@ -185,7 +273,11 @@
       "category": "",
       "description": "The creative canvas for agents. Describe what you want; Mel routes the right model, runs the workflow, and shows you every prompt — so you…",
       "url": "https://godly.design/website/melius",
-      "source": "https://godly.design/websites"
+      "source": "https://godly.design/websites",
+      "preview": "captures/previews/godly/melius.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/melius"
     },
     {
       "name": "Cofounder",
@@ -193,7 +285,11 @@
       "category": "",
       "description": "Cofounder is an AI company operating system for founders, coordinating engineering, sales, marketing, design, finance, and operations…",
       "url": "https://godly.design/website/cofounder#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/cofounder-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/cofounder#hero"
     },
     {
       "name": "Agentwork",
@@ -201,7 +297,11 @@
       "category": "",
       "description": "One shared knowledge layer across Slack, Notion, Drive, and more. Ask in plain language, get answers with sources, and run workflows on…",
       "url": "https://godly.design/website/agentwork#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/agentwork-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/agentwork#hero"
     },
     {
       "name": "LocalCan",
@@ -209,7 +309,11 @@
       "category": "",
       "description": "Put localhost on a stable public URL to test webhooks, OAuth, and payment callbacks, or share a live preview. Flat per-seat pricing, no…",
       "url": "https://godly.design/website/localcan#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/localcan-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/localcan#hero"
     },
     {
       "name": "Gumloop",
@@ -217,7 +321,11 @@
       "category": "",
       "description": "Gumloop is the multiplayer AI agent builder. Let anyone at your company build agents with any AI model, any integration while IT controls…",
       "url": "https://godly.design/website/gumloop#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/gumloop-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/gumloop#hero"
     },
     {
       "name": "Griffin",
@@ -225,7 +333,11 @@
       "category": "",
       "description": "Welcome to the platform for your next financial product or service. The bank you can build on.",
       "url": "https://godly.design/website/griffin#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/griffin-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/griffin#hero"
     },
     {
       "name": "Auxia",
@@ -233,7 +345,11 @@
       "category": "",
       "description": "Auxia agents work with your teams across your existing marketing stack, while its decisioning engine personalizes each customer experience…",
       "url": "https://godly.design/website/auxia#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/auxia-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/auxia#hero"
     },
     {
       "name": "Serro AI",
@@ -241,7 +357,11 @@
       "category": "",
       "description": "Serro is an Agentic TPM platform for AI-native engineering organizations: the collaborative program oversight layer for technical…",
       "url": "https://godly.design/website/serro#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/serro-ai-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/serro#hero"
     },
     {
       "name": "AI Code Reviews",
@@ -249,7 +369,11 @@
       "category": "",
       "description": "AI-first pull request reviewer with context-aware feedback, line-by-line code suggestions, and real-time chat.",
       "url": "https://godly.design/website/coderabbit#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/ai-code-reviews-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/coderabbit#hero"
     },
     {
       "name": "Arrakis",
@@ -257,7 +381,11 @@
       "category": "",
       "description": "Arrakis partners with ambitious companies to deploy secure AI in production, taking them from experimentation to real-world impact at warp…",
       "url": "https://godly.design/website/arrakis#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/arrakis-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/arrakis#hero"
     },
     {
       "name": "Weav",
@@ -265,7 +393,11 @@
       "category": "",
       "description": "Deliver fast, personal support with Weav’s AI customer service solutions built on your docs. Resolve tickets instantly. Don’t just deflect…",
       "url": "https://godly.design/website/weav#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/weav-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/weav#hero"
     },
     {
       "name": "Vessa",
@@ -273,7 +405,11 @@
       "category": "",
       "description": "Nobody opens the PDF. Vessa puts your brand guidelines at a link where colors copy when you click them and the motion plays in the page.",
       "url": "https://godly.design/website/vessa#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/vessa-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/vessa#hero"
     },
     {
       "name": "Lightspark",
@@ -281,7 +417,11 @@
       "category": "",
       "description": "Lightspark is the open infrastructure for moving money worldwide. One integration to send, receive, hold, spend, and convert money in any…",
       "url": "https://godly.design/website/lightspark#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/lightspark-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/lightspark#hero"
     },
     {
       "name": "Pryzm",
@@ -289,7 +429,11 @@
       "category": "",
       "description": "Pryzm is a visual studio for designers. Create original backgrounds and textures for your websites, templates, and designs in seconds,…",
       "url": "https://godly.design/website/pryzm#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/pryzm-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/pryzm#hero"
     },
     {
       "name": "Set Space",
@@ -297,7 +441,11 @@
       "category": "",
       "description": "All your locations, together at last",
       "url": "https://godly.design/website/set#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/set-space-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/set#hero"
     },
     {
       "name": "Clears",
@@ -305,7 +453,11 @@
       "category": "",
       "description": "Clears turns stories into reviewed pull requests across your repos, freeing your engineers for the work they actually want to do.",
       "url": "https://godly.design/website/clears#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/clears-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/clears#hero"
     },
     {
       "name": "Spade",
@@ -313,7 +465,11 @@
       "category": "",
       "description": "Spade takes messy transaction data and turns it into structured, verified records — with AI agents that help you use it everywhere it…",
       "url": "https://godly.design/website/spade#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/spade-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/spade#hero"
     },
     {
       "name": "Round",
@@ -321,7 +477,11 @@
       "category": "",
       "description": "Always-on AI agents that help your team deliver the attention every customer deserves — driving retention, trust, and long-term growth.",
       "url": "https://godly.design/website/round#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/round-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/round#hero"
     },
     {
       "name": "Solidroad",
@@ -329,7 +489,11 @@
       "category": "",
       "description": "Your definition of quality is the only one that matters. Review 100% of interactions, generate custom agent trainings, and lift CSAT with…",
       "url": "https://godly.design/website/solidroad#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/solidroad-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/solidroad#hero"
     },
     {
       "name": "Deck",
@@ -337,7 +501,11 @@
       "category": "",
       "description": "Deck is developer infrastructure for computer use agents. Design and deploy AI agents that authenticate, navigate, and return…",
       "url": "https://godly.design/website/deck#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/deck-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/deck#hero"
     },
     {
       "name": "Rerun",
@@ -345,7 +513,11 @@
       "category": "",
       "description": "The data primitives to build, understand, and improve your data loop. Designed for multi-rate, multimodal data, from the first recording…",
       "url": "https://godly.design/website/rerun#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/rerun-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/rerun#hero"
     },
     {
       "name": "Rulebase",
@@ -353,7 +525,11 @@
       "category": "",
       "description": "Rulebase reviews every conversation across your human and AI agents, then puts specialist agents on what it finds: chasing issues to…",
       "url": "https://godly.design/website/rulebase#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/rulebase-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/rulebase#hero"
     },
     {
       "name": "Teak",
@@ -361,7 +537,11 @@
       "category": "",
       "description": "Teak is a CRM platform focused on retention strategies for free-to-play mobile games. Learn how top grossing F2P games use Teak’s powerful…",
       "url": "https://godly.design/website/teak#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/teak-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/teak#hero"
     },
     {
       "name": "Melius",
@@ -369,7 +549,11 @@
       "category": "",
       "description": "The creative canvas for agents. Describe what you want; Mel routes the right model, runs the workflow, and shows you every prompt — so you…",
       "url": "https://godly.design/website/melius#hero",
-      "source": "https://godly.design/hero"
+      "source": "https://godly.design/hero",
+      "preview": "captures/previews/godly/melius-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/melius#hero"
     },
     {
       "name": "Cofounder",
@@ -377,7 +561,11 @@
       "category": "",
       "description": "Cofounder is an AI company operating system for founders, coordinating engineering, sales, marketing, design, finance, and operations…",
       "url": "https://godly.design/website/cofounder#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/cofounder-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/cofounder#cta"
     },
     {
       "name": "Agentwork",
@@ -385,7 +573,11 @@
       "category": "",
       "description": "One shared knowledge layer across Slack, Notion, Drive, and more. Ask in plain language, get answers with sources, and run workflows on…",
       "url": "https://godly.design/website/agentwork#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/agentwork-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/agentwork#cta"
     },
     {
       "name": "LocalCan",
@@ -393,7 +585,11 @@
       "category": "",
       "description": "Put localhost on a stable public URL to test webhooks, OAuth, and payment callbacks, or share a live preview. Flat per-seat pricing, no…",
       "url": "https://godly.design/website/localcan#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/localcan-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/localcan#cta"
     },
     {
       "name": "Gumloop",
@@ -401,7 +597,11 @@
       "category": "",
       "description": "Gumloop is the multiplayer AI agent builder. Let anyone at your company build agents with any AI model, any integration while IT controls…",
       "url": "https://godly.design/website/gumloop#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/gumloop-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/gumloop#cta"
     },
     {
       "name": "Griffin",
@@ -409,7 +609,11 @@
       "category": "",
       "description": "Welcome to the platform for your next financial product or service. The bank you can build on.",
       "url": "https://godly.design/website/griffin#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/griffin-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/griffin#cta"
     },
     {
       "name": "Auxia",
@@ -417,7 +621,11 @@
       "category": "",
       "description": "Auxia agents work with your teams across your existing marketing stack, while its decisioning engine personalizes each customer experience…",
       "url": "https://godly.design/website/auxia#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/auxia-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/auxia#cta"
     },
     {
       "name": "Serro AI",
@@ -425,7 +633,11 @@
       "category": "",
       "description": "Serro is an Agentic TPM platform for AI-native engineering organizations: the collaborative program oversight layer for technical…",
       "url": "https://godly.design/website/serro#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/serro-ai-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/serro#cta"
     },
     {
       "name": "AI Code Reviews",
@@ -433,7 +645,11 @@
       "category": "",
       "description": "AI-first pull request reviewer with context-aware feedback, line-by-line code suggestions, and real-time chat.",
       "url": "https://godly.design/website/coderabbit#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/ai-code-reviews-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/coderabbit#cta"
     },
     {
       "name": "Arrakis",
@@ -441,7 +657,11 @@
       "category": "",
       "description": "Arrakis partners with ambitious companies to deploy secure AI in production, taking them from experimentation to real-world impact at warp…",
       "url": "https://godly.design/website/arrakis#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/arrakis-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/arrakis#cta"
     },
     {
       "name": "Weav",
@@ -449,7 +669,11 @@
       "category": "",
       "description": "Deliver fast, personal support with Weav’s AI customer service solutions built on your docs. Resolve tickets instantly. Don’t just deflect…",
       "url": "https://godly.design/website/weav#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/weav-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/weav#cta"
     },
     {
       "name": "Vessa",
@@ -457,7 +681,11 @@
       "category": "",
       "description": "Nobody opens the PDF. Vessa puts your brand guidelines at a link where colors copy when you click them and the motion plays in the page.",
       "url": "https://godly.design/website/vessa#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/vessa-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/vessa#cta"
     },
     {
       "name": "Lightspark",
@@ -465,7 +693,11 @@
       "category": "",
       "description": "Lightspark is the open infrastructure for moving money worldwide. One integration to send, receive, hold, spend, and convert money in any…",
       "url": "https://godly.design/website/lightspark#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/lightspark-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/lightspark#cta"
     },
     {
       "name": "Pryzm",
@@ -473,7 +705,11 @@
       "category": "",
       "description": "Pryzm is a visual studio for designers. Create original backgrounds and textures for your websites, templates, and designs in seconds,…",
       "url": "https://godly.design/website/pryzm#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/pryzm-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/pryzm#cta"
     },
     {
       "name": "Clears",
@@ -481,7 +717,11 @@
       "category": "",
       "description": "Clears turns stories into reviewed pull requests across your repos, freeing your engineers for the work they actually want to do.",
       "url": "https://godly.design/website/clears#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/clears-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/clears#cta"
     },
     {
       "name": "Spade",
@@ -489,7 +729,11 @@
       "category": "",
       "description": "Spade takes messy transaction data and turns it into structured, verified records — with AI agents that help you use it everywhere it…",
       "url": "https://godly.design/website/spade#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/spade-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/spade#cta"
     },
     {
       "name": "Solidroad",
@@ -497,7 +741,11 @@
       "category": "",
       "description": "Your definition of quality is the only one that matters. Review 100% of interactions, generate custom agent trainings, and lift CSAT with…",
       "url": "https://godly.design/website/solidroad#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/solidroad-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/solidroad#cta"
     },
     {
       "name": "Deck",
@@ -505,7 +753,11 @@
       "category": "",
       "description": "Deck is developer infrastructure for computer use agents. Design and deploy AI agents that authenticate, navigate, and return…",
       "url": "https://godly.design/website/deck#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/deck-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/deck#cta"
     },
     {
       "name": "Teak",
@@ -513,7 +765,11 @@
       "category": "",
       "description": "Teak is a CRM platform focused on retention strategies for free-to-play mobile games. Learn how top grossing F2P games use Teak’s powerful…",
       "url": "https://godly.design/website/teak#cta",
-      "source": "https://godly.design/cta"
+      "source": "https://godly.design/cta",
+      "preview": "captures/previews/godly/teak-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/teak#cta"
     },
     {
       "name": "Cofounder",
@@ -521,7 +777,11 @@
       "category": "",
       "description": "Cofounder is an AI company operating system for founders, coordinating engineering, sales, marketing, design, finance, and operations…",
       "url": "https://godly.design/website/cofounder#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/cofounder-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/cofounder#footer"
     },
     {
       "name": "Agentwork",
@@ -529,7 +789,11 @@
       "category": "",
       "description": "One shared knowledge layer across Slack, Notion, Drive, and more. Ask in plain language, get answers with sources, and run workflows on…",
       "url": "https://godly.design/website/agentwork#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/agentwork-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/agentwork#footer"
     },
     {
       "name": "LocalCan",
@@ -537,7 +801,11 @@
       "category": "",
       "description": "Put localhost on a stable public URL to test webhooks, OAuth, and payment callbacks, or share a live preview. Flat per-seat pricing, no…",
       "url": "https://godly.design/website/localcan#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/localcan-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/localcan#footer"
     },
     {
       "name": "Gumloop",
@@ -545,7 +813,11 @@
       "category": "",
       "description": "Gumloop is the multiplayer AI agent builder. Let anyone at your company build agents with any AI model, any integration while IT controls…",
       "url": "https://godly.design/website/gumloop#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/gumloop-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/gumloop#footer"
     },
     {
       "name": "Griffin",
@@ -553,7 +825,11 @@
       "category": "",
       "description": "Welcome to the platform for your next financial product or service. The bank you can build on.",
       "url": "https://godly.design/website/griffin#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/griffin-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/griffin#footer"
     },
     {
       "name": "Auxia",
@@ -561,7 +837,11 @@
       "category": "",
       "description": "Auxia agents work with your teams across your existing marketing stack, while its decisioning engine personalizes each customer experience…",
       "url": "https://godly.design/website/auxia#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/auxia-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/auxia#footer"
     },
     {
       "name": "Serro AI",
@@ -569,7 +849,11 @@
       "category": "",
       "description": "Serro is an Agentic TPM platform for AI-native engineering organizations: the collaborative program oversight layer for technical…",
       "url": "https://godly.design/website/serro#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/serro-ai-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/serro#footer"
     },
     {
       "name": "AI Code Reviews",
@@ -577,7 +861,11 @@
       "category": "",
       "description": "AI-first pull request reviewer with context-aware feedback, line-by-line code suggestions, and real-time chat.",
       "url": "https://godly.design/website/coderabbit#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/ai-code-reviews-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/coderabbit#footer"
     },
     {
       "name": "Arrakis",
@@ -585,7 +873,11 @@
       "category": "",
       "description": "Arrakis partners with ambitious companies to deploy secure AI in production, taking them from experimentation to real-world impact at warp…",
       "url": "https://godly.design/website/arrakis#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/arrakis-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/arrakis#footer"
     },
     {
       "name": "Weav",
@@ -593,7 +885,11 @@
       "category": "",
       "description": "Deliver fast, personal support with Weav’s AI customer service solutions built on your docs. Resolve tickets instantly. Don’t just deflect…",
       "url": "https://godly.design/website/weav#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/weav-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/weav#footer"
     },
     {
       "name": "Vessa",
@@ -601,7 +897,11 @@
       "category": "",
       "description": "Nobody opens the PDF. Vessa puts your brand guidelines at a link where colors copy when you click them and the motion plays in the page.",
       "url": "https://godly.design/website/vessa#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/vessa-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/vessa#footer"
     },
     {
       "name": "Lightspark",
@@ -609,7 +909,11 @@
       "category": "",
       "description": "Lightspark is the open infrastructure for moving money worldwide. One integration to send, receive, hold, spend, and convert money in any…",
       "url": "https://godly.design/website/lightspark#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/lightspark-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/lightspark#footer"
     },
     {
       "name": "Set Space",
@@ -617,7 +921,11 @@
       "category": "",
       "description": "All your locations, together at last",
       "url": "https://godly.design/website/set#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/set-space-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/set#footer"
     },
     {
       "name": "Clears",
@@ -625,7 +933,11 @@
       "category": "",
       "description": "Clears turns stories into reviewed pull requests across your repos, freeing your engineers for the work they actually want to do.",
       "url": "https://godly.design/website/clears#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/clears-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/clears#footer"
     },
     {
       "name": "Spade",
@@ -633,7 +945,11 @@
       "category": "",
       "description": "Spade takes messy transaction data and turns it into structured, verified records — with AI agents that help you use it everywhere it…",
       "url": "https://godly.design/website/spade#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/spade-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/spade#footer"
     },
     {
       "name": "Round",
@@ -641,7 +957,11 @@
       "category": "",
       "description": "Always-on AI agents that help your team deliver the attention every customer deserves — driving retention, trust, and long-term growth.",
       "url": "https://godly.design/website/round#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/round-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/round#footer"
     },
     {
       "name": "Solidroad",
@@ -649,7 +969,11 @@
       "category": "",
       "description": "Your definition of quality is the only one that matters. Review 100% of interactions, generate custom agent trainings, and lift CSAT with…",
       "url": "https://godly.design/website/solidroad#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/solidroad-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/solidroad#footer"
     },
     {
       "name": "Deck",
@@ -657,7 +981,11 @@
       "category": "",
       "description": "Deck is developer infrastructure for computer use agents. Design and deploy AI agents that authenticate, navigate, and return…",
       "url": "https://godly.design/website/deck#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/deck-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/deck#footer"
     },
     {
       "name": "Rerun",
@@ -665,7 +993,11 @@
       "category": "",
       "description": "The data primitives to build, understand, and improve your data loop. Designed for multi-rate, multimodal data, from the first recording…",
       "url": "https://godly.design/website/rerun#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/rerun-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/rerun#footer"
     },
     {
       "name": "Rulebase",
@@ -673,7 +1005,11 @@
       "category": "",
       "description": "Rulebase reviews every conversation across your human and AI agents, then puts specialist agents on what it finds: chasing issues to…",
       "url": "https://godly.design/website/rulebase#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/rulebase-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/rulebase#footer"
     },
     {
       "name": "Teak",
@@ -681,7 +1017,11 @@
       "category": "",
       "description": "Teak is a CRM platform focused on retention strategies for free-to-play mobile games. Learn how top grossing F2P games use Teak’s powerful…",
       "url": "https://godly.design/website/teak#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/teak-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/teak#footer"
     },
     {
       "name": "Melius",
@@ -689,7 +1029,11 @@
       "category": "",
       "description": "The creative canvas for agents. Describe what you want; Mel routes the right model, runs the workflow, and shows you every prompt — so you…",
       "url": "https://godly.design/website/melius#footer",
-      "source": "https://godly.design/footer"
+      "source": "https://godly.design/footer",
+      "preview": "captures/previews/godly/melius-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://godly.design/website/melius#footer"
     },
     {
       "name": "Figma",
@@ -697,7 +1041,8 @@
       "category": "Design Tools",
       "description": "Infinite creativity, seamless collaboration, and production-ready design—all in one AI-native browser workspace.",
       "url": "https://www.figma.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "Sketch",
@@ -705,7 +1050,11 @@
       "category": "Design Tools",
       "description": "Sketch: The intuitive, native design tool that empowers UX/UI designers with precision, collaboration, and innovation",
       "url": "https://www.sketch.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/sketch.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.sketch.com/"
     },
     {
       "name": "Adobe XD",
@@ -713,7 +1062,8 @@
       "category": "Design Tools",
       "description": "Seamless UI/UX design, prototyping, and collaboration in one unified creative ecosystem",
       "url": "https://www.adobe.com/uk/products/xd.html",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "Zeplin",
@@ -721,7 +1071,11 @@
       "category": "Design Tools",
       "description": "Seamless handoff: Designs, specs, and code in one unified workspace",
       "url": "https://zeplin.io/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/zeplin.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://zeplin.io/"
     },
     {
       "name": "Abstract",
@@ -729,7 +1083,11 @@
       "category": "Design Tools",
       "description": "Collaborative design evolution—seamlessly version, review, and refine Sketch files with precision and clarity",
       "url": "https://www.abstract.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/abstract.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.abstract.com/"
     },
     {
       "name": "Overflow",
@@ -737,7 +1095,11 @@
       "category": "Design Tools",
       "description": "Transform wireframes into interactive, shareable user flows effortlessly",
       "url": "https://overflow.io/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/overflow.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://overflow.io/"
     },
     {
       "name": "Maze",
@@ -745,7 +1107,11 @@
       "category": "Design Tools",
       "description": "Unlock deep insights from prototypes with AI-driven analysis—turning user behavior into strategic design clarity",
       "url": "https://maze.design/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/maze.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://maze.design/"
     },
     {
       "name": "Krea",
@@ -753,7 +1119,8 @@
       "category": "AI",
       "description": "Real-time AI-driven canvas for seamless creative control in live image generation",
       "url": "https://www.krea.ai/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "Adobe Firefly",
@@ -761,7 +1128,11 @@
       "category": "AI",
       "description": "AI-powered generative art with effortless commercial licensing—craft with confidence, create without constraints",
       "url": "https://firefly.adobe.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/adobe-firefly.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://firefly.adobe.com/"
     },
     {
       "name": "Magic Patterns",
@@ -769,7 +1140,11 @@
       "category": "AI",
       "description": "Transform prompts into polished UI components—seamlessly export to code or Figma for effortless prototyping and development.",
       "url": "https://www.magicpatterns.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/magic-patterns.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.magicpatterns.com/"
     },
     {
       "name": "Relume",
@@ -777,7 +1152,11 @@
       "category": "AI",
       "description": "AI-driven sitemaps and wireframes—seamlessly exportable to Figma and Webflow for effortless design collaboration",
       "url": "https://www.relume.io/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/relume.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.relume.io/"
     },
     {
       "name": "Visily",
@@ -785,7 +1164,11 @@
       "category": "AI",
       "description": "Transform raw ideas into polished, editable wireframes effortlessly with AI-driven precision",
       "url": "https://www.visily.ai/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/visily.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.visily.ai/"
     },
     {
       "name": "Granola",
@@ -793,7 +1176,11 @@
       "category": "AI",
       "description": "AI-powered note refinement for seamless, private meeting capture—no bots, just clarity and action",
       "url": "https://www.granola.ai/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/granola.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.granola.ai/"
     },
     {
       "name": "Vizcom",
@@ -801,7 +1188,11 @@
       "category": "AI",
       "description": "Transform abstract concepts into polished, production-ready visuals with AI-driven precision for designers and engineers",
       "url": "https://vizcom.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/vizcom.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://vizcom.com/"
     },
     {
       "name": "v0",
@@ -809,7 +1200,11 @@
       "category": "AI",
       "description": "Instantly prototype React interfaces with AI—shadcn/ui and Tailwind powered for rapid, polished development",
       "url": "https://v0.app/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/v0.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://v0.app/"
     },
     {
       "name": "Grammarly",
@@ -817,7 +1212,11 @@
       "category": "AI",
       "description": "Precision AI-powered writing assistant for polished, context-aware, and humanized content at scale",
       "url": "https://www.grammarly.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/grammarly.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.grammarly.com/"
     },
     {
       "name": "Fireflies",
@@ -825,7 +1224,11 @@
       "category": "AI",
       "description": "Fireflies: AI-Powered Meeting Intelligence for effortless transcription, search, and actionable insights across all your team’s…",
       "url": "https://fireflies.ai/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/fireflies.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://fireflies.ai/"
     },
     {
       "name": "Otter",
@@ -833,7 +1236,11 @@
       "category": "AI",
       "description": "Precision AI transcription with speaker separation for seamless, context-rich meeting and interview insights",
       "url": "https://otter.ai/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/otter.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://otter.ai/"
     },
     {
       "name": "Writer",
@@ -841,7 +1248,8 @@
       "category": "AI",
       "description": "Precision brand consistency for scalable, unified creative output",
       "url": "https://writer.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "Notion",
@@ -849,7 +1257,8 @@
       "category": "Design Tools",
       "description": "Unified workspace for seamless collaboration, clarity, and creative execution",
       "url": "https://www.notion.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "UserTesting",
@@ -857,7 +1266,8 @@
       "category": "Design Tools",
       "description": "Empower real usability insights with human-centric testing at scale",
       "url": "https://www.usertesting.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "Looppanel",
@@ -865,7 +1275,11 @@
       "category": "Design Tools",
       "description": "Streamline research workflows with AI-powered transcription, tagging, and analysis—effortlessly extract insights from calls.",
       "url": "https://www.looppanel.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/looppanel.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.looppanel.com/"
     },
     {
       "name": "Marvin",
@@ -873,7 +1287,11 @@
       "category": "Design Tools",
       "description": "Transform raw qualitative insights into actionable design patterns with AI-driven precision",
       "url": "https://heymarvin.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/marvin.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://heymarvin.com/"
     },
     {
       "name": "Ditto",
@@ -881,7 +1299,11 @@
       "category": "Design Tools",
       "description": "Centralize and sync product copy across teams, ensuring precision, consistency, and seamless integration with design and development…",
       "url": "https://www.dittowords.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/ditto.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.dittowords.com/"
     },
     {
       "name": "Replit",
@@ -889,7 +1311,11 @@
       "category": "AI",
       "description": "Build, prototype, and deploy full-stack apps in-browser with AI-driven simplicity",
       "url": "https://replit.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/replit.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://replit.com/"
     },
     {
       "name": "Penpot",
@@ -897,7 +1323,11 @@
       "category": "Design Tools",
       "description": "Open-source design & prototyping tool that empowers creators with web-native flexibility and collaborative power",
       "url": "https://penpot.app/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/penpot.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://penpot.app/"
     },
     {
       "name": "Miro",
@@ -905,7 +1335,8 @@
       "category": "Design Tools",
       "description": "Unify creative thinking with seamless, scalable collaboration for design and development workflows",
       "url": "https://miro.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "Linear",
@@ -913,7 +1344,11 @@
       "category": "Design Tools",
       "description": "Unified issue tracking where designers and developers collaborate seamlessly, bridging creative and technical workflows.",
       "url": "https://linear.app/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/linear.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://linear.app/"
     },
     {
       "name": "Polypane",
@@ -921,7 +1356,11 @@
       "category": "Design Tools",
       "description": "Unified browser for responsive design, accessibility, and real-time collaboration in one fluid workspace",
       "url": "https://polypane.app/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/polypane.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://polypane.app/"
     },
     {
       "name": "Raycast",
@@ -929,7 +1368,11 @@
       "category": "Design Tools",
       "description": "A unified command center for designers and developers to streamline workflows with launchers, snippets, and clipboard magic",
       "url": "https://www.raycast.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/raycast.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.raycast.com/"
     },
     {
       "name": "CleanShot X",
@@ -937,7 +1380,11 @@
       "category": "Design Tools",
       "description": "Precision-crafted screenshots and recordings for polished, professional storytelling",
       "url": "https://cleanshot.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/cleanshot-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://cleanshot.com/"
     },
     {
       "name": "Dovetail",
@@ -945,7 +1392,11 @@
       "category": "Design Tools",
       "description": "Unify fragmented customer insights into actionable, AI-driven intelligence for seamless cross-team alignment",
       "url": "https://dovetail.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/dovetail.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://dovetail.com/"
     },
     {
       "name": "Claude",
@@ -953,7 +1404,8 @@
       "category": "AI",
       "description": "Claude: The AI-powered creative and development accelerator for seamless, high-performance workflows",
       "url": "https://claude.ai/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "Lovable",
@@ -961,7 +1413,8 @@
       "category": "AI",
       "description": "Build full-stack apps with AI-driven infrastructure in seconds—no backend code, just your vision",
       "url": "https://lovable.dev/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "Bolt",
@@ -969,7 +1422,11 @@
       "category": "AI",
       "description": "Instantly prototype and deploy full-stack apps with AI-driven precision—no code, just prompt-driven power.",
       "url": "https://bolt.new/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/bolt.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://bolt.new/"
     },
     {
       "name": "Cursor",
@@ -977,7 +1434,8 @@
       "category": "AI",
       "description": "Cursor is an AI-powered coding agent that seamlessly integrates into your workflow to accelerate development with intelligent,…",
       "url": "https://cursor.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "Recraft",
@@ -985,7 +1443,11 @@
       "category": "AI",
       "description": "AI-powered vector and icon creation—effortlessly craft, refine, and deploy stylized assets with precision and reuse at scale.",
       "url": "https://www.recraft.ai/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/recraft.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.recraft.ai/"
     },
     {
       "name": "Midjourney",
@@ -993,7 +1455,11 @@
       "category": "AI",
       "description": "Transform abstract ideas into hyper-realistic concept visuals with AI-driven precision and narrative depth",
       "url": "https://www.midjourney.com/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/midjourney.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.midjourney.com/"
     },
     {
       "name": "Ideogram",
@@ -1001,7 +1467,11 @@
       "category": "AI",
       "description": "Image generation that renders legible text inside the image",
       "url": "https://ideogram.ai/",
-      "source": "https://godly.design/tools"
+      "source": "https://godly.design/tools",
+      "preview": "captures/previews/godly/ideogram.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://ideogram.ai/"
     },
     {
       "name": "Dribbble",
@@ -1009,7 +1479,8 @@
       "category": "Inspiration",
       "description": "The premier platform for designers to showcase, connect, and collaborate on premium creative work",
       "url": "https://www.dribbble.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "Mobbin",
@@ -1017,7 +1488,8 @@
       "category": "Inspiration",
       "description": "Unlock real-world design mastery with Mobbin’s curated library of 1,428 apps and 621,500 screens—effortlessly discover, analyze, and…",
       "url": "https://mobbin.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "Muzli",
@@ -1025,7 +1497,11 @@
       "category": "Inspiration",
       "description": "A daily curated design inspiration hub for creatives, ensuring you stay ahead with trending trends, expertly sourced content, and…",
       "url": "https://muz.li/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/muzli.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://muz.li/"
     },
     {
       "name": "Webflow",
@@ -1033,7 +1509,11 @@
       "category": "Learn Design",
       "description": "Empower marketers to design, deploy, and optimize websites with AI-driven tools for seamless, revenue-generating digital experiences",
       "url": "https://webflow.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/webflow.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webflow.com/"
     },
     {
       "name": "Checklist.design",
@@ -1041,7 +1521,8 @@
       "category": "Learn Design",
       "description": "Master UX/UI precision with curated, production-ready design checklists for every interface and workflow",
       "url": "https://www.checklist.design/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Unsplash",
@@ -1049,7 +1530,8 @@
       "category": "Stock Photos",
       "description": "Unsplash: High-resolution, royalty-free visuals curated by global creators for designers, developers, and creatives.",
       "url": "https://unsplash.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "Hey Designer",
@@ -1057,7 +1539,11 @@
       "category": "Design News",
       "description": "Daily curated design intelligence tailored for product leaders, UX innovators, and frontend architects to sharpen skills and stay ahead in…",
       "url": "https://heydesigner.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/hey-designer.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://heydesigner.com/"
     },
     {
       "name": "Laws of UX",
@@ -1065,7 +1551,11 @@
       "category": "Learn Design",
       "description": "Researched principles and laws that help guide design process",
       "url": "https://lawsofux.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/laws-of-ux.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://lawsofux.com/"
     },
     {
       "name": "Open Peeps",
@@ -1073,7 +1563,11 @@
       "category": "Illustrations",
       "description": "Handcrafted character illustrations for designers, streamlined with modern accessibility and scalability",
       "url": "https://www.openpeeps.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/open-peeps.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.openpeeps.com/"
     },
     {
       "name": "Streamline",
@@ -1081,7 +1575,11 @@
       "category": "Icons",
       "description": "Precision-ready icons for seamless design workflows—30,000+ curated assets for modern creators",
       "url": "https://www.streamlinehq.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/streamline.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.streamlinehq.com/"
     },
     {
       "name": "UI Sources",
@@ -1089,7 +1587,11 @@
       "category": "Inspiration",
       "description": "Interactions from the best designed and top grossing apps",
       "url": "https://screensdesign.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/ui-sources.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://screensdesign.com/"
     },
     {
       "name": "Hurdle",
@@ -1097,7 +1599,11 @@
       "category": "Resources",
       "description": "Accelerate your design workflow with Hurdle—where early-stage founders find precision, speed, and scalable design solutions tailored to…",
       "url": "https://hurdle.studio/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/hurdle.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://hurdle.studio/"
     },
     {
       "name": "Figma Resources",
@@ -1105,7 +1611,11 @@
       "category": "Resources",
       "description": "Curated Figma resources for designers and developers, handcrafted by the community’s finest minds",
       "url": "https://www.notion.so/Remote-Design-Resources-from-the-Community-e2af55fa7ace484bbe66d98ba3fd2020",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/figma-resources.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.notion.so/Remote-Design-Resources-from-the-Community-e2af55fa7ace484bbe66d98ba3fd2020"
     },
     {
       "name": "Sidebar",
@@ -1113,7 +1623,11 @@
       "category": "Design News",
       "description": "Daily curated design gems—curated for efficiency, inspiration, and professional growth",
       "url": "https://sidebar.io/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/sidebar.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://sidebar.io/"
     },
     {
       "name": "Nicely done",
@@ -1121,7 +1635,8 @@
       "category": "Inspiration",
       "description": "Discover refined product and pattern design brilliance for modern creators",
       "url": "https://nicelydone.club/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "Feather Icons",
@@ -1129,7 +1644,11 @@
       "category": "Icons",
       "description": "Elegant, scalable open-source icons—effortlessly integrate stunning design into every project with precision and simplicity.",
       "url": "https://feathericons.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/feather-icons.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://feathericons.com/"
     },
     {
       "name": "Google Fonts",
@@ -1137,7 +1656,11 @@
       "category": "Typography",
       "description": "Elevate web design with open, performant, and purpose-built type solutions",
       "url": "https://fonts.google.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/google-fonts.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://fonts.google.com/"
     },
     {
       "name": "Iconscout",
@@ -1145,7 +1668,11 @@
       "category": "Icons",
       "description": "Premium icons, illustrations, and assets—designed for creators who demand precision, speed, and limitless inspiration.",
       "url": "https://iconscout.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/iconscout.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://iconscout.com/"
     },
     {
       "name": "Design Spells",
@@ -1153,7 +1680,11 @@
       "category": "Inspiration",
       "description": "Discover meticulously curated design magic—elevate your craft with rare, enchanting details at your fingertips.",
       "url": "https://www.designspells.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/design-spells.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.designspells.com/"
     },
     {
       "name": "Blush",
@@ -1161,7 +1692,11 @@
       "category": "Illustrations",
       "description": "Effortlessly craft bespoke, artist-curated illustrations with intuitive customization for seamless design integration",
       "url": "https://blush.design/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/blush.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://blush.design/"
     },
     {
       "name": "UI Movement",
@@ -1169,7 +1704,11 @@
       "category": "Inspiration",
       "description": "Discover cutting-edge UI/UX inspiration from industry-leading flows—inspired by real-world excellence, tailored for modern creators.",
       "url": "https://uimovement.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/ui-movement.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://uimovement.com/"
     },
     {
       "name": "Happy Hues",
@@ -1177,7 +1716,11 @@
       "category": "Color",
       "description": "Discover and apply contextually inspired color palettes with precision for impactful design projects",
       "url": "https://www.happyhues.co/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/happy-hues.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.happyhues.co/"
     },
     {
       "name": "Growth Design",
@@ -1185,7 +1728,8 @@
       "category": "Learn Design",
       "description": "Comprehensive UX growth insights through engaging comic-style case studies",
       "url": "https://growth.design/case-studies",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "previewStatus": "robots-disallowed"
     },
     {
       "name": "Design Systems",
@@ -1193,7 +1737,8 @@
       "category": "Design Systems",
       "description": "Structured design systems, effortlessly scalable—your blueprint for seamless, future-proof UX.",
       "url": "https://designsystemchecklist.com/s",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Humaaans",
@@ -1201,7 +1746,11 @@
       "category": "Illustrations",
       "description": "Customizable, vector-based human illustrations for seamless UI design integration",
       "url": "https://www.humaaans.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/humaaans.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.humaaans.com/"
     },
     {
       "name": "Iconfinder",
@@ -1209,7 +1758,11 @@
       "category": "Icons",
       "description": "Iconfinder: Premium icon marketplace for designers and developers to discover, collaborate, and elevate their visual projects effortlessly",
       "url": "https://www.iconfinder.com/",
-      "source": "https://godly.design/resources"
+      "source": "https://godly.design/resources",
+      "preview": "captures/previews/godly/iconfinder.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.iconfinder.com/"
     },
     {
       "name": "Duo",

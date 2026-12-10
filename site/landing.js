@@ -187,6 +187,10 @@ async function initIndex() {
   const manifest = await json('data/library-manifest.json');
   const cols = manifest.collections;
   const total = cols.reduce((a, c) => a + c.count, 0);
+  const WORDS = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen', 'Nineteen', 'Twenty'];
+  const ONES = ['', '-one', '-two', '-three', '-four', '-five', '-six', '-seven', '-eight', '-nine'];
+  const word = (n) => (n <= 20 ? WORDS[n] : n < 30 ? 'Twenty' + ONES[n - 20] : String(n));
+  document.querySelectorAll('[data-collections-word]').forEach((n) => { n.textContent = word(cols.length); });
   const byName = Object.fromEntries(cols.map((c) => [c.name, c.count]));
   $$('[data-count]').forEach((n) => {
     const k = n.dataset.count;

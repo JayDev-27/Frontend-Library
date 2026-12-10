@@ -190,3 +190,18 @@ code { font-family: var(--mono); font-size: .9em; }
 .pill--accent { background: var(--blue); border-color: var(--blue); color: #fff; }
 .pill--accent:hover { filter: brightness(1.1); }
 @media (prefers-reduced-motion: reduce) { .gallery-item img { transition: none; } }
+
+/* DESIGN.md analyses: tile drawn in the analysis's own palette */
+.v-design b { font-size: clamp(24px, 2.2vw, 32px); }
+.v-design::after { content: ""; position: absolute; right: 16px; top: 16px; width: 34px; height: 34px; border-radius: 10px; background: var(--accent-c); box-shadow: 0 0 0 1px rgba(127,127,127,.25); }
+/* framework examples: a code-window tile */
+.v-code { display: flex; flex-direction: column; background: #0d1017; color: #e6e9f2; border-color: #1f2533; padding: 0; overflow: hidden; }
+.v-code__bar { display: flex; align-items: center; gap: 6px; padding: 10px 12px; border-bottom: 1px solid #1f2533; font: 500 11px/1 var(--mono); color: #8b93a7; }
+.v-code__bar i { width: 9px; height: 9px; border-radius: 50%; background: #2a3142; }
+.v-code__bar span { margin-left: 6px; }
+.v-code__body { flex: 1; margin: 0; padding: 16px 16px 30px; font: 400 12px/1.6 var(--mono); white-space: pre-wrap; overflow: hidden; }
+.v-code__body .c { color: #7d869c; }
+.v-code__body b { display: block; margin-top: 10px; font: 600 clamp(18px, 1.8vw, 24px)/1.15 var(--display); letter-spacing: -.02em; color: #fff; overflow-wrap: anywhere; }
+.v-code .k { position: absolute; right: 14px; bottom: 12px; font: 600 10.5px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #8b93a7; }
+.v-code--nextjs .v-code__body b { background: linear-gradient(90deg, #fff, #9aa4b8); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.v-code--astro .v-code__body b { background: linear-gradient(90deg, #ff5d01, #b845ed); -webkit-background-clip: text; background-clip: text; color: transparent; }

@@ -16,7 +16,11 @@
       "tags": [
         "Alt style sheets"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/alt-style-sheets.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/alt-style-sheets/index.html"
     },
     {
       "name": "Animation frames timing function",
@@ -32,7 +36,11 @@
       "tags": [
         "Animation frames timing function"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/animation-frames-timing-function.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/animation-frames-timing-function/index.html"
     },
     {
       "name": "Index transitions",
@@ -48,7 +56,11 @@
       "tags": [
         "Animation frames timing function"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/index-transitions.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/animation-frames-timing-function/index-transitions.html"
     },
     {
       "name": "Index waa",
@@ -64,7 +76,11 @@
       "tags": [
         "Animation frames timing function"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/index-waa.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/animation-frames-timing-function/index-waa.html"
     },
     {
       "name": "Backdrop",
@@ -80,7 +96,11 @@
       "tags": [
         "Backdrop"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/backdrop.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/backdrop/index.html"
     },
     {
       "name": "Background",
@@ -97,7 +117,11 @@
         "Learn",
         "Backgrounds borders"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/background.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/backgrounds-borders/background.html"
     },
     {
       "name": "Background blend mode",
@@ -114,7 +138,11 @@
         "Learn",
         "Backgrounds borders"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/background-blend-mode.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/backgrounds-borders/background-blend-mode.html"
     },
     {
       "name": "Background image",
@@ -131,7 +159,11 @@
         "Learn",
         "Backgrounds borders"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/background-image.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/backgrounds-borders/background-image.html"
     },
     {
       "name": "Borders",
@@ -148,7 +180,11 @@
         "Learn",
         "Backgrounds borders"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/borders.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/backgrounds-borders/borders.html"
     },
     {
       "name": "Color",
@@ -165,7 +201,11 @@
         "Learn",
         "Backgrounds borders"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/color.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/backgrounds-borders/color.html"
     },
     {
       "name": "Corners",
@@ -182,7 +222,11 @@
         "Learn",
         "Backgrounds borders"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/corners.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/backgrounds-borders/corners.html"
     },
     {
       "name": "Gradients",
@@ -199,7 +243,11 @@
         "Learn",
         "Backgrounds borders"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/gradients.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/backgrounds-borders/gradients.html"
     },
     {
       "name": "Mix blend mode",
@@ -216,7 +264,11 @@
         "Learn",
         "Backgrounds borders"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mix-blend-mode.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/backgrounds-borders/mix-blend-mode.html"
     },
     {
       "name": "Multiple background image",
@@ -233,7 +285,11 @@
         "Learn",
         "Backgrounds borders"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/multiple-background-image.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/backgrounds-borders/multiple-background-image.html"
     },
     {
       "name": "Position",
@@ -250,7 +306,11 @@
         "Learn",
         "Backgrounds borders"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/position.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/backgrounds-borders/position.html"
     },
     {
       "name": "Repeat",
@@ -267,7 +327,11 @@
         "Learn",
         "Backgrounds borders"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/repeat.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/backgrounds-borders/repeat.html"
     },
     {
       "name": "Size",
@@ -284,7 +348,11 @@
         "Learn",
         "Backgrounds borders"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/size.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/backgrounds-borders/size.html"
     },
     {
       "name": "Task",
@@ -301,7 +369,11 @@
         "Learn",
         "Backgrounds borders"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/task.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/backgrounds-borders/task.html"
     },
     {
       "name": "Auto margins",
@@ -318,7 +390,11 @@
         "Box alignment",
         "Flexbox"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/auto-margins.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/box-alignment/flexbox/auto-margins.html"
     },
     {
       "name": "Flex align items",
@@ -335,7 +411,11 @@
         "Box alignment",
         "Overview"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-align-items.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/box-alignment/overview/flex-align-items.html"
     },
     {
       "name": "Gap",
@@ -352,7 +432,11 @@
         "Box alignment",
         "Flexbox"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/gap.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/box-alignment/flexbox/gap.html"
     },
     {
       "name": "Grid align items",
@@ -369,7 +453,11 @@
         "Box alignment",
         "Overview"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid-align-items.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/box-alignment/overview/grid-align-items.html"
     },
     {
       "name": "Grid gap",
@@ -386,7 +474,11 @@
         "Box alignment",
         "Overview"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid-gap.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/box-alignment/overview/grid-gap.html"
     },
     {
       "name": "Block",
@@ -403,7 +495,11 @@
         "Learn",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/block.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/box-model/block.html"
     },
     {
       "name": "Border",
@@ -420,7 +516,11 @@
         "Learn",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/border.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/box-model/border.html"
     },
     {
       "name": "Box models",
@@ -437,7 +537,11 @@
         "Learn",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/box-models.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/box-model/box-models.html"
     },
     {
       "name": "Inline",
@@ -454,7 +558,11 @@
         "Learn",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/box-model/inline.html"
     },
     {
       "name": "Inline block",
@@ -471,7 +579,11 @@
         "Learn",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-block.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/box-model/inline-block.html"
     },
     {
       "name": "Inline block nav",
@@ -488,7 +600,11 @@
         "Learn",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-block-nav.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/box-model/inline-block-nav.html"
     },
     {
       "name": "Inline box model",
@@ -505,7 +621,11 @@
         "Learn",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-box-model.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/box-model/inline-box-model.html"
     },
     {
       "name": "Margin",
@@ -522,7 +642,11 @@
         "Learn",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/margin.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/box-model/margin.html"
     },
     {
       "name": "Margin collapse",
@@ -539,7 +663,11 @@
         "Learn",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/margin-collapse.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/box-model/margin-collapse.html"
     },
     {
       "name": "Padding",
@@ -556,7 +684,11 @@
         "Learn",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/padding.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/box-model/padding.html"
     },
     {
       "name": "Breadcrumb navigation",
@@ -572,7 +704,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/breadcrumb-navigation.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/breadcrumb-navigation.html"
     },
     {
       "name": "Breadcrumb navigation  download",
@@ -588,7 +724,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/breadcrumb-navigation-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/breadcrumb-navigation--download.html"
     },
     {
       "name": "Card",
@@ -604,7 +744,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/card.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/card.html"
     },
     {
       "name": "Card  download",
@@ -620,7 +764,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/card-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/card--download.html"
     },
     {
       "name": "Center",
@@ -636,7 +784,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/center.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/center.html"
     },
     {
       "name": "Center  download",
@@ -652,7 +804,8 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Columns flexbox",
@@ -668,7 +821,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/columns-flexbox.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/columns-flexbox.html"
     },
     {
       "name": "Columns flexbox  download",
@@ -684,7 +841,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/columns-flexbox-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/columns-flexbox--download.html"
     },
     {
       "name": "Columns flexbox wrapping",
@@ -700,7 +861,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/columns-flexbox-wrapping.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/columns-flexbox-wrapping.html"
     },
     {
       "name": "Columns flexbox wrapping  download",
@@ -716,7 +881,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/columns-flexbox-wrapping-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/columns-flexbox-wrapping--download.html"
     },
     {
       "name": "Columns grid",
@@ -732,7 +901,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/columns-grid.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/columns-grid.html"
     },
     {
       "name": "Columns grid  download",
@@ -748,7 +921,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/columns-grid-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/columns-grid--download.html"
     },
     {
       "name": "Columns multicol",
@@ -764,7 +941,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/columns-multicol.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/columns-multicol.html"
     },
     {
       "name": "Columns multicol  download",
@@ -780,7 +961,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/columns-multicol-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/columns-multicol--download.html"
     },
     {
       "name": "Grid wrapper",
@@ -796,7 +981,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid-wrapper.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/grid-wrapper.html"
     },
     {
       "name": "Grid wrapper  download",
@@ -812,7 +1001,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid-wrapper-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/grid-wrapper--download.html"
     },
     {
       "name": "List group badges",
@@ -828,7 +1021,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/list-group-badges.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/list-group-badges.html"
     },
     {
       "name": "List group badges  download",
@@ -844,7 +1041,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/list-group-badges-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/list-group-badges--download.html"
     },
     {
       "name": "Media objects",
@@ -860,7 +1061,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/media-objects.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/media-objects.html"
     },
     {
       "name": "Media objects  download",
@@ -876,7 +1081,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/media-objects-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/media-objects--download.html"
     },
     {
       "name": "Media objects fallback",
@@ -892,7 +1101,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/media-objects-fallback.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/media-objects-fallback.html"
     },
     {
       "name": "Media objects fallback  download",
@@ -908,7 +1121,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/media-objects-fallback-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/media-objects-fallback--download.html"
     },
     {
       "name": "Pagination",
@@ -924,7 +1141,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/pagination.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/pagination.html"
     },
     {
       "name": "Pagination  download",
@@ -940,7 +1161,8 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Split navigation",
@@ -956,7 +1178,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/split-navigation.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/split-navigation.html"
     },
     {
       "name": "Split navigation  download",
@@ -972,7 +1198,8 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Sticky footer",
@@ -988,7 +1215,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/sticky-footer.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/sticky-footer.html"
     },
     {
       "name": "Sticky footer  download",
@@ -1004,7 +1235,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/sticky-footer-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/sticky-footer--download.html"
     },
     {
       "name": "Sticky footer flexbox",
@@ -1020,7 +1255,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/sticky-footer-flexbox.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/sticky-footer-flexbox.html"
     },
     {
       "name": "Sticky footer flexbox  download",
@@ -1036,7 +1275,11 @@
       "tags": [
         "CSS cookbook"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/sticky-footer-flexbox-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-cookbook/sticky-footer-flexbox--download.html"
     },
     {
       "name": "Hyphens",
@@ -1052,7 +1295,11 @@
       "tags": [
         "CSS text"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/hyphens.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-text/hyphens.html"
     },
     {
       "name": "Inline overflow",
@@ -1068,7 +1315,11 @@
       "tags": [
         "CSS text"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-overflow.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-text/inline-overflow.html"
     },
     {
       "name": "Inline overflow hidden",
@@ -1084,7 +1335,11 @@
       "tags": [
         "CSS text"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-overflow-hidden.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-text/inline-overflow-hidden.html"
     },
     {
       "name": "Min content",
@@ -1100,7 +1355,11 @@
       "tags": [
         "CSS text"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/min-content.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-text/min-content.html"
     },
     {
       "name": "Overflow wrap",
@@ -1116,7 +1375,11 @@
       "tags": [
         "CSS text"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/overflow-wrap.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-text/overflow-wrap.html"
     },
     {
       "name": "Wbr",
@@ -1132,7 +1395,11 @@
       "tags": [
         "CSS text"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/wbr.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-text/wbr.html"
     },
     {
       "name": "Word break",
@@ -1148,7 +1415,11 @@
       "tags": [
         "CSS text"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/word-break.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-text/word-break.html"
     },
     {
       "name": "Word break checkbox",
@@ -1164,7 +1435,11 @@
       "tags": [
         "CSS text"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/word-break-checkbox.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/css-text/word-break-checkbox.html"
     },
     {
       "name": "All",
@@ -1181,7 +1456,11 @@
         "Learn",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/all.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/cascade/all.html"
     },
     {
       "name": "Cascade layers",
@@ -1198,7 +1477,11 @@
         "Learn",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/cascade-layers.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/cascade/cascade-layers.html"
     },
     {
       "name": "Cascade simple",
@@ -1215,7 +1498,11 @@
         "Learn",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/cascade-simple.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/cascade/cascade-simple.html"
     },
     {
       "name": "Important",
@@ -1232,7 +1519,11 @@
         "Learn",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/important.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/cascade/important.html"
     },
     {
       "name": "Inheritance",
@@ -1249,7 +1540,11 @@
         "Learn",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inheritance.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/cascade/inheritance.html"
     },
     {
       "name": "Inheritance simple",
@@ -1266,7 +1561,11 @@
         "Learn",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inheritance-simple.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/cascade/inheritance-simple.html"
     },
     {
       "name": "Keywords",
@@ -1283,7 +1582,11 @@
         "Learn",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/keywords.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/cascade/keywords.html"
     },
     {
       "name": "Mixing rules",
@@ -1300,7 +1603,11 @@
         "Learn",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mixing-rules.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/cascade/mixing-rules.html"
     },
     {
       "name": "Specificity boxes",
@@ -1317,7 +1624,11 @@
         "Learn",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/specificity-boxes.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/cascade/specificity-boxes.html"
     },
     {
       "name": "Specificity simple",
@@ -1334,7 +1645,11 @@
         "Learn",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/specificity-simple.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/cascade/specificity-simple.html"
     },
     {
       "name": "Task",
@@ -1351,7 +1666,11 @@
         "Learn",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/task-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/cascade/task.html"
     },
     {
       "name": "Contain fix",
@@ -1367,7 +1686,11 @@
       "tags": [
         "Contain"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/contain-fix.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/contain/contain-fix.html"
     },
     {
       "name": "Contain style counter",
@@ -1383,7 +1706,11 @@
       "tags": [
         "Contain"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/contain-style-counter.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/contain/contain-style-counter.html"
     },
     {
       "name": "Contain style quotes",
@@ -1399,7 +1726,8 @@
       "tags": [
         "Contain"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Float interference",
@@ -1415,7 +1743,11 @@
       "tags": [
         "Contain"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/float-interference.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/contain/float-interference.html"
     },
     {
       "name": "Simple layout",
@@ -1431,7 +1763,11 @@
       "tags": [
         "Contain"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/simple-layout.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/contain/simple-layout.html"
     },
     {
       "name": "Counter style demo",
@@ -1447,7 +1783,11 @@
       "tags": [
         "Counter style demo"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/counter-style-demo.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/counter-style-demo/index.html"
     },
     {
       "name": "Modify rule",
@@ -1463,7 +1803,8 @@
       "tags": [
         "Cssom"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Block flow root",
@@ -1480,7 +1821,11 @@
         "Display",
         "Multi keyword"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/block-flow-root.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/display/multi-keyword/block-flow-root.html"
     },
     {
       "name": "Inline block",
@@ -1497,7 +1842,11 @@
         "Display",
         "Multi keyword"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-block-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/display/multi-keyword/inline-block.html"
     },
     {
       "name": "Inline flex",
@@ -1514,7 +1863,11 @@
         "Display",
         "Multi keyword"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-flex.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/display/multi-keyword/inline-flex.html"
     },
     {
       "name": "Multi keyword flex",
@@ -1531,7 +1884,11 @@
         "Display",
         "Multi keyword"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/multi-keyword-flex.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/display/multi-keyword/multi-keyword-flex.html"
     },
     {
       "name": "Span flex",
@@ -1548,7 +1905,11 @@
         "Display",
         "Multi keyword"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/span-flex.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/display/multi-keyword/span-flex.html"
     },
     {
       "name": "And",
@@ -1564,7 +1925,11 @@
       "tags": [
         "Feature queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/and.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/feature-queries/and.html"
     },
     {
       "name": "Not",
@@ -1580,7 +1945,11 @@
       "tags": [
         "Feature queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/not.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/feature-queries/not.html"
     },
     {
       "name": "Or",
@@ -1596,7 +1965,11 @@
       "tags": [
         "Feature queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/or.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/feature-queries/or.html"
     },
     {
       "name": "Simple",
@@ -1612,7 +1985,11 @@
       "tags": [
         "Feature queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/simple.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/feature-queries/simple.html"
     },
     {
       "name": "Step1",
@@ -1628,7 +2005,11 @@
       "tags": [
         "Feature queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/step1.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/feature-queries/step1.html"
     },
     {
       "name": "Step2",
@@ -1644,7 +2025,11 @@
       "tags": [
         "Feature queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/step2.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/feature-queries/step2.html"
     },
     {
       "name": "Step3",
@@ -1660,7 +2045,11 @@
       "tags": [
         "Feature queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/step3.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/feature-queries/step3.html"
     },
     {
       "name": "Step4",
@@ -1676,7 +2065,11 @@
       "tags": [
         "Feature queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/step4.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/feature-queries/step4.html"
     },
     {
       "name": "Align content",
@@ -1693,7 +2086,11 @@
         "Flexbox",
         "Alignment"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/align-content.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/alignment/align-content.html"
     },
     {
       "name": "Align content column",
@@ -1710,7 +2107,11 @@
         "Flexbox",
         "Alignment"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/align-content-column.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/alignment/align-content-column.html"
     },
     {
       "name": "Align items",
@@ -1727,7 +2128,11 @@
         "Flexbox",
         "Alignment"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/align-items.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/alignment/align-items.html"
     },
     {
       "name": "Align items",
@@ -1744,7 +2149,11 @@
         "Flexbox",
         "Basics"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/align-items-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/basics/align-items.html"
     },
     {
       "name": "Align self",
@@ -1761,7 +2170,11 @@
         "Flexbox",
         "Alignment"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/align-self.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/alignment/align-self.html"
     },
     {
       "name": "Align self column",
@@ -1778,7 +2191,11 @@
         "Flexbox",
         "Alignment"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/align-self-column.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/alignment/align-self-column.html"
     },
     {
       "name": "Auto margins",
@@ -1795,7 +2212,11 @@
         "Flexbox",
         "Alignment"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/auto-margins-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/alignment/auto-margins.html"
     },
     {
       "name": "Cards",
@@ -1812,7 +2233,11 @@
         "Flexbox",
         "Use cases"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/cards.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/use-cases/cards.html"
     },
     {
       "name": "Center",
@@ -1829,7 +2254,11 @@
         "Flexbox",
         "Use cases"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/center-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/use-cases/center.html"
     },
     {
       "name": "Column wrap",
@@ -1846,7 +2275,11 @@
         "Flexbox",
         "Wrapping"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/column-wrap.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/wrapping/column-wrap.html"
     },
     {
       "name": "Display contents",
@@ -1863,7 +2296,11 @@
         "Flexbox",
         "Relationship"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/display-contents.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/relationship/display-contents.html"
     },
     {
       "name": "Flex basis",
@@ -1880,7 +2317,11 @@
         "Flexbox",
         "Ratios"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-basis.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/ratios/flex-basis.html"
     },
     {
       "name": "Flex direction",
@@ -1897,7 +2338,11 @@
         "Flexbox",
         "Basics"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-direction.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/basics/flex-direction.html"
     },
     {
       "name": "Flex direction",
@@ -1914,7 +2359,11 @@
         "Flexbox",
         "Order"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-direction-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/order/flex-direction.html"
     },
     {
       "name": "Flex flow",
@@ -1931,7 +2380,11 @@
         "Flexbox",
         "Basics"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-flow.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/basics/flex-flow.html"
     },
     {
       "name": "Flex grid",
@@ -1948,7 +2401,11 @@
         "Flexbox",
         "Wrapping"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-grid.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/wrapping/flex-grid.html"
     },
     {
       "name": "Flex grow",
@@ -1965,7 +2422,11 @@
         "Flexbox",
         "Ratios"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-grow.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/ratios/flex-grow.html"
     },
     {
       "name": "Flex grow ratios",
@@ -1982,7 +2443,11 @@
         "Flexbox",
         "Ratios"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-grow-ratios.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/ratios/flex-grow-ratios.html"
     },
     {
       "name": "Flex layout",
@@ -1999,7 +2464,11 @@
         "Flexbox",
         "Relationship"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-layout.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/relationship/flex-layout.html"
     },
     {
       "name": "Flex properties",
@@ -2016,7 +2485,11 @@
         "Flexbox",
         "Basics"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-properties.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/basics/flex-properties.html"
     },
     {
       "name": "Flex shorthands",
@@ -2033,7 +2506,11 @@
         "Flexbox",
         "Basics"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-shorthands.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/basics/flex-shorthands.html"
     },
     {
       "name": "Flex shrink",
@@ -2050,7 +2527,11 @@
         "Flexbox",
         "Ratios"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-shrink.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/ratios/flex-shrink.html"
     },
     {
       "name": "Flex shrink min content",
@@ -2067,7 +2548,11 @@
         "Flexbox",
         "Ratios"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-shrink-min-content.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/ratios/flex-shrink-min-content.html"
     },
     {
       "name": "Flex shrink ratios",
@@ -2084,7 +2569,11 @@
         "Flexbox",
         "Ratios"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-shrink-ratios.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/ratios/flex-shrink-ratios.html"
     },
     {
       "name": "Flex wrap",
@@ -2101,7 +2590,11 @@
         "Flexbox",
         "Basics"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-wrap.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/basics/flex-wrap.html"
     },
     {
       "name": "Flexbox",
@@ -2117,7 +2610,11 @@
       "tags": [
         "Flexbox"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flexbox.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/index.html"
     },
     {
       "name": "Float",
@@ -2134,7 +2631,11 @@
         "Flexbox",
         "Browsers"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/float.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/browsers/float.html"
     },
     {
       "name": "Floats",
@@ -2151,7 +2652,11 @@
         "Flexbox",
         "Relationship"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/floats.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/relationship/floats.html"
     },
     {
       "name": "Gaps",
@@ -2168,7 +2673,11 @@
         "Flexbox",
         "Wrapping"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/gaps.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/wrapping/gaps.html"
     },
     {
       "name": "Grid example",
@@ -2185,7 +2694,11 @@
         "Flexbox",
         "Wrapping"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid-example.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/wrapping/grid-example.html"
     },
     {
       "name": "Grid layout",
@@ -2202,7 +2715,11 @@
         "Flexbox",
         "Relationship"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid-layout.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/relationship/grid-layout.html"
     },
     {
       "name": "Inline block",
@@ -2219,7 +2736,11 @@
         "Flexbox",
         "Browsers"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-block-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/browsers/inline-block.html"
     },
     {
       "name": "Input button",
@@ -2236,7 +2757,11 @@
         "Flexbox",
         "Use cases"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/input-button.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/use-cases/input-button.html"
     },
     {
       "name": "Intro",
@@ -2253,7 +2778,11 @@
         "Flexbox",
         "Alignment"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/intro.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/alignment/intro.html"
     },
     {
       "name": "Justify content",
@@ -2270,7 +2799,11 @@
         "Flexbox",
         "Alignment"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/justify-content.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/alignment/justify-content.html"
     },
     {
       "name": "Justify content",
@@ -2287,7 +2820,11 @@
         "Flexbox",
         "Basics"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/justify-content-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/basics/justify-content.html"
     },
     {
       "name": "Justify content column",
@@ -2304,7 +2841,11 @@
         "Flexbox",
         "Alignment"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/justify-content-column.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/alignment/justify-content-column.html"
     },
     {
       "name": "Justify content reverse",
@@ -2321,7 +2862,11 @@
         "Flexbox",
         "Alignment"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/justify-content-reverse.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/alignment/justify-content-reverse.html"
     },
     {
       "name": "Justify content writing mode",
@@ -2338,7 +2883,11 @@
         "Flexbox",
         "Alignment"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/justify-content-writing-mode.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/alignment/justify-content-writing-mode.html"
     },
     {
       "name": "Label input button",
@@ -2355,7 +2904,11 @@
         "Flexbox",
         "Use cases"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/label-input-button.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/use-cases/label-input-button.html"
     },
     {
       "name": "Media",
@@ -2372,7 +2925,11 @@
         "Flexbox",
         "Use cases"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/media.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/use-cases/media.html"
     },
     {
       "name": "Media flipped",
@@ -2389,7 +2946,11 @@
         "Flexbox",
         "Use cases"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/media-flipped.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/use-cases/media-flipped.html"
     },
     {
       "name": "Min max content",
@@ -2406,7 +2967,11 @@
         "Flexbox",
         "Ratios"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/min-max-content.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/ratios/min-max-content.html"
     },
     {
       "name": "Navigation",
@@ -2423,7 +2988,11 @@
         "Flexbox",
         "Use cases"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/navigation.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/use-cases/navigation.html"
     },
     {
       "name": "Navigation flex",
@@ -2440,7 +3009,11 @@
         "Flexbox",
         "Use cases"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/navigation-flex.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/use-cases/navigation-flex.html"
     },
     {
       "name": "Negative order",
@@ -2457,7 +3030,11 @@
         "Flexbox",
         "Order"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/negative-order.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/order/negative-order.html"
     },
     {
       "name": "Order",
@@ -2474,7 +3051,11 @@
         "Flexbox",
         "Order"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/order.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/order/order.html"
     },
     {
       "name": "Row reverse wrap",
@@ -2491,7 +3072,11 @@
         "Flexbox",
         "Wrapping"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/row-reverse-wrap.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/wrapping/row-reverse-wrap.html"
     },
     {
       "name": "Row wrap",
@@ -2508,7 +3093,11 @@
         "Flexbox",
         "Wrapping"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/row-wrap.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/wrapping/row-wrap.html"
     },
     {
       "name": "Simple example",
@@ -2525,7 +3114,11 @@
         "Flexbox",
         "Basics"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/simple-example.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/basics/simple-example.html"
     },
     {
       "name": "Simple example anon",
@@ -2542,7 +3135,11 @@
         "Flexbox",
         "Basics"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/simple-example-anon.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/basics/simple-example-anon.html"
     },
     {
       "name": "Split navigation",
@@ -2559,7 +3156,11 @@
         "Flexbox",
         "Use cases"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/split-navigation-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/use-cases/split-navigation.html"
     },
     {
       "name": "Table cell",
@@ -2576,7 +3177,11 @@
         "Flexbox",
         "Browsers"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/table-cell.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/browsers/table-cell.html"
     },
     {
       "name": "The flex container",
@@ -2593,7 +3198,11 @@
         "Flexbox",
         "Basics"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/the-flex-container.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/basics/the-flex-container.html"
     },
     {
       "name": "Usecase order",
@@ -2610,7 +3219,11 @@
         "Flexbox",
         "Order"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/usecase-order.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/order/usecase-order.html"
     },
     {
       "name": "Vertical align",
@@ -2627,7 +3240,11 @@
         "Flexbox",
         "Browsers"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/vertical-align.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/browsers/vertical-align.html"
     },
     {
       "name": "Visibility collapse",
@@ -2644,7 +3261,11 @@
         "Flexbox",
         "Wrapping"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/visibility-collapse.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/wrapping/visibility-collapse.html"
     },
     {
       "name": "Wrapped visibility collapse",
@@ -2661,7 +3282,11 @@
         "Flexbox",
         "Wrapping"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/wrapped-visibility-collapse.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/wrapping/wrapped-visibility-collapse.html"
     },
     {
       "name": "Writing modes",
@@ -2678,7 +3303,11 @@
         "Flexbox",
         "Relationship"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/writing-modes.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flexbox/relationship/writing-modes.html"
     },
     {
       "name": "Abspos",
@@ -2695,7 +3324,11 @@
         "Flow",
         "In flow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/abspos.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/in-flow/abspos.html"
     },
     {
       "name": "Auto",
@@ -2712,7 +3345,11 @@
         "Flow",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/auto.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/overflow/auto.html"
     },
     {
       "name": "Bfc flow root",
@@ -2729,7 +3366,11 @@
         "Flow",
         "Formatting contexts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/bfc-flow-root.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/formatting-contexts/bfc-flow-root.html"
     },
     {
       "name": "Bfc overflow",
@@ -2746,7 +3387,11 @@
         "Flow",
         "Formatting contexts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/bfc-overflow.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/formatting-contexts/bfc-overflow.html"
     },
     {
       "name": "Block change mode",
@@ -2763,7 +3408,11 @@
         "Flow",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/block-change-mode.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/writing-modes/block-change-mode.html"
     },
     {
       "name": "Change formatting",
@@ -2780,7 +3429,11 @@
         "Flow",
         "Block inline"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/change-formatting.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/block-inline/change-formatting.html"
     },
     {
       "name": "Creative use",
@@ -2797,7 +3450,11 @@
         "Flow",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/creative-use.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/writing-modes/creative-use.html"
     },
     {
       "name": "Flex",
@@ -2814,7 +3471,11 @@
         "Flow",
         "Block inline"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/block-inline/flex.html"
     },
     {
       "name": "Float",
@@ -2831,7 +3492,11 @@
         "Flow",
         "Formatting contexts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/float-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/formatting-contexts/float.html"
     },
     {
       "name": "Float",
@@ -2848,7 +3513,11 @@
         "Flow",
         "In flow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/float-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/in-flow/float.html"
     },
     {
       "name": "Hidden",
@@ -2865,7 +3534,11 @@
         "Flow",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/hidden.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/overflow/hidden.html"
     },
     {
       "name": "Horizontal tb",
@@ -2882,7 +3555,11 @@
         "Flow",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/horizontal-tb.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/writing-modes/horizontal-tb.html"
     },
     {
       "name": "In flow",
@@ -2899,7 +3576,11 @@
         "Flow",
         "In flow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/in-flow.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/in-flow/in-flow.html"
     },
     {
       "name": "Inline",
@@ -2916,7 +3597,11 @@
         "Flow",
         "Block inline"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/block-inline/inline.html"
     },
     {
       "name": "Inline",
@@ -2933,7 +3618,11 @@
         "Flow",
         "Formatting contexts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/formatting-contexts/inline.html"
     },
     {
       "name": "Inline change mode",
@@ -2950,7 +3639,11 @@
         "Flow",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-change-mode.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/writing-modes/inline-change-mode.html"
     },
     {
       "name": "Inline size",
@@ -2967,7 +3660,11 @@
         "Flow",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-size.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/writing-modes/inline-size.html"
     },
     {
       "name": "Line box",
@@ -2984,7 +3681,11 @@
         "Flow",
         "Block inline"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/line-box.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/block-inline/line-box.html"
     },
     {
       "name": "Normal flow",
@@ -3001,7 +3702,11 @@
         "Flow",
         "Block inline"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/normal-flow.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/block-inline/normal-flow.html"
     },
     {
       "name": "Normal flow collapsing",
@@ -3018,7 +3723,11 @@
         "Flow",
         "Block inline"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/normal-flow-collapsing.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/block-inline/normal-flow-collapsing.html"
     },
     {
       "name": "Normal flow margin zero",
@@ -3035,7 +3744,11 @@
         "Flow",
         "Block inline"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/normal-flow-margin-zero.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/block-inline/normal-flow-margin-zero.html"
     },
     {
       "name": "Normal flow width",
@@ -3052,7 +3765,11 @@
         "Flow",
         "Block inline"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/normal-flow-width.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/block-inline/normal-flow-width.html"
     },
     {
       "name": "Overflow",
@@ -3069,7 +3786,11 @@
         "Flow",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/overflow.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/overflow/overflow.html"
     },
     {
       "name": "Overflow y",
@@ -3086,7 +3807,11 @@
         "Flow",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/overflow-y.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/overflow/overflow-y.html"
     },
     {
       "name": "Relative",
@@ -3103,7 +3828,11 @@
         "Flow",
         "In flow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/relative.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/in-flow/relative.html"
     },
     {
       "name": "Replaced",
@@ -3120,7 +3849,11 @@
         "Flow",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/replaced.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/writing-modes/replaced.html"
     },
     {
       "name": "Scroll",
@@ -3137,7 +3870,11 @@
         "Flow",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/scroll.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/overflow/scroll.html"
     },
     {
       "name": "Text overflow",
@@ -3154,7 +3891,11 @@
         "Flow",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/text-overflow.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/overflow/text-overflow.html"
     },
     {
       "name": "Vertical lr",
@@ -3171,7 +3912,11 @@
         "Flow",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/vertical-lr.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/writing-modes/vertical-lr.html"
     },
     {
       "name": "Vertical rl",
@@ -3188,7 +3933,11 @@
         "Flow",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/vertical-rl.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/writing-modes/vertical-rl.html"
     },
     {
       "name": "Width",
@@ -3205,7 +3954,11 @@
         "Flow",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/width.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/flow/writing-modes/width.html"
     },
     {
       "name": "Font kerning",
@@ -3221,7 +3974,11 @@
       "tags": [
         "Font features"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/font-kerning.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/font-features/font-kerning.html"
     },
     {
       "name": "Font variant",
@@ -3237,7 +3994,11 @@
       "tags": [
         "Font features"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/font-variant.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/font-features/font-variant.html"
     },
     {
       "name": "Font variant alternates",
@@ -3253,7 +4014,11 @@
       "tags": [
         "Font features"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/font-variant-alternates.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/font-features/font-variant-alternates.html"
     },
     {
       "name": "Font variant caps",
@@ -3269,7 +4034,11 @@
       "tags": [
         "Font features"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/font-variant-caps.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/font-features/font-variant-caps.html"
     },
     {
       "name": "Font variant east asian",
@@ -3285,7 +4054,11 @@
       "tags": [
         "Font features"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/font-variant-east-asian.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/font-features/font-variant-east-asian.html"
     },
     {
       "name": "Font variant ligatures",
@@ -3301,7 +4074,11 @@
       "tags": [
         "Font features"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/font-variant-ligatures.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/font-features/font-variant-ligatures.html"
     },
     {
       "name": "Font variant numeric",
@@ -3317,7 +4094,11 @@
       "tags": [
         "Font features"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/font-variant-numeric.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/font-features/font-variant-numeric.html"
     },
     {
       "name": "Font variant numeric example",
@@ -3333,7 +4114,11 @@
       "tags": [
         "Font features"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/font-variant-numeric-example.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/font-features/font-variant-numeric-example.html"
     },
     {
       "name": "Font variant numeric frac",
@@ -3349,7 +4134,11 @@
       "tags": [
         "Font features"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/font-variant-numeric-frac.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/font-features/font-variant-numeric-frac.html"
     },
     {
       "name": "Font variant position",
@@ -3365,7 +4154,11 @@
       "tags": [
         "Font features"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/font-variant-position.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/font-features/font-variant-position.html"
     },
     {
       "name": "Biog",
@@ -3382,7 +4175,11 @@
         "Learn",
         "Getting started"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/biog.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/getting-started/biog.html"
     },
     {
       "name": "Biog download",
@@ -3399,7 +4196,11 @@
         "Learn",
         "Getting started"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/biog-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/getting-started/biog-download.html"
     },
     {
       "name": "Experiment sandbox",
@@ -3416,7 +4217,11 @@
         "Learn",
         "Getting started"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/experiment-sandbox.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/getting-started/experiment-sandbox.html"
     },
     {
       "name": "Started1",
@@ -3433,7 +4238,11 @@
         "Learn",
         "Getting started"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/started1.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/getting-started/started1.html"
     },
     {
       "name": "Started2",
@@ -3450,7 +4259,11 @@
         "Learn",
         "Getting started"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/started2.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/getting-started/started2.html"
     },
     {
       "name": "Started3",
@@ -3467,7 +4280,11 @@
         "Learn",
         "Getting started"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/started3.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/getting-started/started3.html"
     },
     {
       "name": "Adding line names",
@@ -3484,7 +4301,11 @@
         "Grid",
         "Subgrid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/adding-line-names.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/subgrid/adding-line-names.html"
     },
     {
       "name": "Align tracks",
@@ -3501,7 +4322,11 @@
         "Grid",
         "Masonry"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/align-tracks.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/masonry/align-tracks.html"
     },
     {
       "name": "Autoplacement",
@@ -3518,7 +4343,11 @@
         "Grid",
         "Docs"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/autoplacement.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/docs/autoplacement.html"
     },
     {
       "name": "Block axis",
@@ -3535,7 +4364,11 @@
         "Grid",
         "Masonry"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/block-axis.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/masonry/block-axis.html"
     },
     {
       "name": "Both",
@@ -3552,7 +4385,11 @@
         "Grid",
         "Subgrid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/both.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/subgrid/both.html"
     },
     {
       "name": "Columns",
@@ -3569,7 +4406,11 @@
         "Grid",
         "Subgrid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/columns.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/subgrid/columns.html"
     },
     {
       "name": "Gap",
@@ -3586,7 +4427,11 @@
         "Grid",
         "Subgrid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/gap-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/subgrid/gap.html"
     },
     {
       "name": "Implicit",
@@ -3603,7 +4448,11 @@
         "Grid",
         "Subgrid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/implicit.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/subgrid/implicit.html"
     },
     {
       "name": "Inline axis",
@@ -3620,7 +4469,11 @@
         "Grid",
         "Masonry"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-axis.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/masonry/inline-axis.html"
     },
     {
       "name": "Justify tracks",
@@ -3637,7 +4490,11 @@
         "Grid",
         "Masonry"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/justify-tracks.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/masonry/justify-tracks.html"
     },
     {
       "name": "Line names",
@@ -3654,7 +4511,11 @@
         "Grid",
         "Subgrid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/line-names.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/subgrid/line-names.html"
     },
     {
       "name": "Masonry auto flow",
@@ -3671,7 +4532,11 @@
         "Grid",
         "Masonry"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/masonry-auto-flow.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/masonry/masonry-auto-flow.html"
     },
     {
       "name": "No implicit",
@@ -3688,7 +4553,11 @@
         "Grid",
         "Subgrid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/no-implicit.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/subgrid/no-implicit.html"
     },
     {
       "name": "Positioned",
@@ -3705,7 +4574,11 @@
         "Grid",
         "Masonry"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/positioned.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/masonry/positioned.html"
     },
     {
       "name": "Rows",
@@ -3722,7 +4595,11 @@
         "Grid",
         "Subgrid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/rows.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/subgrid/rows.html"
     },
     {
       "name": "Spanners",
@@ -3739,7 +4616,11 @@
         "Grid",
         "Masonry"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/spanners.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/grid/masonry/spanners.html"
     },
     {
       "name": "Example boxbg",
@@ -3756,7 +4637,11 @@
         "Houdini",
         "CSS painting API"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/example-boxbg.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/houdini/css_painting_api/example-boxbg.html"
     },
     {
       "name": "Box shadow button",
@@ -3772,7 +4657,11 @@
       "tags": [
         "Howto"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/box-shadow-button.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/howto/box-shadow-button.html"
     },
     {
       "name": "Center",
@@ -3788,7 +4677,11 @@
       "tags": [
         "Howto"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/center-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/howto/center.html"
     },
     {
       "name": "Highlight first line",
@@ -3804,7 +4697,11 @@
       "tags": [
         "Howto"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/highlight-first-line.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/howto/highlight_first_line.html"
     },
     {
       "name": "Highlight first line2",
@@ -3820,7 +4717,11 @@
       "tags": [
         "Howto"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/highlight-first-line2.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/howto/highlight_first_line2.html"
     },
     {
       "name": "Highlight first para",
@@ -3836,7 +4737,11 @@
       "tags": [
         "Howto"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/highlight-first-para.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/howto/highlight_first_para.html"
     },
     {
       "name": "Highlight h1 plus para",
@@ -3852,7 +4757,11 @@
       "tags": [
         "Howto"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/highlight-h1-plus-para.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/howto/highlight_h1_plus_para.html"
     },
     {
       "name": "Object fit",
@@ -3868,7 +4777,11 @@
       "tags": [
         "Howto"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/object-fit.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/howto/object-fit.html"
     },
     {
       "name": "Opacity",
@@ -3884,7 +4797,11 @@
       "tags": [
         "Howto"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/opacity.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/howto/opacity.html"
     },
     {
       "name": "Text shadow",
@@ -3900,7 +4817,11 @@
       "tags": [
         "Howto"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/text-shadow.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/howto/text-shadow.html"
     },
     {
       "name": "Transition button",
@@ -3916,7 +4837,11 @@
       "tags": [
         "Howto"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/transition-button.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/howto/transition-button.html"
     },
     {
       "name": "Filter",
@@ -3933,7 +4858,11 @@
         "Learn",
         "Images"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/filter.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/images/filter.html"
     },
     {
       "name": "Filter text",
@@ -3950,7 +4879,11 @@
         "Learn",
         "Images"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/filter-text.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/images/filter-text.html"
     },
     {
       "name": "Form",
@@ -3967,7 +4900,11 @@
         "Learn",
         "Images"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/form.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/images/form.html"
     },
     {
       "name": "Image set",
@@ -3983,7 +4920,11 @@
       "tags": [
         "Images"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/image-set.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/images/image-set.html"
     },
     {
       "name": "Image set type",
@@ -3999,7 +4940,11 @@
       "tags": [
         "Images"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/image-set-type.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/images/image-set-type.html"
     },
     {
       "name": "Layout",
@@ -4016,7 +4961,11 @@
         "Learn",
         "Images"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/layout.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/images/layout.html"
     },
     {
       "name": "Object fit",
@@ -4033,7 +4982,11 @@
         "Learn",
         "Images"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/object-fit-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/images/object-fit.html"
     },
     {
       "name": "Shapes",
@@ -4050,7 +5003,11 @@
         "Learn",
         "Images"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/shapes.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/images/shapes.html"
     },
     {
       "name": "Size",
@@ -4067,7 +5024,11 @@
         "Learn",
         "Images"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/size-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/images/size.html"
     },
     {
       "name": "Align",
@@ -4083,7 +5044,11 @@
       "tags": [
         "Inline formatting"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/align.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/inline-formatting/align.html"
     },
     {
       "name": "Break",
@@ -4099,7 +5064,11 @@
       "tags": [
         "Inline formatting"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/break.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/inline-formatting/break.html"
     },
     {
       "name": "Inline",
@@ -4115,7 +5084,11 @@
       "tags": [
         "Inline formatting"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/inline-formatting/inline.html"
     },
     {
       "name": "Mbp",
@@ -4131,7 +5104,11 @@
       "tags": [
         "Inline formatting"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mbp.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/inline-formatting/mbp.html"
     },
     {
       "name": "Text align",
@@ -4147,7 +5124,11 @@
       "tags": [
         "Inline formatting"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/text-align.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/inline-formatting/text-align.html"
     },
     {
       "name": "Inspecting",
@@ -4164,7 +5145,11 @@
         "Learn",
         "Inspecting"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inspecting.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/inspecting/inspecting.html"
     },
     {
       "name": "Is where",
@@ -4180,7 +5165,11 @@
       "tags": [
         "Is where"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/is-where.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/is-where/index.html"
     },
     {
       "name": "Basic cascade",
@@ -4197,7 +5186,11 @@
         "Learn",
         "Layers"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/basic-cascade.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/layers/basic-cascade.html"
     },
     {
       "name": "Layer order",
@@ -4214,7 +5207,11 @@
         "Learn",
         "Layers"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/layer-order.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/layers/layer-order.html"
     },
     {
       "name": "Layer precedence",
@@ -4231,7 +5228,11 @@
         "Learn",
         "Layers"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/layer-precedence.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/layers/layer-precedence.html"
     },
     {
       "name": "Media order",
@@ -4248,7 +5249,11 @@
         "Learn",
         "Layers"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/media-order.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/layers/media-order.html"
     },
     {
       "name": "Normal flow",
@@ -4264,7 +5269,11 @@
       "tags": [
         "Layout"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/normal-flow-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/layout/normal-flow.html"
     },
     {
       "name": "Getting started  download",
@@ -4280,7 +5289,11 @@
       "tags": [
         "Learn"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/getting-started-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/getting-started--download.html"
     },
     {
       "name": "Border longhands",
@@ -4296,7 +5309,11 @@
       "tags": [
         "Logical"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/border-longhands.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/logical/border-longhands.html"
     },
     {
       "name": "Float",
@@ -4312,7 +5329,11 @@
       "tags": [
         "Logical"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/float-x-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/logical/float.html"
     },
     {
       "name": "Intro feature queries",
@@ -4328,7 +5349,11 @@
       "tags": [
         "Logical"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/intro-feature-queries.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/logical/intro-feature-queries.html"
     },
     {
       "name": "Intro grid example",
@@ -4344,7 +5369,11 @@
       "tags": [
         "Logical"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/intro-grid-example.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/logical/intro-grid-example.html"
     },
     {
       "name": "Margin longhands",
@@ -4360,7 +5389,11 @@
       "tags": [
         "Logical"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/margin-longhands.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/logical/margin-longhands.html"
     },
     {
       "name": "Padding longhands",
@@ -4376,7 +5409,11 @@
       "tags": [
         "Logical"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/padding-longhands.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/logical/padding-longhands.html"
     },
     {
       "name": "Positioning inset",
@@ -4392,7 +5429,11 @@
       "tags": [
         "Logical"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/positioning-inset.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/logical/positioning-inset.html"
     },
     {
       "name": "Size inline block",
@@ -4408,7 +5449,11 @@
       "tags": [
         "Logical"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/size-inline-block.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/logical/size-inline-block.html"
     },
     {
       "name": "Size max",
@@ -4424,7 +5469,11 @@
       "tags": [
         "Logical"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/size-max.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/logical/size-max.html"
     },
     {
       "name": "Size min",
@@ -4440,7 +5489,11 @@
       "tags": [
         "Logical"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/size-min.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/logical/size-min.html"
     },
     {
       "name": "Size resize",
@@ -4456,7 +5509,11 @@
       "tags": [
         "Logical"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/size-resize.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/logical/size-resize.html"
     },
     {
       "name": "Text align",
@@ -4472,7 +5529,11 @@
       "tags": [
         "Logical"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/text-align-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/logical/text-align.html"
     },
     {
       "name": "Mask border",
@@ -4488,7 +5549,11 @@
       "tags": [
         "Masking"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mask-border.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/masking/mask-border.html"
     },
     {
       "name": "Mask clip",
@@ -4504,7 +5569,11 @@
       "tags": [
         "Masking"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mask-clip.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/masking/mask-clip.html"
     },
     {
       "name": "Mask composite",
@@ -4520,7 +5589,11 @@
       "tags": [
         "Masking"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mask-composite.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/masking/mask-composite.html"
     },
     {
       "name": "Mask image",
@@ -4536,7 +5609,11 @@
       "tags": [
         "Masking"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mask-image.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/masking/mask-image.html"
     },
     {
       "name": "Mask mode",
@@ -4552,7 +5629,11 @@
       "tags": [
         "Masking"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mask-mode.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/masking/mask-mode.html"
     },
     {
       "name": "Mask origin",
@@ -4568,7 +5649,11 @@
       "tags": [
         "Masking"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mask-origin.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/masking/mask-origin.html"
     },
     {
       "name": "Mask position",
@@ -4584,7 +5669,11 @@
       "tags": [
         "Masking"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mask-position.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/masking/mask-position.html"
     },
     {
       "name": "Mask repeat",
@@ -4600,7 +5689,11 @@
       "tags": [
         "Masking"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mask-repeat.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/masking/mask-repeat.html"
     },
     {
       "name": "Mask size",
@@ -4616,7 +5709,11 @@
       "tags": [
         "Masking"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mask-size.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/masking/mask-size.html"
     },
     {
       "name": "And",
@@ -4633,7 +5730,11 @@
         "Learn",
         "Media queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/and-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/media-queries/and.html"
     },
     {
       "name": "Grid",
@@ -4650,7 +5751,11 @@
         "Learn",
         "Media queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/media-queries/grid.html"
     },
     {
       "name": "Hover",
@@ -4667,7 +5772,11 @@
         "Learn",
         "Media queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/hover.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/media-queries/hover.html"
     },
     {
       "name": "Max width",
@@ -4684,7 +5793,11 @@
         "Learn",
         "Media queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/max-width.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/media-queries/max-width.html"
     },
     {
       "name": "Not",
@@ -4701,7 +5814,11 @@
         "Learn",
         "Media queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/not-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/media-queries/not.html"
     },
     {
       "name": "Or",
@@ -4718,7 +5835,11 @@
         "Learn",
         "Media queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/or-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/media-queries/or.html"
     },
     {
       "name": "Orientation",
@@ -4735,7 +5856,11 @@
         "Learn",
         "Media queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/orientation.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/media-queries/orientation.html"
     },
     {
       "name": "Step1",
@@ -4752,7 +5877,11 @@
         "Learn",
         "Media queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/step1-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/media-queries/step1.html"
     },
     {
       "name": "Step2",
@@ -4769,7 +5898,11 @@
         "Learn",
         "Media queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/step2-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/media-queries/step2.html"
     },
     {
       "name": "Step3",
@@ -4786,7 +5919,11 @@
         "Learn",
         "Media queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/step3-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/media-queries/step3.html"
     },
     {
       "name": "Width",
@@ -4803,7 +5940,11 @@
         "Learn",
         "Media queries"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/width-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/media-queries/width.html"
     },
     {
       "name": "Min max clamp",
@@ -4819,7 +5960,11 @@
       "tags": [
         "Min max clamp"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/min-max-clamp.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/min-max-clamp/index.html"
     },
     {
       "name": "Animation",
@@ -4835,7 +5980,11 @@
       "tags": [
         "Modules"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/animation.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/modules/animation.html"
     },
     {
       "name": "Backgrounds",
@@ -4851,7 +6000,11 @@
       "tags": [
         "Modules"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/backgrounds.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/modules/backgrounds.html"
     },
     {
       "name": "Basic UI",
@@ -4867,7 +6020,11 @@
       "tags": [
         "Modules"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/basic-ui.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/modules/basicUI.html"
     },
     {
       "name": "Colors",
@@ -4883,7 +6040,11 @@
       "tags": [
         "Modules"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/colors.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/modules/colors.html"
     },
     {
       "name": "Compositing",
@@ -4899,7 +6060,11 @@
       "tags": [
         "Modules"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/compositing.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/modules/compositing.html"
     },
     {
       "name": "Filters",
@@ -4915,7 +6080,11 @@
       "tags": [
         "Modules"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/filters.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/modules/filters.html"
     },
     {
       "name": "Generated content",
@@ -4931,7 +6100,11 @@
       "tags": [
         "Modules"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/generated-content.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/modules/generated_content.html"
     },
     {
       "name": "Multicol",
@@ -4947,7 +6120,11 @@
       "tags": [
         "Modules"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/multicol.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/modules/multicol.html"
     },
     {
       "name": "Overflow",
@@ -4963,7 +6140,11 @@
       "tags": [
         "Modules"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/overflow-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/modules/overflow.html"
     },
     {
       "name": "Scroll snap",
@@ -4979,7 +6160,11 @@
       "tags": [
         "Modules"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/scroll-snap.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/modules/scroll_snap.html"
     },
     {
       "name": "Transforms",
@@ -4995,7 +6180,11 @@
       "tags": [
         "Modules"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/transforms.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/modules/transforms.html"
     },
     {
       "name": "Moz context properties",
@@ -5011,7 +6200,8 @@
       "tags": [
         "Moz context properties"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Auto",
@@ -5028,7 +6218,11 @@
         "Multicol",
         "Balancing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/auto-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/balancing/auto.html"
     },
     {
       "name": "Balance",
@@ -5045,7 +6239,11 @@
         "Multicol",
         "Balancing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/balance.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/balancing/balance.html"
     },
     {
       "name": "Break before",
@@ -5062,7 +6260,11 @@
         "Multicol",
         "Fragmentation"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/break-before.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/fragmentation/break-before.html"
     },
     {
       "name": "Break inside",
@@ -5079,7 +6281,11 @@
         "Multicol",
         "Fragmentation"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/break-inside.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/fragmentation/break-inside.html"
     },
     {
       "name": "Column count",
@@ -5096,7 +6302,11 @@
         "Multicol",
         "Basics"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/column-count.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/basics/column-count.html"
     },
     {
       "name": "Column count width",

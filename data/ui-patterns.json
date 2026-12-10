@@ -11,7 +11,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/accordion.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/accordion"
     },
     {
       "name": "Alert Dialog",
@@ -22,7 +26,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/alert-dialog.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/alert-dialog"
     },
     {
       "name": "Autocomplete",
@@ -33,7 +41,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/autocomplete.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/autocomplete"
     },
     {
       "name": "Avatar",
@@ -44,7 +56,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/avatar.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/avatar"
     },
     {
       "name": "Button",
@@ -55,7 +71,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/button.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/button"
     },
     {
       "name": "Checkbox",
@@ -66,7 +86,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/checkbox.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/checkbox"
     },
     {
       "name": "Checkbox Group",
@@ -77,7 +101,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/checkbox-group.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/checkbox-group"
     },
     {
       "name": "Collapsible",
@@ -88,7 +116,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/collapsible.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/collapsible"
     },
     {
       "name": "Combobox",
@@ -99,7 +131,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/combobox.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/combobox"
     },
     {
       "name": "Context Menu",
@@ -110,7 +146,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/context-menu.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/context-menu"
     },
     {
       "name": "Dialog",
@@ -121,7 +161,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/dialog.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/dialog"
     },
     {
       "name": "Drawer",
@@ -132,7 +176,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/drawer.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/drawer"
     },
     {
       "name": "Field",
@@ -143,7 +191,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/field.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/field"
     },
     {
       "name": "Fieldset",
@@ -154,7 +206,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/fieldset.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/fieldset"
     },
     {
       "name": "Form",
@@ -165,7 +221,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/form.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/form"
     },
     {
       "name": "Input",
@@ -176,7 +236,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/input.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/input"
     },
     {
       "name": "Menu",
@@ -187,7 +251,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/menu.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/menu"
     },
     {
       "name": "Menubar",
@@ -198,7 +266,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/menubar.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/menubar"
     },
     {
       "name": "Meter",
@@ -209,7 +281,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/meter.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/meter"
     },
     {
       "name": "Navigation Menu",
@@ -220,7 +296,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/navigation-menu.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/navigation-menu"
     },
     {
       "name": "Number Field",
@@ -231,7 +311,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/number-field.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/number-field"
     },
     {
       "name": "OTP Field",
@@ -242,7 +326,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/otp-field.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/otp-field"
     },
     {
       "name": "Popover",
@@ -253,7 +341,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/popover.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/popover"
     },
     {
       "name": "Preview Card",
@@ -264,7 +356,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/preview-card.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/preview-card"
     },
     {
       "name": "Progress",
@@ -275,7 +371,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/progress.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/progress"
     },
     {
       "name": "Radio Group",
@@ -286,7 +386,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/radio-group.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/radio-group"
     },
     {
       "name": "Scroll Area",
@@ -297,7 +401,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/scroll-area.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/scroll-area"
     },
     {
       "name": "Select",
@@ -308,7 +416,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/select.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/select"
     },
     {
       "name": "Separator",
@@ -319,7 +431,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/separator.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/separator"
     },
     {
       "name": "Slider",
@@ -330,7 +446,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/slider.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/slider"
     },
     {
       "name": "Switch",
@@ -341,7 +461,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/switch.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/switch"
     },
     {
       "name": "Tabs",
@@ -352,7 +476,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/tabs.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/tabs"
     },
     {
       "name": "Toast",
@@ -363,7 +491,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/toast.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/toast"
     },
     {
       "name": "Toggle",
@@ -374,7 +506,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/toggle.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/toggle"
     },
     {
       "name": "Toggle Group",
@@ -385,7 +521,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/toggle-group.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/toggle-group"
     },
     {
       "name": "Toolbar",
@@ -396,7 +536,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/toolbar.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/toolbar"
     },
     {
       "name": "Tooltip",
@@ -407,7 +551,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/tooltip.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://base-ui.com/react/components/tooltip"
     },
     {
       "name": "Accordion",
@@ -418,7 +566,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/accordion-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/accordion/"
     },
     {
       "name": "Back link",
@@ -429,7 +581,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/back-link.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/back-link/"
     },
     {
       "name": "Breadcrumbs",
@@ -440,7 +596,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/breadcrumbs.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/breadcrumbs/"
     },
     {
       "name": "Button",
@@ -451,7 +611,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/button-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/button/"
     },
     {
       "name": "Character count",
@@ -462,7 +626,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/character-count.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/character-count/"
     },
     {
       "name": "Checkboxes",
@@ -473,7 +641,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/checkboxes.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/checkboxes/"
     },
     {
       "name": "Cookie banner",
@@ -484,7 +656,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/cookie-banner.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/cookie-banner/"
     },
     {
       "name": "Date input",
@@ -495,7 +671,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/date-input.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/date-input/"
     },
     {
       "name": "Details",
@@ -506,7 +686,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/details.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/details/"
     },
     {
       "name": "Error message",
@@ -517,7 +701,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/error-message.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/error-message/"
     },
     {
       "name": "Error summary",
@@ -528,7 +716,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/error-summary.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/error-summary/"
     },
     {
       "name": "Exit this page",
@@ -539,7 +731,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/exit-this-page.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/exit-this-page/"
     },
     {
       "name": "Feedback",
@@ -550,7 +746,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/feedback.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/feedback/"
     },
     {
       "name": "Fieldset",
@@ -561,7 +761,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/fieldset-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/fieldset/"
     },
     {
       "name": "File upload",
@@ -572,7 +776,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/file-upload.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/file-upload/"
     },
     {
       "name": "Generic header",
@@ -583,7 +791,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/generic-header.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/generic-header/"
     },
     {
       "name": "GOV.UK footer",
@@ -594,7 +806,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/gov-uk-footer.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/footer/"
     },
     {
       "name": "GOV.UK header",
@@ -605,7 +821,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/gov-uk-header.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/header/"
     },
     {
       "name": "Inset text",
@@ -616,7 +836,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/inset-text.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/inset-text/"
     },
     {
       "name": "Language navigation",
@@ -627,7 +851,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/language-navigation.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/language-navigation/"
     },
     {
       "name": "Notification banner",
@@ -638,7 +866,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/notification-banner.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/notification-banner/"
     },
     {
       "name": "Pagination",
@@ -649,7 +881,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/pagination.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/pagination/"
     },
     {
       "name": "Panel",
@@ -660,7 +896,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/panel.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/panel/"
     },
     {
       "name": "Password input",
@@ -671,7 +911,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/password-input.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/password-input/"
     },
     {
       "name": "Phase banner",
@@ -682,7 +926,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/phase-banner.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/phase-banner/"
     },
     {
       "name": "Radios",
@@ -693,7 +941,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/radios.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/radios/"
     },
     {
       "name": "Select",
@@ -704,7 +956,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/select-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/select/"
     },
     {
       "name": "Service navigation",
@@ -715,7 +971,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/service-navigation.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/service-navigation/"
     },
     {
       "name": "Skip link",
@@ -726,7 +986,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/skip-link.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/skip-link/"
     },
     {
       "name": "Summary list",
@@ -737,7 +1001,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/summary-list.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/summary-list/"
     },
     {
       "name": "Table",
@@ -748,7 +1016,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/table.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/table/"
     },
     {
       "name": "Tabs",
@@ -759,7 +1031,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/tabs-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/tabs/"
     },
     {
       "name": "Tag",
@@ -770,7 +1046,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/tag.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/tag/"
     },
     {
       "name": "Task list",
@@ -781,7 +1061,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/task-list.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/task-list/"
     },
     {
       "name": "Text input",
@@ -792,7 +1076,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/text-input.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/text-input/"
     },
     {
       "name": "Textarea",
@@ -803,7 +1091,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/textarea.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/textarea/"
     },
     {
       "name": "Warning text",
@@ -814,7 +1106,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/warning-text.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/components/warning-text/"
     },
     {
       "name": "Addresses",
@@ -825,7 +1121,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/addresses.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/addresses/"
     },
     {
       "name": "Bank details",
@@ -836,7 +1136,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/bank-details.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/bank-details/"
     },
     {
       "name": "Check a service is suitable",
@@ -847,7 +1151,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/check-a-service-is-suitable.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/check-a-service-is-suitable/"
     },
     {
       "name": "Check answers",
@@ -858,7 +1166,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/check-answers.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/check-answers/"
     },
     {
       "name": "Complete multiple tasks",
@@ -869,7 +1181,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/complete-multiple-tasks.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/complete-multiple-tasks/"
     },
     {
       "name": "Confirm a phone number",
@@ -880,7 +1196,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/confirm-a-phone-number.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/confirm-a-phone-number/"
     },
     {
       "name": "Confirm an email address",
@@ -891,7 +1211,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/confirm-an-email-address.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/confirm-an-email-address/"
     },
     {
       "name": "Confirmation pages",
@@ -902,7 +1226,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/confirmation-pages.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/confirmation-pages/"
     },
     {
       "name": "Contact a department or service team",
@@ -913,7 +1241,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/contact-a-department-or-service-team.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/contact-a-department-or-service-team/"
     },
     {
       "name": "Cookies page",
@@ -924,7 +1256,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/cookies-page.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/cookies-page/"
     },
     {
       "name": "Create a username",
@@ -935,7 +1271,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/create-a-username.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/create-a-username/"
     },
     {
       "name": "Create accounts",
@@ -946,7 +1286,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/create-accounts.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/create-accounts/"
     },
     {
       "name": "Dates",
@@ -957,7 +1301,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/dates.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/dates/"
     },
     {
       "name": "Email addresses",
@@ -968,7 +1316,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/email-addresses.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/email-addresses/"
     },
     {
       "name": "Equality information",
@@ -979,7 +1331,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/equality-information.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/equality-information/"
     },
     {
       "name": "Exit a page quickly",
@@ -990,7 +1346,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/exit-a-page-quickly.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/exit-a-page-quickly/"
     },
     {
       "name": "Interruption pages",
@@ -1001,7 +1361,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/interruption-pages.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/interruption-pages/"
     },
     {
       "name": "Names",
@@ -1012,7 +1376,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/names.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/names/"
     },
     {
       "name": "National Insurance numbers",
@@ -1023,7 +1391,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/national-insurance-numbers.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/national-insurance-numbers/"
     },
     {
       "name": "Navigate a service",
@@ -1034,7 +1406,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/navigate-a-service.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/navigate-a-service/"
     },
     {
       "name": "Page not found pages",
@@ -1045,7 +1421,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/page-not-found-pages.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/page-not-found-pages/"
     },
     {
       "name": "Passwords",
@@ -1056,7 +1436,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/passwords.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/passwords/"
     },
     {
       "name": "Payment card details",
@@ -1067,7 +1451,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/payment-card-details.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/payment-card-details/"
     },
     {
       "name": "Phone numbers",
@@ -1078,7 +1466,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/phone-numbers.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/phone-numbers/"
     },
     {
       "name": "Question pages",
@@ -1089,7 +1481,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/question-pages.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/question-pages/"
     },
     {
       "name": "Recover from validation errors",
@@ -1100,7 +1496,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/recover-from-validation-errors.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/validation/"
     },
     {
       "name": "Service unavailable pages",
@@ -1111,7 +1511,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/service-unavailable-pages.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/service-unavailable-pages/"
     },
     {
       "name": "Start using a service",
@@ -1122,7 +1526,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/start-using-a-service.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/start-using-a-service/"
     },
     {
       "name": "Step by step navigation",
@@ -1133,7 +1541,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/step-by-step-navigation.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/step-by-step-navigation/"
     },
     {
       "name": "There is a problem with the service pages",
@@ -1144,7 +1556,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/there-is-a-problem-with-the-service-pages.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://design-system.service.gov.uk/patterns/problem-with-the-service-pages/"
     },
     {
       "name": "ActionBar",
@@ -1155,7 +1571,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/actionbar.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/action-bar/"
     },
     {
       "name": "ActionList",
@@ -1166,7 +1586,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/actionlist.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/action-list/"
     },
     {
       "name": "ActionMenu",
@@ -1177,7 +1601,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/actionmenu.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/action-menu/"
     },
     {
       "name": "AnchoredOverlay",
@@ -1188,7 +1616,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/anchoredoverlay.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/anchored-overlay/"
     },
     {
       "name": "Autocomplete",
@@ -1199,7 +1631,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/autocomplete-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/autocomplete/"
     },
     {
       "name": "Avatar",
@@ -1210,7 +1646,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/avatar-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/avatar/"
     },
     {
       "name": "AvatarStack",
@@ -1221,7 +1661,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/avatarstack.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/avatar-stack/"
     },
     {
       "name": "Banner",
@@ -1232,7 +1676,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/banner.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/banner/"
     },
     {
       "name": "Blankslate",
@@ -1243,7 +1691,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/blankslate.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/blankslate/"
     },
     {
       "name": "BranchName",
@@ -1254,7 +1706,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/branchname.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/branch-name/"
     },
     {
       "name": "Breadcrumbs",
@@ -1265,7 +1721,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/breadcrumbs-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/breadcrumbs/"
     },
     {
       "name": "Button",
@@ -1276,7 +1736,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/button-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/button/"
     },
     {
       "name": "ButtonGroup",
@@ -1287,7 +1751,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/buttongroup.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/button-group/"
     },
     {
       "name": "Card",
@@ -1298,7 +1766,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/card.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/card/"
     },
     {
       "name": "Checkbox",
@@ -1309,7 +1781,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/checkbox-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/checkbox/"
     },
     {
       "name": "CheckboxGroup",
@@ -1320,7 +1796,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/checkboxgroup.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/checkbox-group/"
     },
     {
       "name": "CircleBadge",
@@ -1331,7 +1811,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/circlebadge.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/circle-badge/"
     },
     {
       "name": "ConfirmationDialog",
@@ -1342,7 +1826,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/confirmationdialog.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/confirmation-dialog/"
     },
     {
       "name": "CounterLabel",
@@ -1353,7 +1841,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/counterlabel.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/counter-label/"
     },
     {
       "name": "DataTable",
@@ -1364,7 +1856,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/datatable.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/data-table/"
     },
     {
       "name": "Details",
@@ -1375,7 +1871,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/details-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/details/"
     },
     {
       "name": "Dialog",
@@ -1386,7 +1886,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/dialog-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/dialog/"
     },
     {
       "name": "FormControl",
@@ -1397,7 +1901,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/formcontrol.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/form-control/"
     },
     {
       "name": "Heading",
@@ -1408,7 +1916,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/heading.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/heading/"
     },
     {
       "name": "IconButton",
@@ -1419,7 +1931,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/iconbutton.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/icon-button/"
     },
     {
       "name": "InlineMessage",
@@ -1430,7 +1946,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/inlinemessage.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/inline-message/"
     },
     {
       "name": "KeybindingHint",
@@ -1441,7 +1961,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/keybindinghint.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/keybinding-hint/"
     },
     {
       "name": "Label",
@@ -1452,7 +1976,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/label.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/label/"
     },
     {
       "name": "LabelGroup",
@@ -1463,7 +1991,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/labelgroup.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/label-group/"
     },
     {
       "name": "Link",
@@ -1474,7 +2006,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/link.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/link/"
     },
     {
       "name": "NavList",
@@ -1485,7 +2021,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/navlist.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/nav-list/"
     },
     {
       "name": "Overlay",
@@ -1496,7 +2036,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/overlay.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/overlay/"
     },
     {
       "name": "PageHeader",
@@ -1507,7 +2051,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/pageheader.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/page-header/"
     },
     {
       "name": "PageLayout",
@@ -1518,7 +2066,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/pagelayout.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/page-layout/"
     },
     {
       "name": "Pagination",
@@ -1529,7 +2081,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/pagination-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/pagination/"
     },
     {
       "name": "Popover",
@@ -1540,7 +2096,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/popover-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/popover/"
     },
     {
       "name": "ProgressBar",
@@ -1551,7 +2111,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/progressbar.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/progress-bar/"
     },
     {
       "name": "Radio",
@@ -1562,7 +2126,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/radio.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/radio/"
     },
     {
       "name": "RadioGroup",
@@ -1573,7 +2141,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/radiogroup.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/radio-group/"
     },
     {
       "name": "RelativeTime",
@@ -1584,7 +2156,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/relativetime.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/relative-time/"
     },
     {
       "name": "SegmentedControl",
@@ -1595,7 +2171,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/segmentedcontrol.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/segmented-control/"
     },
     {
       "name": "Select",
@@ -1606,7 +2186,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/select-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/select/"
     },
     {
       "name": "SelectPanel",
@@ -1617,7 +2201,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/selectpanel.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/select-panel/"
     },
     {
       "name": "SkeletonAvatar",
@@ -1628,7 +2216,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/skeletonavatar.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/skeleton-avatar/"
     },
     {
       "name": "SkeletonBox",
@@ -1639,7 +2231,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/skeletonbox.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/skeleton-box/"
     },
     {
       "name": "SkeletonText",
@@ -1650,7 +2246,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/skeletontext.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/skeleton-text/"
     },
     {
       "name": "Spinner",
@@ -1661,7 +2261,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/spinner.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/spinner/"
     },
     {
       "name": "SplitPageLayout",
@@ -1672,7 +2276,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/splitpagelayout.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/split-page-layout/"
     },
     {
       "name": "Stack",
@@ -1683,7 +2291,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/stack.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/stack/"
     },
     {
       "name": "StateLabel",
@@ -1694,7 +2306,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/statelabel.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/state-label/"
     },
     {
       "name": "Text",
@@ -1705,7 +2321,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/text.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/text/"
     },
     {
       "name": "Textarea",
@@ -1716,7 +2336,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/textarea-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/textarea/"
     },
     {
       "name": "TextInput",
@@ -1727,7 +2351,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/textinput.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/text-input/"
     },
     {
       "name": "TextInputWithTokens",
@@ -1738,7 +2366,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/textinputwithtokens.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/text-input-with-tokens/"
     },
     {
       "name": "Timeline",
@@ -1749,7 +2381,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/timeline.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/timeline/"
     },
     {
       "name": "ToggleSwitch",
@@ -1760,7 +2396,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/toggleswitch.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/toggle-switch/"
     },
     {
       "name": "Token",
@@ -1771,7 +2411,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/token.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/token/"
     },
     {
       "name": "Tooltip",
@@ -1782,7 +2426,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/tooltip-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/tooltip/"
     },
     {
       "name": "TreeView",
@@ -1793,7 +2441,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/treeview.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/tree-view/"
     },
     {
       "name": "Truncate",
@@ -1804,7 +2456,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/truncate.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/truncate/"
     },
     {
       "name": "UnderlineNav",
@@ -1815,7 +2471,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/underlinenav.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/underline-nav/"
     },
     {
       "name": "UnderlinePanels",
@@ -1826,7 +2486,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/underlinepanels.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/components/underline-panels/"
     },
     {
       "name": "Copy",
@@ -1837,7 +2501,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/copy.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/scenario-patterns/copy/"
     },
     {
       "name": "Create",
@@ -1848,7 +2516,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/create.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/scenario-patterns/create/"
     },
     {
       "name": "Customize",
@@ -1859,7 +2531,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/customize.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/scenario-patterns/customize/"
     },
     {
       "name": "Delegate",
@@ -1870,7 +2546,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/delegate.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/scenario-patterns/delegate/"
     },
     {
       "name": "Delete",
@@ -1881,7 +2561,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/delete.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/scenario-patterns/delete/"
     },
     {
       "name": "Edit",
@@ -1892,7 +2576,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/edit.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/scenario-patterns/edit/"
     },
     {
       "name": "Filter",
@@ -1903,7 +2591,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/filter.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/scenario-patterns/filter/"
     },
     {
       "name": "Search",
@@ -1914,7 +2606,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/search.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/scenario-patterns/search/"
     },
     {
       "name": "View",
@@ -1925,7 +2621,11 @@
       "kind": "task-pattern",
       "category": "Task pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/view.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/scenario-patterns/view/"
     },
     {
       "name": "Data visualization",
@@ -1936,7 +2636,11 @@
       "kind": "ui-pattern",
       "category": "UI pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/data-visualization.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/ui-patterns/data-visualization/"
     },
     {
       "name": "Degraded experiences",
@@ -1947,7 +2651,11 @@
       "kind": "ui-pattern",
       "category": "UI pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/degraded-experiences.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/ui-patterns/degraded-experiences/"
     },
     {
       "name": "Empty states",
@@ -1958,7 +2666,11 @@
       "kind": "ui-pattern",
       "category": "UI pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/empty-states.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/ui-patterns/empty-states/"
     },
     {
       "name": "Feature onboarding",
@@ -1969,7 +2681,11 @@
       "kind": "ui-pattern",
       "category": "UI pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/feature-onboarding.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/ui-patterns/feature-onboarding/"
     },
     {
       "name": "Forms",
@@ -1980,7 +2696,11 @@
       "kind": "ui-pattern",
       "category": "UI pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/forms.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/ui-patterns/forms/"
     },
     {
       "name": "Loading",
@@ -1991,7 +2711,11 @@
       "kind": "ui-pattern",
       "category": "UI pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/loading.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/ui-patterns/loading/"
     },
     {
       "name": "Navigation",
@@ -2002,7 +2726,11 @@
       "kind": "ui-pattern",
       "category": "UI pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/navigation.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/ui-patterns/navigation/"
     },
     {
       "name": "Notification messaging",
@@ -2013,7 +2741,11 @@
       "kind": "ui-pattern",
       "category": "UI pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/notification-messaging.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/ui-patterns/notification-messaging/"
     },
     {
       "name": "Progressive disclosure",
@@ -2024,7 +2756,11 @@
       "kind": "ui-pattern",
       "category": "UI pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/progressive-disclosure.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/ui-patterns/progressive-disclosure/"
     },
     {
       "name": "Saving",
@@ -2035,7 +2771,11 @@
       "kind": "ui-pattern",
       "category": "UI pattern",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/saving.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://primer.style/product/ui-patterns/saving/"
     },
     {
       "name": "Accordion",
@@ -2046,7 +2786,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/accordion-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/accordion"
     },
     {
       "name": "Alert Dialog",
@@ -2057,7 +2801,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/alert-dialog-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/alert-dialog"
     },
     {
       "name": "Aspect Ratio",
@@ -2068,7 +2816,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/aspect-ratio.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/aspect-ratio"
     },
     {
       "name": "Avatar",
@@ -2079,7 +2831,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/avatar-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/avatar"
     },
     {
       "name": "Checkbox",
@@ -2090,7 +2846,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/checkbox-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/checkbox"
     },
     {
       "name": "Collapsible",
@@ -2101,7 +2861,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/collapsible-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/collapsible"
     },
     {
       "name": "Context Menu",
@@ -2112,7 +2876,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/context-menu-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/context-menu"
     },
     {
       "name": "Dialog",
@@ -2123,7 +2891,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/dialog-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/dialog"
     },
     {
       "name": "Dropdown Menu",
@@ -2134,7 +2906,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/dropdown-menu.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/dropdown-menu"
     },
     {
       "name": "Form",
@@ -2147,7 +2923,11 @@
       "tags": [
         "preview"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/form-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/form"
     },
     {
       "name": "Hover Card",
@@ -2158,7 +2938,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/hover-card.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/hover-card"
     },
     {
       "name": "Label",
@@ -2169,7 +2953,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/label-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/label"
     },
     {
       "name": "Menubar",
@@ -2180,7 +2968,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/menubar-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/menubar"
     },
     {
       "name": "Navigation Menu",
@@ -2191,7 +2983,11 @@
       "kind": "component-guide",
       "category": "Component guide",
       "tags": [],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/navigation-menu-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/navigation-menu"
     },
     {
       "name": "One-Time Password Field",
@@ -2204,7 +3000,11 @@
       "tags": [
         "preview"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/one-time-password-field.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/one-time-password-field"
     },
     {
       "name": "Password Toggle Field",
@@ -2217,7 +3017,11 @@
       "tags": [
         "preview"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/ui-patterns/password-toggle-field.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.radix-ui.com/primitives/docs/components/password-toggle-field"
     },
     {
       "name": "Popover",

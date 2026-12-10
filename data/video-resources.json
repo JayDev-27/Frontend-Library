@@ -62,7 +62,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 66
+      "upstreamLine": 66,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-svg-sine-waves-144415fa.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.sinwaver.com/"
     },
     {
       "id": "traversy-ui-graphics-ui-design-daily-bf4e5581",
@@ -83,7 +87,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 67
+      "upstreamLine": 67,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-ui-design-daily-bf4e5581.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://uidesigndaily.com/"
     },
     {
       "id": "traversy-ui-graphics-100-daily-ui-4134947d",
@@ -104,7 +112,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 68
+      "upstreamLine": 68,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-100-daily-ui-4134947d.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://100dailyui.webflow.io/"
     },
     {
       "id": "traversy-ui-graphics-sketch-app-sources-e1a4a342",
@@ -125,7 +137,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 69
+      "upstreamLine": 69,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-sketch-app-sources-e1a4a342.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.sketchappsources.com/"
     },
     {
       "id": "traversy-ui-graphics-humaaans-edb71630",
@@ -146,7 +162,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 70
+      "upstreamLine": 70,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-humaaans-edb71630.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.humaaans.com/"
     },
     {
       "id": "traversy-ui-graphics-paaatterns-11799b67",
@@ -167,7 +187,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 71
+      "upstreamLine": 71,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-paaatterns-11799b67.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://products.ls.graphics/paaatterns/"
     },
     {
       "id": "traversy-ui-graphics-drawkit-io-c3299e08",
@@ -188,7 +212,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 72
+      "upstreamLine": 72,
+      "previewStatus": "render-failed"
     },
     {
       "id": "traversy-ui-graphics-absurd-design-bcc9c972",
@@ -209,7 +234,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 73
+      "upstreamLine": 73,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-ui-graphics-undraw-co-5916b662",
@@ -230,7 +256,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 74
+      "upstreamLine": 74,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-ui-graphics-manypixels-co-a4212464",
@@ -251,7 +278,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 75
+      "upstreamLine": 75,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-manypixels-co-a4212464.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.manypixels.co/gallery/"
     },
     {
       "id": "traversy-ui-graphics-open-peeps-7dec9bcd",
@@ -272,7 +303,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 76
+      "upstreamLine": 76,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-open-peeps-7dec9bcd.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.openpeeps.com/"
     },
     {
       "id": "traversy-ui-graphics-invisionapp-aabd246c",
@@ -293,7 +328,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 77
+      "upstreamLine": 77,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-invisionapp-aabd246c.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.invisionapp.com/inside-design/design-resources/"
     },
     {
       "id": "traversy-ui-graphics-open-doodles-b92e2f63",
@@ -314,7 +353,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 78
+      "upstreamLine": 78,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-open-doodles-b92e2f63.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.opendoodles.com/"
     },
     {
       "id": "traversy-ui-graphics-avataaars-58c0d6f3",
@@ -335,7 +378,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 79
+      "upstreamLine": 79,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-avataaars-58c0d6f3.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://avataaars.com/"
     },
     {
       "id": "traversy-ui-graphics-blush-9b6ca544",
@@ -356,7 +403,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 80
+      "upstreamLine": 80,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-blush-9b6ca544.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://blush.design/"
     },
     {
       "id": "traversy-ui-graphics-hero-patterns-39c0caf5",
@@ -379,7 +430,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 81
+      "upstreamLine": 81,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-hero-patterns-39c0caf5.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "http://www.heropatterns.com/"
     },
     {
       "id": "traversy-ui-graphics-beaubus-patterns-32a606bf",
@@ -402,7 +457,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 82
+      "upstreamLine": 82,
+      "previewStatus": "render-failed"
     },
     {
       "id": "traversy-ui-graphics-ira-design-afc6163f",
@@ -423,7 +479,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 83
+      "upstreamLine": 83,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-ui-graphics-transparent-textures-3361d717",
@@ -446,7 +503,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 84
+      "upstreamLine": 84,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-transparent-textures-3361d717.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.transparenttextures.com/"
     },
     {
       "id": "traversy-ui-graphics-icons8-com-illustrations-3b5eef82",
@@ -467,7 +528,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 85
+      "upstreamLine": 85,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-icons8-com-illustrations-3b5eef82.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://icons8.com/illustrations"
     },
     {
       "id": "traversy-ui-graphics-patternico-e9962a7b",
@@ -488,7 +553,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 86
+      "upstreamLine": 86,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-patternico-e9962a7b.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://patternico.com"
     },
     {
       "id": "traversy-ui-graphics-pixeltrue-illustrations-567fe1aa",
@@ -509,7 +578,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 87
+      "upstreamLine": 87,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-pixeltrue-illustrations-567fe1aa.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.pixeltrue.com/illustrations"
     },
     {
       "id": "traversy-ui-graphics-abstract-user-avatar-api-4a193985",
@@ -530,7 +603,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 88
+      "upstreamLine": 88,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-ui-graphics-sketchvalley-27ebed46",
@@ -553,7 +627,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 89
+      "upstreamLine": 89,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-sketchvalley-27ebed46.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://sketchvalley.com/"
     },
     {
       "id": "traversy-ui-graphics-patternpad-e80e1404",
@@ -574,7 +652,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 90
+      "upstreamLine": 90,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-patternpad-e80e1404.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://patternpad.com/"
     },
     {
       "id": "traversy-ui-graphics-dimensions-bbed119f",
@@ -595,7 +677,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 91
+      "upstreamLine": 91,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-dimensions-bbed119f.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.dimensions.com/"
     },
     {
       "id": "traversy-ui-graphics-freebiesbug-0701e16e",
@@ -616,7 +702,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 92
+      "upstreamLine": 92,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-freebiesbug-0701e16e.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://freebiesbug.com/"
     },
     {
       "id": "traversy-ui-graphics-flexiple-68959a49",
@@ -637,7 +727,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 93
+      "upstreamLine": 93,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-flexiple-68959a49.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://2.flexiple.com/scale/all-illustrations"
     },
     {
       "id": "traversy-ui-graphics-cool-text-604a2497",
@@ -658,7 +752,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 94
+      "upstreamLine": 94,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-cool-text-604a2497.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://cooltext.com/"
     },
     {
       "id": "traversy-ui-graphics-illustration-kit-62a7c52d",
@@ -679,7 +777,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 95
+      "upstreamLine": 95,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-illustration-kit-62a7c52d.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://illustrationkit.com/"
     },
     {
       "id": "traversy-ui-graphics-doodad-pattern-generator-7d8089ab",
@@ -700,7 +802,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 96
+      "upstreamLine": 96,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-doodad-pattern-generator-7d8089ab.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://doodad.dev/pattern-generator/"
     },
     {
       "id": "traversy-ui-graphics-pattern-monster-ea3f8da7",
@@ -722,7 +828,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 97
+      "upstreamLine": 97,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-pattern-monster-ea3f8da7.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://pattern.monster/"
     },
     {
       "id": "traversy-ui-graphics-exemplar-638e45ad",
@@ -743,7 +853,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 98
+      "upstreamLine": 98,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-ui-graphics-uibundle-1329c7a5",
@@ -765,7 +876,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 99
+      "upstreamLine": 99,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-uibundle-1329c7a5.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://uibundle.com"
     },
     {
       "id": "traversy-ui-graphics-openby-design-684fb804",
@@ -786,7 +901,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 100
+      "upstreamLine": 100,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-openby-design-684fb804.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "http://openby.design/"
     },
     {
       "id": "traversy-ui-graphics-design-stripe-e1fe63cd",
@@ -807,7 +926,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 101
+      "upstreamLine": 101,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-design-stripe-e1fe63cd.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://designstripe.com/catalog"
     },
     {
       "id": "traversy-ui-graphics-hola-svg-c02ba451",
@@ -829,7 +952,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 102
+      "upstreamLine": 102,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-hola-svg-c02ba451.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://holasvg.com/"
     },
     {
       "id": "traversy-ui-graphics-symu-co-9f9c7022",
@@ -850,7 +977,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 103
+      "upstreamLine": 103,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-symu-co-9f9c7022.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://symu.co/freebies/templates-4/"
     },
     {
       "id": "traversy-ui-graphics-mesh-gradient-20cace2c",
@@ -871,7 +1002,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 104
+      "upstreamLine": 104,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-mesh-gradient-20cace2c.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://meshgradient.in/"
     },
     {
       "id": "traversy-ui-graphics-css-shadow-gradients-be3ae5e8",
@@ -892,7 +1027,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 105
+      "upstreamLine": 105,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-css-shadow-gradients-be3ae5e8.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://alvarotrigo.com/shadow-gradients/"
     },
     {
       "id": "traversy-ui-graphics-creatica-2a4c14a4",
@@ -914,7 +1053,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 106
+      "upstreamLine": 106,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-creatica-2a4c14a4.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://creatica.app/backgrounds"
     },
     {
       "id": "traversy-ui-graphics-boring-avatars-59f89c51",
@@ -936,7 +1079,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 107
+      "upstreamLine": 107,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-boring-avatars-59f89c51.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://boringavatars.com/"
     },
     {
       "id": "traversy-ui-graphics-html-to-design-4efa58d3",
@@ -957,7 +1104,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 108
+      "upstreamLine": 108,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-ui-graphics-fffuel-af0e26d4",
@@ -981,7 +1129,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 109
+      "upstreamLine": 109,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-fffuel-af0e26d4.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.fffuel.co"
     },
     {
       "id": "traversy-ui-graphics-mesher-18b25798",
@@ -1002,7 +1154,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 110
+      "upstreamLine": 110,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-mesher-18b25798.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://csshero.org/mesher"
     },
     {
       "id": "traversy-ui-graphics-square-face-avatar-generator-79e51479",
@@ -1023,7 +1179,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 111
+      "upstreamLine": 111,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-ui-graphics-toolsnippet-83dd16d5",
@@ -1045,7 +1202,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 112
+      "upstreamLine": 112,
+      "preview": "captures/previews/media-resources/traversy-ui-graphics-toolsnippet-83dd16d5.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.toolsnippet.com/category/design-generators"
     },
     {
       "id": "traversy-stock-photos-pexels-170b15d1",
@@ -1066,7 +1227,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 440
+      "upstreamLine": 440,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-stock-photos-unsplash-697106dd",
@@ -1087,7 +1249,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 441
+      "upstreamLine": 441,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-stock-photos-pixabay-3496e41c",
@@ -1109,7 +1272,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 442
+      "upstreamLine": 442,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-stock-photos-magdeleine-21f26e9f",
@@ -1130,7 +1294,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 443
+      "upstreamLine": 443,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-magdeleine-21f26e9f.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://magdeleine.co/"
     },
     {
       "id": "traversy-stock-photos-picspree-c1f1d036",
@@ -1151,7 +1319,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 444
+      "upstreamLine": 444,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-picspree-c1f1d036.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://picspree.com"
     },
     {
       "id": "traversy-stock-photos-burst-23010dca",
@@ -1172,7 +1344,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 445
+      "upstreamLine": 445,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-stock-photos-gratisography-68b55854",
@@ -1193,7 +1366,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 446
+      "upstreamLine": 446,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-gratisography-68b55854.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://gratisography.com/"
     },
     {
       "id": "traversy-stock-photos-life-of-pix-db29e2c8",
@@ -1214,7 +1391,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 447
+      "upstreamLine": 447,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-stock-photos-stock-snap-4aa46080",
@@ -1235,7 +1413,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 448
+      "upstreamLine": 448,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-stock-photos-morguefile-04e76a65",
@@ -1256,7 +1435,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 449
+      "upstreamLine": 449,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-morguefile-04e76a65.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://morguefile.com/"
     },
     {
       "id": "traversy-stock-photos-kaboom-pics-4144ef87",
@@ -1277,7 +1460,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 450
+      "upstreamLine": 450,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-stock-photos-fine-art-free-11512b40",
@@ -1298,7 +1482,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 451
+      "upstreamLine": 451,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-stock-photos-new-old-stock-b84efad1",
@@ -1319,7 +1504,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 452
+      "upstreamLine": 452,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-stock-photos-pic-jumbo-75d083b2",
@@ -1340,7 +1526,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 453
+      "upstreamLine": 453,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-pic-jumbo-75d083b2.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://picjumbo.com/"
     },
     {
       "id": "traversy-stock-photos-public-domain-pictures-536b2992",
@@ -1361,7 +1551,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 454
+      "upstreamLine": 454,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-stock-photos-find-a-photo-acdec529",
@@ -1382,7 +1573,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 455
+      "upstreamLine": 455,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-find-a-photo-acdec529.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.chamberofcommerce.org/findaphoto/"
     },
     {
       "id": "traversy-stock-photos-stockvault-4345b22b",
@@ -1403,7 +1598,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 456
+      "upstreamLine": 456,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-stockvault-4345b22b.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "http://www.stockvault.net/"
     },
     {
       "id": "traversy-stock-photos-placeholder-cb7fe16f",
@@ -1424,7 +1623,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 457
+      "upstreamLine": 457,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-placeholder-cb7fe16f.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://placeholder.com/"
     },
     {
       "id": "traversy-stock-photos-realistic-shots-f3a52c0b",
@@ -1445,7 +1648,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 458
+      "upstreamLine": 458,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-realistic-shots-f3a52c0b.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://realisticshots.com/"
     },
     {
       "id": "traversy-stock-photos-negative-space-d4413c7d",
@@ -1466,7 +1673,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 459
+      "upstreamLine": 459,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-negative-space-d4413c7d.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://negativespace.co/"
     },
     {
       "id": "traversy-stock-photos-skitterphoto-a220a6ea",
@@ -1487,7 +1698,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 460
+      "upstreamLine": 460,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-skitterphoto-a220a6ea.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://skitterphoto.com/"
     },
     {
       "id": "traversy-stock-photos-picography-ed073e9b",
@@ -1508,7 +1723,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 461
+      "upstreamLine": 461,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-picography-ed073e9b.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://picography.co/"
     },
     {
       "id": "traversy-stock-photos-wunder-stock-5ae55e2b",
@@ -1529,7 +1748,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 462
+      "upstreamLine": 462,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-wunder-stock-5ae55e2b.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://wunderstock.com/"
     },
     {
       "id": "traversy-stock-photos-pxhere-aa07ee01",
@@ -1550,7 +1773,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 463
+      "upstreamLine": 463,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-stock-photos-piqsels-f05487a1",
@@ -1571,7 +1795,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 464
+      "upstreamLine": 464,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-piqsels-f05487a1.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://piqsels.com/"
     },
     {
       "id": "traversy-stock-photos-foodiesfeed-7b88ad06",
@@ -1592,7 +1820,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 465
+      "upstreamLine": 465,
+      "previewStatus": "blank-render"
     },
     {
       "id": "traversy-stock-photos-nappy-4eb50f2d",
@@ -1613,7 +1842,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 466
+      "upstreamLine": 466,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-nappy-4eb50f2d.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.nappy.co/"
     },
     {
       "id": "traversy-stock-photos-generated-photos-b27fe59f",
@@ -1635,7 +1868,8 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 467
+      "upstreamLine": 467,
+      "previewStatus": "robots-disallowed"
     },
     {
       "id": "traversy-stock-photos-reshot-4a6fdaa6",
@@ -1656,7 +1890,11 @@
       "evidence": "upstream-link-index",
       "upstreamCommit": "035bac33121d13f51983c2997ba7369abdce082c",
       "upstreamPath": "readme.md",
-      "upstreamLine": 468
+      "upstreamLine": 468,
+      "preview": "captures/previews/media-resources/traversy-stock-photos-reshot-4a6fdaa6.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://www.reshot.com/"
     },
     {
       "id": "traversy-stock-photos-free-images-f56dffba",
