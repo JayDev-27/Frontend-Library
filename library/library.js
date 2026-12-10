@@ -190,6 +190,30 @@ function visual(item, { large = false } = {}) {
     return v;
   }
   if (c === 'mdn-compat' || c === 'webdx-baseline') return supportVisual(item, v);
+  if (c === 'design-md' && item.colors?.length) {
+    // the analysis's own palette: canvas as background, primary as accent, swatches along the bottom
+    const cs = item.colors.map((x) => x.hex).filter((h) => HEX.test(h));
+    const byName = (n) => item.colors.find((x) => (x.name || '').toLowerCase().includes(n))?.hex;
+    const bg = [byName('canvas'), byName('background'), byName('surface')].find((h) => h && HEX.test(h)) || pair(item.colors)[0];
+    const fg = contrast(bg, '#ffffff') > contrast(bg, '#0a0b10') ? '#ffffff' : '#0a0b10';
+    const accent = [byName('primary'), byName('brand'), byName('accent')].find((h) => h && HEX.test(h) && h !== bg) || fg;
+    v.classList.add('v-brand', 'v-design'); v.style.background = bg; v.style.color = fg; v.style.borderColor = 'transparent';
+    v.style.setProperty('--accent-c', accent);
+    const bar = node('div', 'bar'); cs.slice(0, 7).forEach((h) => { const i = node('i'); i.style.background = h; bar.append(i); });
+    v.append(node('small', '', ['DESIGN.md', item.category].filter(Boolean).join(' · ')), node('b', '', item.name), bar);
+    return v;
+  }
+  if (c === 'framework-examples') {
+    const repo = (item.url.split('/')[4] || '').toLowerCase();
+    const fw = repo === 'next.js' ? 'Next.js' : repo === 'astro' ? 'Astro' : repo;
+    const path = item.url.split('/examples/')[1] || item.name;
+    v.classList.add('v-code', `v-code--${repo.replace(/[^a-z]/g, '')}`);
+    const head = node('div', 'v-code__bar'); head.append(node('i'), node('i'), node('i'), node('span', '', `${fw} / examples`));
+    const body = node('pre', 'v-code__body');
+    body.append(node('span', 'c', `$ npx create-${repo === 'astro' ? 'astro' : 'next-app'} --example`), document.createTextNode('\n'), node('b', '', path.replace(/\/$/, '')));
+    v.append(head, body, node('span', 'k', fw));
+    return v;
+  }
   if (c === 'google-fonts') {
     loadGoogleFont(item.name);
     v.classList.add('v-font', 'gf');
