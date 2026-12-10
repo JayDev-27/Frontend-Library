@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glass switch</title>
+<!-- Original MIT-licensed snippet for Frontend Library. Inspired by the look of Liquid Glass UI
+     (https://liquidglass.onemorethink.dev/, MIT); no code from it is used. -->
+<style>
+:root { color-scheme: dark; --ink: #f4f6ff; --muted: rgba(244, 246, 255, .62); }
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { display: grid; place-items: center; overflow: hidden; background: #07080d; color: var(--ink);
+  font: 500 15px/1.4 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, sans-serif; -webkit-font-smoothing: antialiased; }
+/* ── glass ───────────────────────────────────────────── */
+.glass { position: relative; isolation: isolate; background: rgba(255, 255, 255, .06);
+  -webkit-backdrop-filter: blur(14px) saturate(1.8); backdrop-filter: blur(14px) saturate(1.8);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .55), inset 0 -1px 1px rgba(255, 255, 255, .18), inset 0 0 0 1px rgba(255, 255, 255, .16),
+    0 14px 34px -12px rgba(0, 0, 0, .55), 0 2px 6px rgba(0, 0, 0, .18); }
+.glass::after { /* specular sheen along the top-left rim */
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255, 255, 255, .38), rgba(255, 255, 255, 0) 38%, rgba(255, 255, 255, 0) 70%, rgba(255, 255, 255, .14));
+  mix-blend-mode: screen; }
+html.embed .caption { display: none; }
+.caption { position: fixed; left: 0; right: 0; bottom: 18px; text-align: center; color: var(--muted); font: 600 11px/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .16em; text-transform: uppercase; }
+
+/* ── snippet ─────────────────────────────────────────── */
+.panel { display: grid; gap: 4px; width: min(340px, 86vw); padding: 10px; border-radius: 26px; background: linear-gradient(160deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); box-shadow: inset 0 0 0 1px rgba(255,255,255,.08); }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 14px; border-radius: 18px; }
+.row b { display: block; font-weight: 600; } .row small { color: var(--muted); font-size: 12.5px; }
+.switch { position: relative; flex: none; width: 66px; height: 32px; padding: 0; border: 0; border-radius: 999px; cursor: pointer; touch-action: none;
+  background: rgba(255,255,255,.14); box-shadow: inset 0 1px 3px rgba(0,0,0,.4); transition: background .35s; }
+.switch[aria-checked="true"] { background: linear-gradient(90deg, var(--on, #34c759), color-mix(in srgb, var(--on, #34c759) 70%, white)); }
+.switch::before { /* stripes so the lens has something to bend */ content: ""; position: absolute; inset: 0; border-radius: inherit; background: repeating-linear-gradient(90deg, rgba(255,255,255,.22) 0 2px, transparent 2px 7px); opacity: .55; }
+.knob { position: absolute; left: 3px; top: 3px; width: 38px; height: 26px; border-radius: 999px; background: #fff; transition: background .25s, box-shadow .25s; will-change: transform; }
+.switch.is-glass .knob { background: rgba(255,255,255,.06); }
+.switch:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="panel">
+  <div class="row"><span><b>Notifications</b><small>Banners and sounds</small></span><button class="switch" role="switch" aria-checked="true" aria-label="Notifications"><span class="knob glass"></span></button></div>
+  <div class="row"><span><b>Focus mode</b><small>Silence everything else</small></span><button class="switch" role="switch" aria-checked="false" aria-label="Focus mode" style="--on:#5e5ce6"><span class="knob glass"></span></button></div>
+  <div class="row"><span><b>Low power</b><small>Fewer refreshes</small></span><button class="switch" role="switch" aria-checked="false" aria-label="Low power" style="--on:#ff9f0a"><span class="knob glass"></span></button></div>
+</div>
+<div class="caption">glass switch</div>
+<script>
+if (new URLSearchParams(location.search).has('embed')) document.documentElement.classList.add('embed');
+// ── liquid glass (no dependencies) ─────────────────────────
+// A refraction map is drawn into a canvas once per size: red/green encode how far each
+// pixel of the backdrop is pulled inward, strongest along the rim, like a thick glass edge.
+// Chromium renders it through backdrop-filter: url(#filter); other browsers get frosted glass.
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const refracts = !!(navigator.userAgentData && navigator.userAgentData.brands.some((b) => /Chromium/.test(b.brand)));
+let glassId = 0;
+const glassCache = new Map();
+function liquidGlass(el, { radius = 999, bezel = 16, scale = 48, magnify = 0 } = {}) {
+  if (!refracts) return;
+  const w = Math.round(el.offsetWidth), h = Math.round(el.offsetHeight), r = Math.min(radius, w / 2, h / 2);
+  const key = [w, h, r, bezel, scale, magnify].join();
+  if (glassCache.has(key)) { el.style.backdropFilter = glassCache.get(key); return; }
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  const ctx = c.getContext('2d'), img = ctx.createImageData(w, h), d = img.data;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const px = x + 0.5 - w / 2, py = y + 0.5 - h / 2;
+    const qx = Math.abs(px) - (w / 2 - r), qy = Math.abs(py) - (h / 2 - r);
+    const ox = Math.max(qx, 0), oy = Math.max(qy, 0), ol = Math.hypot(ox, oy);
+    const inside = -(ol + Math.min(Math.max(qx, qy), 0) - r); // distance from the rim, > 0 inside
+    let dx = magnify * px / (w / 2), dy = magnify * py / (h / 2); // a gentle whole-lens magnification
+    if (inside > 0 && inside < bezel) {
+      const t = 1 - inside / bezel, m = t * t; // convex rim: bends hardest at the edge
+      let nx = 0, ny = 0;
+      if (ol > 0) { nx = (ox / ol) * Math.sign(px); ny = (oy / ol) * Math.sign(py); } else if (qx > qy) nx = Math.sign(px); else ny = Math.sign(py);
+      dx += nx * m; dy += ny * m;
+    }
+    const i = (y * w + x) * 4;
+    d[i] = 128 - Math.max(-1, Math.min(1, dx)) * 127; d[i + 1] = 128 - Math.max(-1, Math.min(1, dy)) * 127; d[i + 2] = 128; d[i + 3] = 255;
+  }
+  ctx.putImageData(img, 0, 0);
+  const id = `glass-${++glassId}`, NS = 'http://www.w3.org/2000/svg';
+  let defs = document.getElementById('glass-defs');
+  if (!defs) { defs = document.createElementNS(NS, 'svg'); defs.id = 'glass-defs'; defs.setAttribute('aria-hidden', 'true'); defs.style.cssText = 'position:absolute;width:0;height:0'; document.body.append(defs); }
+  // red and green bend a little further than blue: a hint of chromatic dispersion at the rim
+  defs.insertAdjacentHTML('beforeend', `<filter id="${id}" x="0" y="0" width="${w}" height="${h}" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+    <feImage href="${c.toDataURL()}" x="0" y="0" width="${w}" height="${h}" preserveAspectRatio="none" result="map"/>
+    <feDisplacementMap in="SourceGraphic" in2="map" scale="${scale}" xChannelSelector="R" yChannelSelector="G" result="warm"/>
+    <feDisplacementMap in="SourceGraphic" in2="map" scale="${scale * 0.86}" xChannelSelector="R" yChannelSelector="G" result="cool"/>
+    <feColorMatrix in="warm" values="1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0" result="rg"/>
+    <feColorMatrix in="cool" values="0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0" result="b"/>
+    <feComposite in="rg" in2="b" operator="arithmetic" k2="1" k3="1"/>
+  </filter>`);
+  const value = `url(#${id}) saturate(1.5) brightness(1.05)`;
+  glassCache.set(key, value); el.style.backdropFilter = value;
+}
+// critically-damped-ish spring for positions; jumps straight to the target under reduced motion
+function spring(onFrame, { stiffness = 420, damping = 30 } = {}) {
+  let x = 0, v = 0, to = 0, raf = 0, last = 0;
+  const step = (t) => {
+    const dt = Math.min(0.032, (t - last) / 1000 || 0.016); last = t;
+    v += (-stiffness * (x - to) - damping * v) * dt; x += v * dt;
+    if (Math.abs(v) < 0.02 && Math.abs(x - to) < 0.02) { x = to; v = 0; raf = 0; onFrame(x, 0); return; }
+    onFrame(x, v); raf = requestAnimationFrame(step);
+  };
+  return {
+    get value() { return x; },
+    to(target, jump) {
+      to = target;
+      if (jump || reduce) { cancelAnimationFrame(raf); raf = 0; x = to; v = 0; onFrame(x, 0); return; }
+      if (!raf) { last = performance.now(); raf = requestAnimationFrame(step); }
+    },
+  };
+}
+
+// ── snippet ───────────────────────────────────────────
+document.querySelectorAll('.switch').forEach((sw) => {
+  const knob = sw.querySelector('.knob'), travel = 66 - 38 - 6;
+  liquidGlass(knob, { bezel: 10, scale: 30, magnify: 0.12 });
+  let p = sw.getAttribute('aria-checked') === 'true' ? 1 : 0;
+  // the knob turns to clear glass and swells while moving, then settles back to solid white
+  const s = spring((x, v) => {
+    const moving = Math.abs(v) > 0.05;
+    sw.classList.toggle('is-glass', moving);
+    const swell = moving ? 1.28 : 1, stretch = 1 + Math.min(0.35, Math.abs(v) * 0.04);
+    knob.style.transform = `translateX(${x * travel}px) scale(${swell * stretch}, ${swell / Math.sqrt(stretch)})`;
+  }, { stiffness: 300, damping: 19 });
+  s.to(p, true);
+  const toggle = () => { p = 1 - p; sw.setAttribute('aria-checked', String(!!p)); sw.classList.add('is-glass'); s.to(p); };
+  sw.addEventListener('click', toggle);
+});
+</script>
+</body>
+</html>

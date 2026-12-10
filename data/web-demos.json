@@ -6323,7 +6323,11 @@
         "Multicol",
         "Basics"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/column-count-width.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/basics/column-count-width.html"
     },
     {
       "name": "Column gap",
@@ -6340,7 +6344,11 @@
         "Multicol",
         "Styling"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/column-gap.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/styling/column-gap.html"
     },
     {
       "name": "Column rule",
@@ -6357,7 +6365,11 @@
         "Multicol",
         "Styling"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/column-rule.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/styling/column-rule.html"
     },
     {
       "name": "Column rule wide",
@@ -6374,7 +6386,11 @@
         "Multicol",
         "Styling"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/column-rule-wide.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/styling/column-rule-wide.html"
     },
     {
       "name": "Column width",
@@ -6391,7 +6407,11 @@
         "Multicol",
         "Basics"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/column-width.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/basics/column-width.html"
     },
     {
       "name": "H2 span",
@@ -6408,7 +6428,11 @@
         "Multicol",
         "Spanning"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/h2-span.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/spanning/h2-span.html"
     },
     {
       "name": "Image",
@@ -6425,7 +6449,11 @@
         "Multicol",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/image.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/overflow/image.html"
     },
     {
       "name": "Image max width",
@@ -6442,7 +6470,11 @@
         "Multicol",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/image-max-width.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/overflow/image-max-width.html"
     },
     {
       "name": "Min height",
@@ -6459,7 +6491,11 @@
         "Multicol",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/min-height.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/overflow/min-height.html"
     },
     {
       "name": "Mpb span",
@@ -6476,7 +6512,11 @@
         "Multicol",
         "Spanning"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mpb-span.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/spanning/mpb-span.html"
     },
     {
       "name": "Nested h2 span",
@@ -6493,7 +6533,11 @@
         "Multicol",
         "Spanning"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/nested-h2-span.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/spanning/nested-h2-span.html"
     },
     {
       "name": "Orphans",
@@ -6510,7 +6554,11 @@
         "Multicol",
         "Fragmentation"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/orphans.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/fragmentation/orphans.html"
     },
     {
       "name": "Overflow inline",
@@ -6527,7 +6575,11 @@
         "Multicol",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/overflow-inline.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/multicol/overflow/overflow-inline.html"
     },
     {
       "name": "Object fit basics",
@@ -6543,7 +6595,11 @@
       "tags": [
         "Object fit basics"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/object-fit-basics.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/object-fit-basics/index.html"
     },
     {
       "name": "Object fit gallery",
@@ -6559,7 +6615,11 @@
       "tags": [
         "Object fit gallery"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/object-fit-gallery.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/object-fit-gallery/index.html"
     },
     {
       "name": "Auto",
@@ -6576,7 +6636,11 @@
         "Learn",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/auto.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/overflow/auto.html"
     },
     {
       "name": "Block overflow",
@@ -6593,7 +6657,11 @@
         "Learn",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/block-overflow.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/overflow/block-overflow.html"
     },
     {
       "name": "Hidden",
@@ -6610,7 +6678,11 @@
         "Learn",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/hidden.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/overflow/hidden.html"
     },
     {
       "name": "Inline overflow",
@@ -6627,7 +6699,11 @@
         "Learn",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-overflow.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/overflow/inline-overflow.html"
     },
     {
       "name": "Scroll",
@@ -6644,7 +6720,11 @@
         "Learn",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/scroll.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/overflow/scroll.html"
     },
     {
       "name": "Scroll x",
@@ -6661,7 +6741,11 @@
         "Learn",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/scroll-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/overflow/scroll-x.html"
     },
     {
       "name": "Scroll y",
@@ -6678,7 +6762,11 @@
         "Learn",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/scroll-y.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/overflow/scroll-y.html"
     },
     {
       "name": "Overscroll behavior",
@@ -6694,7 +6782,11 @@
       "tags": [
         "Overscroll behavior"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/overscroll-behavior.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/overscroll-behavior/index.html"
     },
     {
       "name": "Overscroll behavior x",
@@ -6710,7 +6802,11 @@
       "tags": [
         "Overscroll behavior"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/overscroll-behavior-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/overscroll-behavior/overscroll-behavior-x.html"
     },
     {
       "name": "Offset path",
@@ -6726,7 +6822,11 @@
       "tags": [
         "Path"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/offset-path.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/path/offset-path.html"
     },
     {
       "name": "Fixed width",
@@ -6743,7 +6843,11 @@
         "Learn",
         "Rwd"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/fixed-width.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/rwd/fixed-width.html"
     },
     {
       "name": "Flex based rwd",
@@ -6760,7 +6864,11 @@
         "Learn",
         "Rwd"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flex-based-rwd.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/rwd/flex-based-rwd.html"
     },
     {
       "name": "Float based rwd",
@@ -6777,7 +6885,11 @@
         "Learn",
         "Rwd"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/float-based-rwd.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/rwd/float-based-rwd.html"
     },
     {
       "name": "Grid based rwd",
@@ -6794,7 +6906,11 @@
         "Learn",
         "Rwd"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid-based-rwd.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/rwd/grid-based-rwd.html"
     },
     {
       "name": "Liquid width",
@@ -6811,7 +6927,11 @@
         "Learn",
         "Rwd"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/liquid-width.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/rwd/liquid-width.html"
     },
     {
       "name": "Type rwd",
@@ -6828,7 +6948,11 @@
         "Learn",
         "Rwd"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/type-rwd.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/rwd/type-rwd.html"
     },
     {
       "name": "Type vw",
@@ -6845,7 +6969,11 @@
         "Learn",
         "Rwd"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/type-vw.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/rwd/type-vw.html"
     },
     {
       "name": "Align",
@@ -6861,7 +6989,11 @@
       "tags": [
         "Scroll snap"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/align.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/scroll-snap/align.html"
     },
     {
       "name": "Mandatory proximity",
@@ -6877,7 +7009,11 @@
       "tags": [
         "Scroll snap"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mandatory-proximity.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/scroll-snap/mandatory-proximity.html"
     },
     {
       "name": "Mandatory y",
@@ -6893,7 +7029,11 @@
       "tags": [
         "Scroll snap"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mandatory-y.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/scroll-snap/mandatory-y.html"
     },
     {
       "name": "Mandatory y old spec",
@@ -6909,7 +7049,11 @@
       "tags": [
         "Scroll snap"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mandatory-y-old-spec.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/scroll-snap/mandatory-y-old-spec.html"
     },
     {
       "name": "Scroll margin",
@@ -6925,7 +7069,11 @@
       "tags": [
         "Scroll snap"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/scroll-margin.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/scroll-snap/scroll-margin.html"
     },
     {
       "name": "Scroll padding",
@@ -6941,7 +7089,11 @@
       "tags": [
         "Scroll snap"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/scroll-padding.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/scroll-snap/scroll-padding.html"
     },
     {
       "name": "Scroll padding sticky",
@@ -6957,7 +7109,11 @@
       "tags": [
         "Scroll snap"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/scroll-padding-sticky.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/scroll-snap/scroll-padding-sticky.html"
     },
     {
       "name": "Adjacent",
@@ -6974,7 +7130,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/adjacent.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/adjacent.html"
     },
     {
       "name": "After icon",
@@ -6991,7 +7151,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/after-icon.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/after-icon.html"
     },
     {
       "name": "Attribute",
@@ -7008,7 +7172,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/attribute.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/attribute.html"
     },
     {
       "name": "Attribute case",
@@ -7025,7 +7193,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/attribute-case.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/attribute-case.html"
     },
     {
       "name": "Attribute links",
@@ -7042,7 +7214,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/attribute-links.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/attribute-links.html"
     },
     {
       "name": "Attribute substring",
@@ -7059,7 +7235,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/attribute-substring.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/attribute-substring.html"
     },
     {
       "name": "Before",
@@ -7076,7 +7256,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/before.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/before.html"
     },
     {
       "name": "Before styled",
@@ -7093,7 +7277,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/before-styled.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/before-styled.html"
     },
     {
       "name": "Child",
@@ -7110,7 +7298,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/child.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/child.html"
     },
     {
       "name": "Class",
@@ -7127,7 +7319,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/class.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/class.html"
     },
     {
       "name": "Class many",
@@ -7144,7 +7340,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/class-many.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/class-many.html"
     },
     {
       "name": "Class type",
@@ -7161,7 +7361,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/class-type.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/class-type.html"
     },
     {
       "name": "Descendant",
@@ -7178,7 +7382,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/descendant.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/descendant.html"
     },
     {
       "name": "First child",
@@ -7195,7 +7403,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/first-child.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/first-child.html"
     },
     {
       "name": "First child2",
@@ -7212,7 +7424,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/first-child2.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/first-child2.html"
     },
     {
       "name": "First line",
@@ -7229,7 +7445,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/first-line.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/first-line.html"
     },
     {
       "name": "General",
@@ -7246,7 +7466,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/general.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/general.html"
     },
     {
       "name": "Hover",
@@ -7263,7 +7487,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/hover.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/hover.html"
     },
     {
       "name": "Id",
@@ -7280,7 +7508,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/id.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/id.html"
     },
     {
       "name": "Nesting",
@@ -7297,7 +7529,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/nesting.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/nesting.html"
     },
     {
       "name": "Selector list",
@@ -7314,7 +7550,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/selector-list.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/selector-list.html"
     },
     {
       "name": "Type",
@@ -7331,7 +7571,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/type.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/type.html"
     },
     {
       "name": "Universal",
@@ -7348,7 +7592,11 @@
         "Learn",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/universal.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/selectors/universal.html"
     },
     {
       "name": "Border box",
@@ -7365,7 +7613,11 @@
         "Shapes",
         "Box"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/border-box.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/box/border-box.html"
     },
     {
       "name": "Bottom margin box",
@@ -7382,7 +7634,11 @@
         "Shapes",
         "Box"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/bottom-margin-box.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/box/bottom-margin-box.html"
     },
     {
       "name": "Box",
@@ -7399,7 +7655,11 @@
         "Shapes",
         "Overview"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/box.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/overview/box.html"
     },
     {
       "name": "Circle",
@@ -7416,7 +7676,11 @@
         "Shapes",
         "Basic shape"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/circle.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/basic-shape/circle.html"
     },
     {
       "name": "Circle",
@@ -7433,7 +7697,11 @@
         "Shapes",
         "Overview"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/circle-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/overview/circle.html"
     },
     {
       "name": "Circle generated",
@@ -7450,7 +7718,11 @@
         "Shapes",
         "Basic shape"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/circle-generated.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/basic-shape/circle-generated.html"
     },
     {
       "name": "Clip path",
@@ -7467,7 +7739,11 @@
         "Shapes",
         "Overview"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/clip-path.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/overview/clip-path.html"
     },
     {
       "name": "Content box",
@@ -7484,7 +7760,11 @@
         "Shapes",
         "Box"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/content-box.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/box/content-box.html"
     },
     {
       "name": "Ellipse",
@@ -7501,7 +7781,11 @@
         "Shapes",
         "Basic shape"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/ellipse.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/basic-shape/ellipse.html"
     },
     {
       "name": "Ellipse keywords",
@@ -7518,7 +7802,11 @@
         "Shapes",
         "Basic shape"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/ellipse-keywords.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/basic-shape/ellipse-keywords.html"
     },
     {
       "name": "Generated content",
@@ -7535,7 +7823,11 @@
         "Shapes",
         "Image"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/generated-content.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/image/generated-content.html"
     },
     {
       "name": "Generated content",
@@ -7552,7 +7844,11 @@
         "Shapes",
         "Overview"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/generated-content-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/overview/generated-content.html"
     },
     {
       "name": "Gradient",
@@ -7569,7 +7865,11 @@
         "Shapes",
         "Image"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/gradient.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/image/gradient.html"
     },
     {
       "name": "Image",
@@ -7586,7 +7886,11 @@
         "Shapes",
         "Overview"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/image-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/overview/image.html"
     },
     {
       "name": "Inset",
@@ -7603,7 +7907,11 @@
         "Shapes",
         "Basic shape"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inset.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/basic-shape/inset.html"
     },
     {
       "name": "Inset box",
@@ -7620,7 +7928,11 @@
         "Shapes",
         "Basic shape"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inset-box.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/basic-shape/inset-box.html"
     },
     {
       "name": "Margin",
@@ -7637,7 +7949,11 @@
         "Shapes",
         "Image"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/margin.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/image/margin.html"
     },
     {
       "name": "Margin box",
@@ -7654,7 +7970,11 @@
         "Shapes",
         "Box"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/margin-box.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/box/margin-box.html"
     },
     {
       "name": "Padding box",
@@ -7671,7 +7991,11 @@
         "Shapes",
         "Box"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/padding-box.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/box/padding-box.html"
     },
     {
       "name": "Polygon",
@@ -7688,7 +8012,11 @@
         "Shapes",
         "Basic shape"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/polygon.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/basic-shape/polygon.html"
     },
     {
       "name": "Radial gradient",
@@ -7705,7 +8033,11 @@
         "Shapes",
         "Image"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/radial-gradient.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/image/radial-gradient.html"
     },
     {
       "name": "Shape margin",
@@ -7722,7 +8054,11 @@
         "Shapes",
         "Overview"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/shape-margin.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/overview/shape-margin.html"
     },
     {
       "name": "Shapes",
@@ -7738,7 +8074,11 @@
       "tags": [
         "Shapes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/shapes.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/index.html"
     },
     {
       "name": "Simple example",
@@ -7755,7 +8095,11 @@
         "Shapes",
         "Image"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/simple-example.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/image/simple-example.html"
     },
     {
       "name": "Threshold",
@@ -7772,7 +8116,11 @@
         "Shapes",
         "Image"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/threshold.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/image/threshold.html"
     },
     {
       "name": "Threshold",
@@ -7789,7 +8137,11 @@
         "Shapes",
         "Overview"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/threshold-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/shapes/overview/threshold.html"
     },
     {
       "name": "Height",
@@ -7806,7 +8158,11 @@
         "Learn",
         "Sizing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/height.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/sizing/height.html"
     },
     {
       "name": "Intrinsic image",
@@ -7823,7 +8179,11 @@
         "Learn",
         "Sizing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/intrinsic-image.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/sizing/intrinsic-image.html"
     },
     {
       "name": "Intrinsic text",
@@ -7840,7 +8200,11 @@
         "Learn",
         "Sizing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/intrinsic-text.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/sizing/intrinsic-text.html"
     },
     {
       "name": "Max width",
@@ -7857,7 +8221,11 @@
         "Learn",
         "Sizing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/max-width.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/sizing/max-width.html"
     },
     {
       "name": "Min height",
@@ -7874,7 +8242,11 @@
         "Learn",
         "Sizing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/min-height-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/sizing/min-height.html"
     },
     {
       "name": "Percent mp",
@@ -7891,7 +8263,11 @@
         "Learn",
         "Sizing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/percent-mp.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/sizing/percent-mp.html"
     },
     {
       "name": "Percent width",
@@ -7908,7 +8284,11 @@
         "Learn",
         "Sizing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/percent-width.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/sizing/percent-width.html"
     },
     {
       "name": "Vw vh",
@@ -7925,7 +8305,11 @@
         "Learn",
         "Sizing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/vw-vh.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/sizing/vw-vh.html"
     },
     {
       "name": "Target text",
@@ -7941,7 +8325,11 @@
       "tags": [
         "Target text"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/target-text.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/target-text/index.html"
     },
     {
       "name": "Attribute links",
@@ -7959,7 +8347,11 @@
         "Tasks",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/attribute-links-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/selectors/attribute-links.html"
     },
     {
       "name": "Attribute links download",
@@ -7977,7 +8369,11 @@
         "Tasks",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/attribute-links-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/selectors/attribute-links-download.html"
     },
     {
       "name": "Backgrounds1",
@@ -7995,7 +8391,11 @@
         "Tasks",
         "Backgrounds"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/backgrounds1.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/backgrounds/backgrounds1.html"
     },
     {
       "name": "Backgrounds1 download",
@@ -8013,7 +8413,8 @@
         "Tasks",
         "Backgrounds"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Backgrounds2",
@@ -8031,7 +8432,11 @@
         "Tasks",
         "Backgrounds"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/backgrounds2.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/backgrounds/backgrounds2.html"
     },
     {
       "name": "Backgrounds2 download",
@@ -8049,7 +8454,8 @@
         "Tasks",
         "Backgrounds"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Box models",
@@ -8067,7 +8473,11 @@
         "Tasks",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/box-models.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/box-model/box-models.html"
     },
     {
       "name": "Box models download",
@@ -8085,7 +8495,11 @@
         "Tasks",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/box-models-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/box-model/box-models-download.html"
     },
     {
       "name": "Cascade",
@@ -8103,7 +8517,11 @@
         "Tasks",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/cascade.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/cascade/cascade.html"
     },
     {
       "name": "Cascade download",
@@ -8121,7 +8539,8 @@
         "Tasks",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Cascadelayer",
@@ -8139,7 +8558,11 @@
         "Tasks",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/cascadelayer.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/cascade/cascadelayer.html"
     },
     {
       "name": "Cascadelayer download",
@@ -8157,7 +8580,8 @@
         "Tasks",
         "Cascade"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Class id",
@@ -8175,7 +8599,11 @@
         "Tasks",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/class-id.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/selectors/class-id.html"
     },
     {
       "name": "Class id download",
@@ -8193,7 +8621,11 @@
         "Tasks",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/class-id-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/selectors/class-id-download.html"
     },
     {
       "name": "Color",
@@ -8211,7 +8643,11 @@
         "Tasks",
         "Values"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/color.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/values/color.html"
     },
     {
       "name": "Color download",
@@ -8229,7 +8665,11 @@
         "Tasks",
         "Values"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/color-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/values/color-download.html"
     },
     {
       "name": "Combinators",
@@ -8247,7 +8687,11 @@
         "Tasks",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/combinators.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/selectors/combinators.html"
     },
     {
       "name": "Combinators download",
@@ -8265,7 +8709,11 @@
         "Tasks",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/combinators-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/selectors/combinators-download.html"
     },
     {
       "name": "Flexbox1",
@@ -8283,7 +8731,11 @@
         "Tasks",
         "Flexbox"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flexbox1.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/flexbox/flexbox1.html"
     },
     {
       "name": "Flexbox1 download",
@@ -8301,7 +8753,11 @@
         "Tasks",
         "Flexbox"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flexbox1-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/flexbox/flexbox1-download.html"
     },
     {
       "name": "Flexbox2",
@@ -8319,7 +8775,11 @@
         "Tasks",
         "Flexbox"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flexbox2.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/flexbox/flexbox2.html"
     },
     {
       "name": "Flexbox2 download",
@@ -8337,7 +8797,11 @@
         "Tasks",
         "Flexbox"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flexbox2-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/flexbox/flexbox2-download.html"
     },
     {
       "name": "Flexbox3",
@@ -8355,7 +8819,11 @@
         "Tasks",
         "Flexbox"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flexbox3.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/flexbox/flexbox3.html"
     },
     {
       "name": "Flexbox3 download",
@@ -8373,7 +8841,8 @@
         "Tasks",
         "Flexbox"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Flexbox4",
@@ -8391,7 +8860,11 @@
         "Tasks",
         "Flexbox"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flexbox4.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/flexbox/flexbox4.html"
     },
     {
       "name": "Flexbox4 download",
@@ -8409,7 +8882,11 @@
         "Tasks",
         "Flexbox"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flexbox4-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/flexbox/flexbox4-download.html"
     },
     {
       "name": "Float1",
@@ -8427,7 +8904,11 @@
         "Tasks",
         "Float"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/float1.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/float/float1.html"
     },
     {
       "name": "Float1 download",
@@ -8445,7 +8926,11 @@
         "Tasks",
         "Float"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/float1-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/float/float1-download.html"
     },
     {
       "name": "Float2",
@@ -8463,7 +8948,11 @@
         "Tasks",
         "Float"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/float2.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/float/float2.html"
     },
     {
       "name": "Float2 download",
@@ -8481,7 +8970,11 @@
         "Tasks",
         "Float"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/float2-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/float/float2-download.html"
     },
     {
       "name": "Float3",
@@ -8499,7 +8992,11 @@
         "Tasks",
         "Float"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/float3.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/float/float3.html"
     },
     {
       "name": "Float3 download",
@@ -8517,7 +9014,11 @@
         "Tasks",
         "Float"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/float3-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/float/float3-download.html"
     },
     {
       "name": "Form",
@@ -8535,7 +9036,11 @@
         "Tasks",
         "Images"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/form.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/images/form.html"
     },
     {
       "name": "Form download",
@@ -8553,7 +9058,8 @@
         "Tasks",
         "Images"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Grid1",
@@ -8571,7 +9077,11 @@
         "Tasks",
         "Grid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid1.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/grid/grid1.html"
     },
     {
       "name": "Grid1 download",
@@ -8589,7 +9099,11 @@
         "Tasks",
         "Grid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid1-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/grid/grid1-download.html"
     },
     {
       "name": "Grid2",
@@ -8607,7 +9121,11 @@
         "Tasks",
         "Grid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid2.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/grid/grid2.html"
     },
     {
       "name": "Grid2 download",
@@ -8625,7 +9143,8 @@
         "Tasks",
         "Grid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Grid3",
@@ -8643,7 +9162,11 @@
         "Tasks",
         "Grid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid3.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/grid/grid3.html"
     },
     {
       "name": "Grid3 download",
@@ -8661,7 +9184,11 @@
         "Tasks",
         "Grid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid3-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/grid/grid3-download.html"
     },
     {
       "name": "Grid4",
@@ -8679,7 +9206,11 @@
         "Tasks",
         "Grid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid4.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/grid/grid4.html"
     },
     {
       "name": "Grid4 download",
@@ -8697,7 +9228,11 @@
         "Tasks",
         "Grid"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grid4-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/grid/grid4-download.html"
     },
     {
       "name": "Height min height",
@@ -8715,7 +9250,11 @@
         "Tasks",
         "Sizing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/height-min-height.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/sizing/height-min-height.html"
     },
     {
       "name": "Height min height download",
@@ -8733,7 +9272,11 @@
         "Tasks",
         "Sizing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/height-min-height-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/sizing/height-min-height-download.html"
     },
     {
       "name": "Inline block",
@@ -8751,7 +9294,11 @@
         "Tasks",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-block.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/box-model/inline-block.html"
     },
     {
       "name": "Inline block download",
@@ -8769,7 +9316,11 @@
         "Tasks",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-block-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/box-model/inline-block-download.html"
     },
     {
       "name": "Length",
@@ -8787,7 +9338,11 @@
         "Tasks",
         "Values"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/length.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/values/length.html"
     },
     {
       "name": "Length download",
@@ -8805,7 +9360,11 @@
         "Tasks",
         "Values"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/length-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/values/length-download.html"
     },
     {
       "name": "Logical mbp",
@@ -8823,7 +9382,11 @@
         "Tasks",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/logical-mbp.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/writing-modes/logical-mbp.html"
     },
     {
       "name": "Logical mbp download",
@@ -8841,7 +9404,11 @@
         "Tasks",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/logical-mbp-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/writing-modes/logical-mbp-download.html"
     },
     {
       "name": "Logical width height",
@@ -8859,7 +9426,11 @@
         "Tasks",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/logical-width-height.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/writing-modes/logical-width-height.html"
     },
     {
       "name": "Logical width height download",
@@ -8877,7 +9448,8 @@
         "Tasks",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Max width",
@@ -8895,7 +9467,11 @@
         "Tasks",
         "Sizing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/max-width-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/sizing/max-width.html"
     },
     {
       "name": "Max width download",
@@ -8913,7 +9489,11 @@
         "Tasks",
         "Sizing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/max-width-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/sizing/max-width-download.html"
     },
     {
       "name": "Mbp",
@@ -8931,7 +9511,11 @@
         "Tasks",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mbp.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/box-model/mbp.html"
     },
     {
       "name": "Mbp download",
@@ -8949,7 +9533,8 @@
         "Tasks",
         "Box model"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Multicol1",
@@ -8967,7 +9552,11 @@
         "Tasks",
         "Multicol"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/multicol1.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/multicol/multicol1.html"
     },
     {
       "name": "Multicol1 download",
@@ -8985,7 +9574,11 @@
         "Tasks",
         "Multicol"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/multicol1-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/multicol/multicol1-download.html"
     },
     {
       "name": "Multicol2",
@@ -9003,7 +9596,11 @@
         "Tasks",
         "Multicol"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/multicol2.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/multicol/multicol2.html"
     },
     {
       "name": "Multicol2 download",
@@ -9021,7 +9618,11 @@
         "Tasks",
         "Multicol"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/multicol2-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/multicol/multicol2-download.html"
     },
     {
       "name": "Multicol3",
@@ -9039,7 +9640,11 @@
         "Tasks",
         "Multicol"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/multicol3.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/multicol/multicol3.html"
     },
     {
       "name": "Multicol3 download",
@@ -9057,7 +9662,11 @@
         "Tasks",
         "Multicol"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/multicol3-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/multicol/multicol3-download.html"
     },
     {
       "name": "Object fit",
@@ -9075,7 +9684,11 @@
         "Tasks",
         "Images"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/object-fit.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/images/object-fit.html"
     },
     {
       "name": "Object fit download",
@@ -9093,7 +9706,11 @@
         "Tasks",
         "Images"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/object-fit-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/images/object-fit-download.html"
     },
     {
       "name": "Overflow hidden",
@@ -9111,7 +9728,11 @@
         "Tasks",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/overflow-hidden.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/overflow/overflow-hidden.html"
     },
     {
       "name": "Overflow hidden download",
@@ -9129,7 +9750,11 @@
         "Tasks",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/overflow-hidden-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/overflow/overflow-hidden-download.html"
     },
     {
       "name": "Overflow scroll",
@@ -9147,7 +9772,11 @@
         "Tasks",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/overflow-scroll.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/overflow/overflow-scroll.html"
     },
     {
       "name": "Overflow scroll download",
@@ -9165,7 +9794,11 @@
         "Tasks",
         "Overflow"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/overflow-scroll-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/overflow/overflow-scroll-download.html"
     },
     {
       "name": "Percentages",
@@ -9183,7 +9816,11 @@
         "Tasks",
         "Sizing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/percentages.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/sizing/percentages.html"
     },
     {
       "name": "Percentages download",
@@ -9201,7 +9838,11 @@
         "Tasks",
         "Sizing"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/percentages-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/sizing/percentages-download.html"
     },
     {
       "name": "Position",
@@ -9219,7 +9860,11 @@
         "Tasks",
         "Values"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/position.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/values/position.html"
     },
     {
       "name": "Position download",
@@ -9237,7 +9882,8 @@
         "Tasks",
         "Values"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Position1",
@@ -9255,7 +9901,11 @@
         "Tasks",
         "Position"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/position1.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/position/position1.html"
     },
     {
       "name": "Position1 download",
@@ -9273,7 +9923,11 @@
         "Tasks",
         "Position"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/position1-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/position/position1-download.html"
     },
     {
       "name": "Position2",
@@ -9291,7 +9945,11 @@
         "Tasks",
         "Position"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/position2.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/position/position2.html"
     },
     {
       "name": "Position2 download",
@@ -9309,7 +9967,11 @@
         "Tasks",
         "Position"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/position2-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/position/position2-download.html"
     },
     {
       "name": "Pseudo",
@@ -9327,7 +9989,11 @@
         "Tasks",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/pseudo.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/selectors/pseudo.html"
     },
     {
       "name": "Pseudo download",
@@ -9345,7 +10011,11 @@
         "Tasks",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/pseudo-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/selectors/pseudo-download.html"
     },
     {
       "name": "Rwd download",
@@ -9363,7 +10033,11 @@
         "Tasks",
         "Rwd"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/rwd-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/rwd/rwd-download.html"
     },
     {
       "name": "Table",
@@ -9381,7 +10055,11 @@
         "Tasks",
         "Tables"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/table.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/tables/table.html"
     },
     {
       "name": "Table download",
@@ -9399,7 +10077,11 @@
         "Tasks",
         "Tables"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/table-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/tables/table-download.html"
     },
     {
       "name": "Type",
@@ -9417,7 +10099,11 @@
         "Tasks",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/type-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/selectors/type.html"
     },
     {
       "name": "Type download",
@@ -9435,7 +10121,11 @@
         "Tasks",
         "Selectors"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/type-download.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/selectors/type-download.html"
     },
     {
       "name": "Writing mode",
@@ -9453,7 +10143,11 @@
         "Tasks",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/writing-mode.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/tasks/writing-modes/writing-mode.html"
     },
     {
       "name": "Writing mode download",
@@ -9471,7 +10165,8 @@
         "Tasks",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Current",
@@ -9487,7 +10182,11 @@
       "tags": [
         "Time"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/current.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/time/current.html"
     },
     {
       "name": "Future",
@@ -9503,7 +10202,11 @@
       "tags": [
         "Time"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/future.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/time/future.html"
     },
     {
       "name": "Past",
@@ -9519,7 +10222,11 @@
       "tags": [
         "Time"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/past.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/time/past.html"
     },
     {
       "name": "Js transitions",
@@ -9535,7 +10242,11 @@
       "tags": [
         "Transitions"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/js-transitions.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/transitions/js-transitions.html"
     },
     {
       "name": "Filterfunctions",
@@ -9551,7 +10262,11 @@
       "tags": [
         "Types"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/filterfunctions.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/types/filterfunctions.html"
     },
     {
       "name": "Calc",
@@ -9568,7 +10283,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/calc.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/calc.html"
     },
     {
       "name": "Color hex",
@@ -9585,7 +10304,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/color-hex.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/color-hex.html"
     },
     {
       "name": "Color hsl",
@@ -9602,7 +10325,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/color-hsl.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/color-hsl.html"
     },
     {
       "name": "Color hsla",
@@ -9619,7 +10346,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/color-hsla.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/color-hsla.html"
     },
     {
       "name": "Color keywords",
@@ -9636,7 +10367,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/color-keywords.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/color-keywords.html"
     },
     {
       "name": "Color rgb",
@@ -9653,7 +10388,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/color-rgb.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/color-rgb.html"
     },
     {
       "name": "Color rgba",
@@ -9670,7 +10409,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/color-rgba.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/color-rgba.html"
     },
     {
       "name": "Em rem",
@@ -9687,7 +10430,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/em-rem.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/em-rem.html"
     },
     {
       "name": "Image",
@@ -9704,7 +10451,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/image-x-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/image.html"
     },
     {
       "name": "Length",
@@ -9721,7 +10472,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/length-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/length.html"
     },
     {
       "name": "Opacity",
@@ -9738,7 +10493,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/opacity.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/opacity.html"
     },
     {
       "name": "Percentage",
@@ -9755,7 +10514,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/percentage.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/percentage.html"
     },
     {
       "name": "Percentage fonts",
@@ -9772,7 +10535,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/percentage-fonts.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/percentage-fonts.html"
     },
     {
       "name": "Position",
@@ -9789,7 +10556,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/position-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/position.html"
     },
     {
       "name": "Strings idents",
@@ -9806,7 +10577,11 @@
         "Learn",
         "Values units"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/strings-idents.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/values-units/strings-idents.html"
     },
     {
       "name": "Font stretch",
@@ -9822,7 +10597,11 @@
       "tags": [
         "Variable fonts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/font-stretch.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/variable-fonts/font-stretch.html"
     },
     {
       "name": "Font weight",
@@ -9838,7 +10617,11 @@
       "tags": [
         "Variable fonts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/font-weight.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/variable-fonts/font-weight.html"
     },
     {
       "name": "Grade",
@@ -9854,7 +10637,11 @@
       "tags": [
         "Variable fonts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/grade.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/variable-fonts/grade.html"
     },
     {
       "name": "Italic",
@@ -9870,7 +10657,11 @@
       "tags": [
         "Variable fonts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/italic.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/variable-fonts/italic.html"
     },
     {
       "name": "Oblique",
@@ -9886,7 +10677,11 @@
       "tags": [
         "Variable fonts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/oblique.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/variable-fonts/oblique.html"
     },
     {
       "name": "Optical sizing",
@@ -9902,7 +10697,11 @@
       "tags": [
         "Variable fonts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/optical-sizing.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/variable-fonts/optical-sizing.html"
     },
     {
       "name": "Sample page",
@@ -9918,7 +10717,11 @@
       "tags": [
         "Variable fonts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/sample-page.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/variable-fonts/sample-page.html"
     },
     {
       "name": "Slant",
@@ -9934,7 +10737,11 @@
       "tags": [
         "Variable fonts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/slant.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/variable-fonts/slant.html"
     },
     {
       "name": "Weight",
@@ -9950,7 +10757,11 @@
       "tags": [
         "Variable fonts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/weight.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/variable-fonts/weight.html"
     },
     {
       "name": "Width",
@@ -9966,7 +10777,11 @@
       "tags": [
         "Variable fonts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/width.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/variable-fonts/width.html"
     },
     {
       "name": "Anonymous block",
@@ -9982,7 +10797,11 @@
       "tags": [
         "Visual formatting"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/anonymous-block.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/visual-formatting/anonymous-block.html"
     },
     {
       "name": "Anonymous flex",
@@ -9998,7 +10817,11 @@
       "tags": [
         "Visual formatting"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/anonymous-flex.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/visual-formatting/anonymous-flex.html"
     },
     {
       "name": "Line boxes",
@@ -10014,7 +10837,11 @@
       "tags": [
         "Visual formatting"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/line-boxes.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/visual-formatting/line-boxes.html"
     },
     {
       "name": "Basic web font",
@@ -10030,7 +10857,8 @@
       "tags": [
         "Web fonts"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Block inline",
@@ -10047,7 +10875,11 @@
         "Learn",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/block-inline.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/writing-modes/block-inline.html"
     },
     {
       "name": "Float",
@@ -10064,7 +10896,11 @@
         "Learn",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/float.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/writing-modes/float.html"
     },
     {
       "name": "Inline size",
@@ -10081,7 +10917,11 @@
         "Learn",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/inline-size.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/writing-modes/inline-size.html"
     },
     {
       "name": "Logical mbp",
@@ -10098,7 +10938,11 @@
         "Learn",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/logical-mbp-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/writing-modes/logical-mbp.html"
     },
     {
       "name": "Simple vertical",
@@ -10115,7 +10959,11 @@
         "Learn",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/simple-vertical.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/writing-modes/simple-vertical.html"
     },
     {
       "name": "Width",
@@ -10132,7 +10980,11 @@
         "Learn",
         "Writing modes"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/width-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/css-examples/learn/writing-modes/width.html"
     },
     {
       "name": "Scroll button scroll marker",
@@ -10149,7 +11001,11 @@
         "CSS carousels",
         "Scroll button scroll marker"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/scroll-button-scroll-marker.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-carousels/scroll-button-scroll-marker/index.html"
     },
     {
       "name": "Scroll button scroll marker with columns",
@@ -10166,7 +11022,11 @@
         "CSS carousels",
         "Scroll button scroll marker with columns"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/scroll-button-scroll-marker-with-columns.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-carousels/scroll-button-scroll-marker-with-columns/index.html"
     },
     {
       "name": "Color adjust functions",
@@ -10183,7 +11043,11 @@
         "CSS custom functions",
         "Color adjust functions"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/color-adjust-functions.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-custom-functions/color-adjust-functions/index.html"
     },
     {
       "name": "Gradient function",
@@ -10200,7 +11064,11 @@
         "CSS custom functions",
         "Gradient function"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/gradient-function.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-custom-functions/gradient-function/index.html"
     },
     {
       "name": "Responsive narrow wide",
@@ -10217,7 +11085,11 @@
         "CSS custom functions",
         "Responsive narrow wide"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/responsive-narrow-wide.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-custom-functions/responsive-narrow-wide/index.html"
     },
     {
       "name": "CSS painting",
@@ -10233,7 +11105,11 @@
       "tags": [
         "CSS painting"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/css-painting.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-painting/index.html"
     },
     {
       "name": "Custom properties",
@@ -10250,7 +11126,11 @@
         "CSS painting",
         "Custom properties"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/custom-properties.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-painting/custom-properties/index.html"
     },
     {
       "name": "Fancy header highlight",
@@ -10267,7 +11147,11 @@
         "CSS painting",
         "Fancy header highlight"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/fancy-header-highlight.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-painting/fancy-header-highlight/index.html"
     },
     {
       "name": "Half highlight fixed size",
@@ -10284,7 +11168,11 @@
         "CSS painting",
         "Half highlight fixed size"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/half-highlight-fixed-size.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-painting/half-highlight-fixed-size/index.html"
     },
     {
       "name": "Half highlight paintsize",
@@ -10301,7 +11189,11 @@
         "CSS painting",
         "Half highlight paintsize"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/half-highlight-paintsize.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-painting/half-highlight-paintsize/index.html"
     },
     {
       "name": "Hollow highlight",
@@ -10318,7 +11210,11 @@
         "CSS painting",
         "Hollow highlight"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/hollow-highlight.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-painting/hollow-highlight/index.html"
     },
     {
       "name": "CSS progress",
@@ -10334,7 +11230,11 @@
       "tags": [
         "CSS progress"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/css-progress.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-progress/index.html"
     },
     {
       "name": "Animated story circle",
@@ -10351,7 +11251,11 @@
         "CSS typed arithmetic",
         "Animated story circle"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/animated-story-circle.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-typed-arithmetic/animated-story-circle/index.html"
     },
     {
       "name": "CSS typed arithmetic",
@@ -10367,7 +11271,11 @@
       "tags": [
         "CSS typed arithmetic"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/css-typed-arithmetic.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-typed-arithmetic/index.html"
     },
     {
       "name": "Different type variations",
@@ -10384,7 +11292,11 @@
         "CSS typed arithmetic",
         "Different type variations"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/different-type-variations.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-typed-arithmetic/different-type-variations/index.html"
     },
     {
       "name": "Responsive background opacity",
@@ -10401,7 +11313,11 @@
         "CSS typed arithmetic",
         "Responsive background opacity"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/responsive-background-opacity.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/css-typed-arithmetic/responsive-background-opacity/index.html"
     },
     {
       "name": "Canvas gettransform settransform",
@@ -10418,7 +11334,8 @@
         "Canvas",
         "Transforms"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Chroma keying",
@@ -10435,7 +11352,11 @@
         "Canvas",
         "Chroma keying"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/chroma-keying.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/canvas/chroma-keying/index.html"
     },
     {
       "name": "Color manipulation",
@@ -10452,7 +11373,11 @@
         "Canvas",
         "Pixel manipulation"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/color-manipulation.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/canvas/pixel-manipulation/color-manipulation.html"
     },
     {
       "name": "Color picker",
@@ -10469,7 +11394,11 @@
         "Canvas",
         "Pixel manipulation"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/color-picker.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/canvas/pixel-manipulation/color-picker.html"
     },
     {
       "name": "Image smoothing",
@@ -10486,7 +11415,11 @@
         "Canvas",
         "Pixel manipulation"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/image-smoothing.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/canvas/pixel-manipulation/image-smoothing.html"
     },
     {
       "name": "Document picture in picture",
@@ -10502,7 +11435,11 @@
       "tags": [
         "Document picture in picture"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/document-picture-in-picture.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/document-picture-in-picture/index.html"
     },
     {
       "name": "Copy move Data Transfer",
@@ -10518,7 +11455,11 @@
       "tags": [
         "Drag and drop"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/copy-move-data-transfer.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/drag-and-drop/copy-move-DataTransfer.html"
     },
     {
       "name": "Copy move Data Transfer Item List",
@@ -10534,7 +11475,11 @@
       "tags": [
         "Drag and drop"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/copy-move-data-transfer-item-list.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/drag-and-drop/copy-move-DataTransferItemList.html"
     },
     {
       "name": "Dn D support",
@@ -10550,7 +11495,11 @@
       "tags": [
         "Drag and drop"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/dn-d-support.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/drag-and-drop/DnD-support.html"
     },
     {
       "name": "File drag",
@@ -10566,7 +11515,11 @@
       "tags": [
         "Drag and drop"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/file-drag.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/drag-and-drop/File-drag.html"
     },
     {
       "name": "Fullscreen API",
@@ -10582,7 +11535,11 @@
       "tags": [
         "Fullscreen API"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/fullscreen-api.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/fullscreen-api/index.html"
     },
     {
       "name": "2d context example",
@@ -10599,7 +11556,8 @@
         "Html in canvas",
         "2d context example"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "2d context nested canvases",
@@ -10616,7 +11574,11 @@
         "Html in canvas",
         "2d context nested canvases"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/2d-context-nested-canvases.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/html-in-canvas/2d-context-nested-canvases/index.html"
     },
     {
       "name": "2d context offscreencanvas",
@@ -10633,7 +11595,8 @@
         "Html in canvas",
         "2d context offscreencanvas"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "WebGL example",
@@ -10650,7 +11613,8 @@
         "Html in canvas",
         "WebGL example"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "WebGPU example",
@@ -10667,7 +11631,8 @@
         "Html in canvas",
         "WebGPU example"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Htmldialogelement basic",
@@ -10683,7 +11648,8 @@
       "tags": [
         "Htmldialogelement basic"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Insert Adjacent Element",
@@ -10699,7 +11665,11 @@
       "tags": [
         "Insert adjacent"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/insert-adjacent-element.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/insert-adjacent/insertAdjacentElement.html"
     },
     {
       "name": "Insert Adjacent Text",
@@ -10715,7 +11685,11 @@
       "tags": [
         "Insert adjacent"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/insert-adjacent-text.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/insert-adjacent/insertAdjacentText.html"
     },
     {
       "name": "Popover examples",
@@ -10732,7 +11706,11 @@
         "Interest invokers",
         "Popover examples"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/popover-examples.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/interest-invokers/popover-examples/index.html"
     },
     {
       "name": "Stock moving",
@@ -10749,7 +11727,11 @@
         "Interest invokers",
         "Stock moving"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/stock-moving.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/interest-invokers/stock-moving/index.html"
     },
     {
       "name": "Style preview",
@@ -10766,7 +11748,11 @@
         "Interest invokers",
         "Style preview"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/style-preview.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/interest-invokers/style-preview/index.html"
     },
     {
       "name": "Local font access",
@@ -10782,7 +11768,11 @@
       "tags": [
         "Local font access"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/local-font-access.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/local-font-access/index.html"
     },
     {
       "name": "Matchmedia",
@@ -10798,7 +11788,11 @@
       "tags": [
         "Matchmedia"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/matchmedia.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/matchmedia/index.html"
     },
     {
       "name": "Mediaquerylist",
@@ -10814,7 +11808,11 @@
       "tags": [
         "Mediaquerylist"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mediaquerylist.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/mediaquerylist/index.html"
     },
     {
       "name": "Navigation API",
@@ -10830,7 +11828,11 @@
       "tags": [
         "Navigation API"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/navigation-api.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/navigation-api/index.html"
     },
     {
       "name": "Subpage",
@@ -10846,7 +11848,11 @@
       "tags": [
         "Navigation API"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/subpage.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/navigation-api/subpage.html"
     },
     {
       "name": "Pointer lock",
@@ -10862,7 +11868,11 @@
       "tags": [
         "Pointer lock"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/pointer-lock.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/pointer-lock/index.html"
     },
     {
       "name": "Multi touch interaction",
@@ -10878,7 +11888,11 @@
       "tags": [
         "Pointerevents"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/multi-touch-interaction.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/pointerevents/Multi-touch_interaction.html"
     },
     {
       "name": "Pinch zoom gestures",
@@ -10894,7 +11908,11 @@
       "tags": [
         "Pointerevents"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/pinch-zoom-gestures.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/pointerevents/Pinch_zoom_gestures.html"
     },
     {
       "name": "Using Pointer Events",
@@ -10910,7 +11928,8 @@
       "tags": [
         "Pointerevents"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Basic declarative",
@@ -10927,7 +11946,8 @@
         "Popover API",
         "Basic declarative"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Blur background",
@@ -10944,7 +11964,11 @@
         "Popover API",
         "Blur background"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/blur-background.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/popover-api/blur-background/index.html"
     },
     {
       "name": "Multiple auto",
@@ -10961,7 +11985,8 @@
         "Popover API",
         "Multiple auto"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Multiple manual",
@@ -10978,7 +12003,11 @@
         "Popover API",
         "Multiple manual"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/multiple-manual.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/popover-api/multiple-manual/index.html"
     },
     {
       "name": "Nested popovers",
@@ -10995,7 +12024,8 @@
         "Popover API",
         "Nested popovers"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Popover hint",
@@ -11012,7 +12042,11 @@
         "Popover API",
         "Popover hint"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/popover-hint.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/popover-api/popover-hint/index.html"
     },
     {
       "name": "Popover positioning",
@@ -11029,7 +12063,8 @@
         "Popover API",
         "Popover positioning"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Toast popovers",
@@ -11046,7 +12081,8 @@
         "Popover API",
         "Toast popovers"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Toggle help UI",
@@ -11063,7 +12099,11 @@
         "Popover API",
         "Toggle help UI"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/toggle-help-ui.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/popover-api/toggle-help-ui/index.html"
     },
     {
       "name": "Resize event",
@@ -11079,7 +12119,8 @@
       "tags": [
         "Resize event"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Resize observer border radius",
@@ -11095,7 +12136,11 @@
       "tags": [
         "Resize observer"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/resize-observer-border-radius.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/resize-observer/resize-observer-border-radius.html"
     },
     {
       "name": "Resize observer text",
@@ -11111,7 +12156,11 @@
       "tags": [
         "Resize observer"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/resize-observer-text.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/resize-observer/resize-observer-text.html"
     },
     {
       "name": "Element methods",
@@ -11128,7 +12177,11 @@
         "Scroll promises",
         "Element methods"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/element-methods.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/scroll-promises/element-methods/index.html"
     },
     {
       "name": "Window methods",
@@ -11145,7 +12198,11 @@
         "Scroll promises",
         "Window methods"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/window-methods.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/scroll-promises/window-methods/index.html"
     },
     {
       "name": "Scrolltooptions",
@@ -11161,7 +12218,11 @@
       "tags": [
         "Scrolltooptions"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/scrolltooptions.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/scrolltooptions/index.html"
     },
     {
       "name": "Scoping",
@@ -11178,7 +12239,11 @@
         "Shadow DOM",
         "Shadowrootmode"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/scoping.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/shadow-dom/shadowrootmode/scoping.html"
     },
     {
       "name": "Simple",
@@ -11195,7 +12260,8 @@
         "Shadow DOM",
         "Shadowrootmode"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Multi touch interaction",
@@ -11211,7 +12277,11 @@
       "tags": [
         "Touchevents"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/multi-touch-interaction-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/touchevents/Multi-touch_interaction.html"
     },
     {
       "name": "Hobbies",
@@ -11228,7 +12298,11 @@
         "View transitions",
         "Mpa homepage"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/hobbies.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/mpa-homepage/hobbies.html"
     },
     {
       "name": "Index2",
@@ -11245,7 +12319,11 @@
         "View transitions",
         "Mpa chapter nav multiple transition types"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/index2.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/mpa-chapter-nav-multiple-transition-types/index2.html"
     },
     {
       "name": "Index2",
@@ -11262,7 +12340,11 @@
         "View transitions",
         "Mpa chapter nav transition types"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/index2-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/mpa-chapter-nav-transition-types/index2.html"
     },
     {
       "name": "Index3",
@@ -11279,7 +12361,11 @@
         "View transitions",
         "Mpa chapter nav multiple transition types"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/index3.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/mpa-chapter-nav-multiple-transition-types/index3.html"
     },
     {
       "name": "Index3",
@@ -11296,7 +12382,11 @@
         "View transitions",
         "Mpa chapter nav transition types"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/index3-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/mpa-chapter-nav-transition-types/index3.html"
     },
     {
       "name": "Index4",
@@ -11313,7 +12403,11 @@
         "View transitions",
         "Mpa chapter nav multiple transition types"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/index4.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/mpa-chapter-nav-multiple-transition-types/index4.html"
     },
     {
       "name": "Index4",
@@ -11330,7 +12424,11 @@
         "View transitions",
         "Mpa chapter nav transition types"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/index4-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/mpa-chapter-nav-transition-types/index4.html"
     },
     {
       "name": "Index5",
@@ -11347,7 +12445,11 @@
         "View transitions",
         "Mpa chapter nav multiple transition types"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/index5.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/mpa-chapter-nav-multiple-transition-types/index5.html"
     },
     {
       "name": "Index5",
@@ -11364,7 +12466,11 @@
         "View transitions",
         "Mpa chapter nav transition types"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/index5-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/mpa-chapter-nav-transition-types/index5.html"
     },
     {
       "name": "Match element",
@@ -11381,7 +12487,11 @@
         "View transitions",
         "Match element"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/match-element.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/match-element/index.html"
     },
     {
       "name": "Mpa",
@@ -11398,7 +12508,11 @@
         "View transitions",
         "Mpa"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mpa.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/mpa/index.html"
     },
     {
       "name": "Mpa chapter nav multiple transition types",
@@ -11415,7 +12529,11 @@
         "View transitions",
         "Mpa chapter nav multiple transition types"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mpa-chapter-nav-multiple-transition-types.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/mpa-chapter-nav-multiple-transition-types/index.html"
     },
     {
       "name": "Mpa chapter nav transition types",
@@ -11432,7 +12550,11 @@
         "View transitions",
         "Mpa chapter nav transition types"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mpa-chapter-nav-transition-types.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/mpa-chapter-nav-transition-types/index.html"
     },
     {
       "name": "Mpa homepage",
@@ -11449,7 +12571,11 @@
         "View transitions",
         "Mpa homepage"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mpa-homepage.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/mpa-homepage/index.html"
     },
     {
       "name": "Page2",
@@ -11466,7 +12592,11 @@
         "View transitions",
         "Mpa"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/page2.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/mpa/page2.html"
     },
     {
       "name": "Spa",
@@ -11483,7 +12613,11 @@
         "View transitions",
         "Spa"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/spa.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/spa/index.html"
     },
     {
       "name": "Spa gallery transition types",
@@ -11500,7 +12634,11 @@
         "View transitions",
         "Spa gallery transition types"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/spa-gallery-transition-types.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/view-transitions/spa-gallery-transition-types/index.html"
     },
     {
       "name": "Viewport segments API",
@@ -11516,7 +12654,11 @@
       "tags": [
         "Viewport segments API"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/viewport-segments-api.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/viewport-segments-api/index.html"
     },
     {
       "name": "Visual viewport API",
@@ -11532,7 +12674,11 @@
       "tags": [
         "Visual viewport API"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/visual-viewport-api.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/visual-viewport-api/index.html"
     },
     {
       "name": "Implicit keyframes",
@@ -11548,7 +12694,8 @@
       "tags": [
         "Web animations API"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Replace indefinite animations",
@@ -11564,7 +12711,11 @@
       "tags": [
         "Web animations API"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/replace-indefinite-animations.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/web-animations-api/replace-indefinite-animations.html"
     },
     {
       "name": "Sample1",
@@ -11582,7 +12733,8 @@
         "Tutorial",
         "Sample1"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Sample2",
@@ -11600,7 +12752,8 @@
         "Tutorial",
         "Sample2"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Sample3",
@@ -11618,7 +12771,8 @@
         "Tutorial",
         "Sample3"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Sample4",
@@ -11636,7 +12790,11 @@
         "Tutorial",
         "Sample4"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/sample4.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/webgl-examples/tutorial/sample4/index.html"
     },
     {
       "name": "Sample5",
@@ -11654,7 +12812,11 @@
         "Tutorial",
         "Sample5"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/sample5.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/webgl-examples/tutorial/sample5/index.html"
     },
     {
       "name": "Sample6",
@@ -11672,7 +12834,11 @@
         "Tutorial",
         "Sample6"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/sample6.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/webgl-examples/tutorial/sample6/index.html"
     },
     {
       "name": "Sample7",
@@ -11690,7 +12856,11 @@
         "Tutorial",
         "Sample7"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/sample7.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/webgl-examples/tutorial/sample7/index.html"
     },
     {
       "name": "Sample8",
@@ -11708,7 +12878,11 @@
         "Tutorial",
         "Sample8"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/sample8.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/webgl-examples/tutorial/sample8/index.html"
     },
     {
       "name": "WebGPU compute demo",
@@ -11724,7 +12898,8 @@
       "tags": [
         "WebGPU compute demo"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "WebGPU render demo",
@@ -11740,7 +12915,11 @@
       "tags": [
         "WebGPU render demo"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/webgpu-render-demo.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/webgpu-render-demo/index.html"
     },
     {
       "name": "Webxr",
@@ -11756,7 +12935,11 @@
       "tags": [
         "Webxr"
       ],
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/webxr.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://mdn.github.io/dom-examples/webxr/index.html"
     },
     {
       "name": "Anisotropic",
@@ -11769,7 +12952,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/anisotropic.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/anisotropic.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/anisotropic.html"
     },
     {
       "name": "Base Primitives - Plane, Cube, Sphere",
@@ -11782,7 +12969,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/base-primitives.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/base-primitives-plane-cube-sphere.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/base-primitives.html"
     },
     {
       "name": "Compressed Textures",
@@ -11795,7 +12986,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/compressed-textures.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/compressed-textures.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/compressed-textures.html"
     },
     {
       "name": "Cube Map",
@@ -11808,7 +13003,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/cube-map.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/cube-map.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/cube-map.html"
     },
     {
       "name": "Curves",
@@ -11821,7 +13020,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/curves.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/curves.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/curves.html"
     },
     {
       "name": "Draw Modes",
@@ -11834,7 +13037,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/draw-modes.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/draw-modes.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/draw-modes.html"
     },
     {
       "name": "Flat Shading Matcap",
@@ -11847,7 +13054,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/flat-shading-matcap.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/flat-shading-matcap.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/flat-shading-matcap.html"
     },
     {
       "name": "Fog",
@@ -11860,7 +13071,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/fog.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/fog.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/fog.html"
     },
     {
       "name": "Frustum culling",
@@ -11873,7 +13088,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/frustum-culling.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/frustum-culling.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/frustum-culling.html"
     },
     {
       "name": "GLTF KTX2 Basis Extension",
@@ -11886,7 +13105,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/gltf-ktx2-basis.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/gltf-ktx2-basis-extension.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/gltf-ktx2-basis.html"
     },
     {
       "name": "GPGPU Particles (General-Purpose computing on Graphics Processing Units)",
@@ -11899,7 +13122,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/gpgpu-particles.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/gpgpu-particles-general-purpose-computing-on-graphics-processing-units.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/gpgpu-particles.html"
     },
     {
       "name": "Helpers",
@@ -11912,7 +13139,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/helpers.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/helpers.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/helpers.html"
     },
     {
       "name": "High mesh count",
@@ -11925,7 +13156,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/high-mesh-count.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/high-mesh-count.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/high-mesh-count.html"
     },
     {
       "name": "Indexed vs Non-Indexed",
@@ -11938,7 +13173,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/indexed-vs-non-indexed.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/indexed-vs-non-indexed.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/indexed-vs-non-indexed.html"
     },
     {
       "name": "Instancing",
@@ -11951,7 +13190,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/instancing.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/instancing.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/instancing.html"
     },
     {
       "name": "Instancing - GPU Picking",
@@ -11964,7 +13207,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/instancing-gpu-picking.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/instancing-gpu-picking.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/instancing-gpu-picking.html"
     },
     {
       "name": "Load GLTF (Graphics Language Transmission Format)",
@@ -11977,7 +13224,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/load-gltf.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/load-gltf-graphics-language-transmission-format.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/load-gltf.html"
     },
     {
       "name": "Load JSON (Javascript Object Notation)",
@@ -11990,7 +13241,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/load-json.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/load-json-javascript-object-notation.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/load-json.html"
     },
     {
       "name": "Mouse Flowmap",
@@ -12003,7 +13258,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/mouse-flowmap.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mouse-flowmap.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/mouse-flowmap.html"
     },
     {
       "name": "MRT (Multiple Render Targets)",
@@ -12016,7 +13275,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/mrt.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/mrt-multiple-render-targets.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/mrt.html"
     },
     {
       "name": "MSDF Text Glyphs (Multichannel Signed Distance Fields)",
@@ -12029,7 +13292,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/msdf-text.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/msdf-text-glyphs-multichannel-signed-distance-fields.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/msdf-text.html"
     },
     {
       "name": "Normal Maps",
@@ -12042,7 +13309,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/normal-maps.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/normal-maps.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/normal-maps.html"
     },
     {
       "name": "Orbit controls",
@@ -12055,7 +13326,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/orbit-controls.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/orbit-controls.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/orbit-controls.html"
     },
     {
       "name": "Particles",
@@ -12068,7 +13343,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/particles.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/particles.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/particles.html"
     },
     {
       "name": "Paths",
@@ -12081,7 +13360,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/paths.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/paths.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/paths.html"
     },
     {
       "name": "PBR (Physically Based Rendering)",
@@ -12094,7 +13377,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/pbr.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/pbr-physically-based-rendering.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/pbr.html"
     },
     {
       "name": "Point lighting with specular highlights",
@@ -12107,7 +13394,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/point-lighting.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/point-lighting-with-specular-highlights.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/point-lighting.html"
     },
     {
       "name": "Polylines",
@@ -12120,7 +13411,8 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/polylines.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Post Bloom Effect",
@@ -12133,7 +13425,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/post-bloom.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/post-bloom-effect.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/post-bloom.html"
     },
     {
       "name": "Post Fluid Distortion",
@@ -12146,7 +13442,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/post-fluid-distortion.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/post-fluid-distortion.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/post-fluid-distortion.html"
     },
     {
       "name": "Post FXAA (Fast Approximate Anti-Aliasing)",
@@ -12159,7 +13459,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/post-fxaa.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/post-fxaa-fast-approximate-anti-aliasing.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/post-fxaa.html"
     },
     {
       "name": "Projection and Raycasting",
@@ -12172,7 +13476,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/raycasting.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/projection-and-raycasting.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/raycasting.html"
     },
     {
       "name": "Render to texture",
@@ -12185,7 +13493,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/render-to-texture.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/render-to-texture.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/render-to-texture.html"
     },
     {
       "name": "Scene Graph hierarchy",
@@ -12198,7 +13510,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/scene-graph.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/scene-graph-hierarchy.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/scene-graph.html"
     },
     {
       "name": "Shadow maps",
@@ -12211,7 +13527,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/shadow-maps.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/shadow-maps.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/shadow-maps.html"
     },
     {
       "name": "Simple Fresnel Shader",
@@ -12224,7 +13544,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/fresnel.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/simple-fresnel-shader.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/fresnel.html"
     },
     {
       "name": "Skinning",
@@ -12237,7 +13561,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/skinning.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/skinning.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/skinning.html"
     },
     {
       "name": "Skydome",
@@ -12250,7 +13578,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/skydome.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/skydome.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/skydome.html"
     },
     {
       "name": "Sort Transparency",
@@ -12263,7 +13595,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/sort-transparency.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/sort-transparency.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/sort-transparency.html"
     },
     {
       "name": "Textures",
@@ -12276,7 +13612,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/textures.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/textures.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/textures.html"
     },
     {
       "name": "Torus",
@@ -12289,7 +13629,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/torus.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/torus.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/torus.html"
     },
     {
       "name": "Triangle Screen Shader",
@@ -12302,7 +13646,8 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/triangle-screen-shader.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "previewStatus": "blank-render"
     },
     {
       "name": "Tube",
@@ -12315,7 +13660,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/tube.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/tube.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/tube.html"
     },
     {
       "name": "Wireframe",
@@ -12328,7 +13677,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/wireframe.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/wireframe.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/wireframe.html"
     },
     {
       "name": "Wireframe Shader",
@@ -12341,7 +13694,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/wireframe-shader.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/wireframe-shader.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/wireframe-shader.html"
     },
     {
       "name": "WireMesh (wireframe)",
@@ -12354,7 +13711,11 @@
       "upstreamCommit": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
       "license": "Unlicense (upstream repository)",
       "code": "https://github.com/oframe/ogl/blob/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/wire-mesh.html",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/wiremesh-wireframe.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://oframe.github.io/ogl/examples/wire-mesh.html"
     },
     {
       "name": "Cubemap",
@@ -12367,7 +13728,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/cubemap",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/cubemap.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=cubemap"
     },
     {
       "name": "Fractal Cube",
@@ -12380,7 +13745,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/fractalCube",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/fractal-cube.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=fractalCube"
     },
     {
       "name": "Hello Triangle",
@@ -12393,7 +13762,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/helloTriangle",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/hello-triangle.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=helloTriangle"
     },
     {
       "name": "Hello Triangle MSAA",
@@ -12406,7 +13779,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/helloTriangleMSAA",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/hello-triangle-msaa.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=helloTriangleMSAA"
     },
     {
       "name": "Instanced Cube",
@@ -12419,7 +13796,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/instancedCube",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/instanced-cube.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=instancedCube"
     },
     {
       "name": "Rotating Cube",
@@ -12432,7 +13813,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/rotatingCube",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/rotating-cube.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=rotatingCube"
     },
     {
       "name": "Textured Cube",
@@ -12445,7 +13830,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/texturedCube",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/textured-cube.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=texturedCube"
     },
     {
       "name": "Two Cubes",
@@ -12458,7 +13847,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/twoCubes",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/two-cubes.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=twoCubes"
     },
     {
       "name": "Animometer",
@@ -12471,7 +13864,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/animometer",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/animometer.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=animometer"
     },
     {
       "name": "Workload Simulator",
@@ -12484,7 +13881,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/workloadSimulator",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/workload-simulator.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=workloadSimulator"
     },
     {
       "name": "Bitonic Sort",
@@ -12497,7 +13898,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/bitonicSort",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/bitonic-sort.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=bitonicSort"
     },
     {
       "name": "Compute Boids",
@@ -12510,7 +13915,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/computeBoids",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/compute-boids.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=computeBoids"
     },
     {
       "name": "Game Of Life",
@@ -12523,7 +13932,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/gameOfLife",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/game-of-life.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=gameOfLife"
     },
     {
       "name": "Packed Integer Dot Product",
@@ -12536,7 +13949,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/packedIntegerDotProduct",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/packed-integer-dot-product.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=packedIntegerDotProduct"
     },
     {
       "name": "A Buffer",
@@ -12549,7 +13966,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/a-buffer",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/a-buffer.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=a-buffer"
     },
     {
       "name": "Cameras",
@@ -12562,7 +13983,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/cameras",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/cameras.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=cameras"
     },
     {
       "name": "Cornell",
@@ -12575,7 +14000,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/cornell",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/cornell.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=cornell"
     },
     {
       "name": "Deferred Rendering",
@@ -12588,7 +14017,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/deferredRendering",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/deferred-rendering.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=deferredRendering"
     },
     {
       "name": "Generate Mipmap",
@@ -12601,7 +14034,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/generateMipmap",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/generate-mipmap.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=generateMipmap"
     },
     {
       "name": "Image Blur",
@@ -12614,7 +14051,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/imageBlur",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/image-blur.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=imageBlur"
     },
     {
       "name": "Normal Map",
@@ -12627,7 +14068,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/normalMap",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/normal-map.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=normalMap"
     },
     {
       "name": "Particles",
@@ -12640,7 +14085,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/particles",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/particles-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=particles"
     },
     {
       "name": "Points",
@@ -12653,7 +14102,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/points",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/points.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=points"
     },
     {
       "name": "Primitive Picking",
@@ -12666,7 +14119,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/primitivePicking",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/primitive-picking.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=primitivePicking"
     },
     {
       "name": "Shadow Mapping",
@@ -12679,7 +14136,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/shadowMapping",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/shadow-mapping.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=shadowMapping"
     },
     {
       "name": "Skinned Mesh",
@@ -12692,7 +14153,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/skinnedMesh",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/skinned-mesh.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=skinnedMesh"
     },
     {
       "name": "Stencil Mask",
@@ -12705,7 +14170,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/stencilMask",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/stencil-mask.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=stencilMask"
     },
     {
       "name": "Text Rendering Msdf",
@@ -12718,7 +14187,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/textRenderingMsdf",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/text-rendering-msdf.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=textRenderingMsdf"
     },
     {
       "name": "Volume Rendering Texture3 D",
@@ -12731,7 +14204,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/volumeRenderingTexture3D",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/volume-rendering-texture3-d.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=volumeRenderingTexture3D"
     },
     {
       "name": "Wireframe",
@@ -12744,7 +14221,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/wireframe",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/wireframe-x.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=wireframe"
     },
     {
       "name": "Multiple Canvases",
@@ -12757,7 +14238,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/multipleCanvases",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/multiple-canvases.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=multipleCanvases"
     },
     {
       "name": "Resize Canvas",
@@ -12770,7 +14255,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/resizeCanvas",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/resize-canvas.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=resizeCanvas"
     },
     {
       "name": "Resize Observer HDDPI",
@@ -12783,7 +14272,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/resizeObserverHDDPI",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/resize-observer-hddpi.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=resizeObserverHDDPI"
     },
     {
       "name": "Transparent Canvas",
@@ -12796,7 +14289,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/transparentCanvas",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/transparent-canvas.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=transparentCanvas"
     },
     {
       "name": "Video Uploading",
@@ -12809,7 +14306,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/videoUploading",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/video-uploading.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=videoUploading"
     },
     {
       "name": "Worker",
@@ -12822,7 +14323,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/worker",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/worker.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=worker"
     },
     {
       "name": "Blending",
@@ -12835,7 +14340,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/blending",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/blending.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=blending"
     },
     {
       "name": "Occlusion Query",
@@ -12848,7 +14357,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/occlusionQuery",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/occlusion-query.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=occlusionQuery"
     },
     {
       "name": "Render Bundles",
@@ -12861,7 +14374,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/renderBundles",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/render-bundles.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=renderBundles"
     },
     {
       "name": "Reversed Z",
@@ -12874,7 +14391,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/reversedZ",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/reversed-z.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=reversedZ"
     },
     {
       "name": "Sampler Parameters",
@@ -12887,7 +14408,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/samplerParameters",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/sampler-parameters.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=samplerParameters"
     },
     {
       "name": "Timestamp Query",
@@ -12900,7 +14425,11 @@
       "upstreamCommit": "e040ec1a20dbbe01afed30c812e825b2639cfe5b",
       "license": "BSD-3-Clause (upstream repository)",
       "code": "https://github.com/webgpu/webgpu-samples/tree/e040ec1a20dbbe01afed30c812e825b2639cfe5b/sample/timestampQuery",
-      "collected": "2026-12-07"
+      "collected": "2026-12-07",
+      "preview": "captures/previews/web-demos/timestamp-query.webp",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-10",
+      "previewPage": "https://webgpu.github.io/webgpu-samples/?sample=timestampQuery"
     }
   ]
 }

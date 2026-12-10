@@ -2,7 +2,7 @@
 /**
  * Render a small preview screenshot for catalog entries that have no image.
  *
- *   node scripts/render-page-previews.mjs <collection> [--limit N] [--force] [--wait ms]
+ *   node scripts/render-page-previews.mjs <collection> [--limit N] [--force] [--crop] [--wait ms]
  *
  * <collection> is a name from data/library-manifest.json (for example web-demos, fluent-ui,
  * ui-patterns, godly, media-resources). For each entry without a `preview` it:
@@ -28,6 +28,10 @@ const opt = (k) => (args.includes(k) ? args[args.indexOf(k) + 1] : undefined);
 const LIMIT = Number(opt('--limit') || Infinity);
 const WAIT = Number(opt('--wait') || 2500);
 const FORCE = args.includes('--force');
+// "not found" only counts in the title: docs menus link to their own "Page not found" pattern pages
+const NOTFOUND = /\b404\b|not found/i;
+const JUNK = /performing security verification|verify you are human|just a moment\.\.\.|attention required|checking your browser|enable javascript and cookies|access denied|there has been a critical error|continue to external site|this site can.t be reached|domain (is )?for sale|account suspended/i;
+const CROP = args.includes('--crop') || name === 'fluent-ui';
 if (!name) throw new Error('usage: render-page-previews.mjs <collection>');
 
 const manifest = JSON.parse(await readFile(join(ROOT, 'data/library-manifest.json'), 'utf8'));
@@ -91,15 +95,44 @@ try {
       await browser.send('Page.navigate', { url: target });
       for (let k = 0; k < 40; k++) { if (await browser.evaluate('document.readyState').catch(() => '') === 'complete') break; await pause(250); }
       await pause(WAIT);
-      const shot = await browser.send('Page.captureScreenshot', { format: 'png' });
+      // interstitials are not previews: bot checks (never bypassed), error pages, redirect notices
+      const text = String(await browser.evaluate('(document.title + " " + (document.body ? document.body.innerText : "")).slice(0, 4000)').catch(() => ''));
+      if (JUNK.test(text) || NOTFOUND.test(String(await browser.evaluate('document.title').catch(() => '')))) { stats.blocked = (stats.blocked || 0) + 1; it.previewStatus = 'interstitial'; console.log(`interst  ${target}`); continue; }
+      // Storybook stories are small components on a big white page: crop to the
+      // rendered component (padded, 16:10) so the thumbnail shows the component.
+      let clip;
+      if (CROP) {
+        const box = await browser.evaluate(`(() => {
+          const root = document.querySelector('#storybook-root, #root') || document.body;
+          let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+          // bound the leaves (text, inputs, icons, images), not wrappers that span the page
+          for (const el of root.querySelectorAll('*')) {
+            if (el.closest('svg') && el.tagName.toLowerCase() !== 'svg') continue;
+            const leaf = !el.children.length || /^(input|textarea|select|button|svg|img|video|canvas)$/i.test(el.tagName);
+            if (!leaf) continue;
+            const r = el.getBoundingClientRect(), cs = getComputedStyle(el);
+            if (r.width < 2 || r.height < 2 || cs.visibility === 'hidden' || +cs.opacity === 0) continue;
+            if (r.width >= innerWidth - 2 && r.height >= innerHeight - 2) continue;
+            x0 = Math.min(x0, r.left); y0 = Math.min(y0, r.top); x1 = Math.max(x1, r.right); y1 = Math.max(y1, r.bottom);
+          }
+          return x0 === Infinity ? null : { x0, y0, x1, y1, W: innerWidth, H: innerHeight };
+        })()`).catch(() => null);
+        if (box) {
+          let w = Math.max(box.x1 - box.x0 + 64, 360), h = Math.max(box.y1 - box.y0 + 64, 225);
+          if (w / h > 1.6) h = w / 1.6; else w = h * 1.6;
+          w = Math.min(w, box.W); h = Math.min(h, box.H);
+          const cx = (box.x0 + box.x1) / 2, cy = (box.y0 + box.y1) / 2;
+          const x = Math.max(0, Math.min(box.W - w, cx - w / 2)), y = Math.max(0, Math.min(box.H - h, cy - h / 2));
+          clip = { x, y, width: w, height: h, scale: 1 };
+        }
+      }
+      const shot = await browser.send('Page.captureScreenshot', clip ? { format: 'png', clip } : { format: 'png' });
       const raw = join(work, 'shot.png');
       await writeFile(raw, Buffer.from(shot.data, 'base64'));
-      // blank check: a near-uniform frame has a tiny standard deviation
-      const sig = execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-i', raw, '-vf', 'scale=64:40,format=gray,signalstats,metadata=print:key=lavfi.signalstats.YDIF', '-f', 'null', '-'], { encoding: 'utf8' });
       const small = join(work, 'probe.webp');
       execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', raw, '-vf', 'scale=480:-2', '-quality', '72', small]);
       const bytes = (await stat(small)).size;
-      if (bytes < Number(opt('--min-bytes') || 900)) { stats.blank++; it.previewStatus = 'blank-render'; console.log(`blank    ${target}`); continue; }
+      if (bytes < Number(opt('--min-bytes') || (CROP ? 300 : 900))) { stats.blank++; it.previewStatus = 'blank-render'; console.log(`blank    ${target}`); continue; }
       const out = join(outDir, `${file}.webp`);
       execFileSync('cp', [small, out]);
       it.preview = `${outRel}/${file}.webp`;
@@ -110,7 +143,6 @@ try {
       delete it.previewStatus;
       stats.rendered++;
       if (n % 25 === 0) { await save(); console.log(`  ${n + 1}/${todo.length} (${stats.rendered} rendered)`); }
-      void sig;
     } catch (e) {
       stats.failed++; it.previewStatus = 'render-failed'; console.log(`failed   ${target}: ${String(e.message).slice(0, 80)}`);
     }

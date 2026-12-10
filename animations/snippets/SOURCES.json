@@ -11,5 +11,11 @@
   {"folder": "spring-toggle", "name": "Spring toggle", "tech": "Pure CSS + ARIA switch", "inspired_by": "https://transitions.dev/transitions/toggle/", "collected": "2026-11-12"},
   {"folder": "tooltip-open-close", "name": "Tooltip open/close", "tech": "CSS + JS positioning", "inspired_by": "https://transitions.dev/transitions/tooltip-open-close/", "collected": "2026-11-12"},
   {"folder": "accordion", "name": "Accordion", "tech": "CSS grid-rows + ARIA", "inspired_by": "https://transitions.dev/transitions/accordion/", "collected": "2026-11-12"},
-  {"folder": "text-scramble", "name": "Text scramble", "tech": "40 lines JS", "inspired_by": "https://motion.dev/examples/js-scramble-text", "collected": "2026-11-12"}
+  {"folder": "text-scramble", "name": "Text scramble", "tech": "40 lines JS", "inspired_by": "https://motion.dev/examples/js-scramble-text", "collected": "2026-11-12"},
+  {"folder": "glass-lens", "name": "Liquid lens", "tech": "SVG displacement filter + spring JS", "inspired_by": "https://liquidglass.onemorethink.dev/", "collected": "2026-12-11"},
+  {"folder": "glass-switch", "name": "Glass switch", "tech": "SVG displacement filter + spring JS", "inspired_by": "https://liquidglass.onemorethink.dev/docs/switch", "collected": "2026-12-11"},
+  {"folder": "glass-tabs", "name": "Glass tabs", "tech": "SVG displacement filter + spring JS", "inspired_by": "https://liquidglass.onemorethink.dev/docs/tabs", "collected": "2026-12-11"},
+  {"folder": "glass-slider", "name": "Glass slider", "tech": "SVG displacement filter + spring JS", "inspired_by": "https://liquidglass.onemorethink.dev/docs/slider", "collected": "2026-12-11"},
+  {"folder": "glass-slide-confirm", "name": "Slide to confirm", "tech": "SVG displacement filter + spring JS", "inspired_by": "https://liquidglass.onemorethink.dev/docs/slide-to-confirm", "collected": "2026-12-11"},
+  {"folder": "glass-dock", "name": "Glass dock", "tech": "SVG displacement filter + spring JS", "inspired_by": "https://liquidglass.onemorethink.dev/docs/button-group", "collected": "2026-12-11"}
 ]
